@@ -1,0 +1,4 @@
+Llama-3-8B-CIF-LLaMA, the adapter in this folder and the parts of its weights attached to the repository's release,
+is a fine-tune of Meta-Llama-3-8B. Built with Meta Llama 3.
+
+Meta Llama 3 is licensed under the Meta Llama 3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.

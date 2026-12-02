@@ -1,0 +1,1315 @@
+material_id,formula,family,group_id,n_members,cells,main_cell,rep_space_group,dE_median,is_largest,is_top,is_holdout,n_templates,formula_ok,matched,template,rms,note,recovery_cell,sg_family
+Ce10Co11Cu12_sample_186,Ce10Co11Cu12,6:13:1,1,1,33x1,33,Pm,0.0998832449282605,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce20Co24Cu22_sample_296,Ce10Co12Cu11,6:13:1,1,1,66x1,66,C2/m,0.0920780702780572,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce20Co6Cu34_sample_208,Ce10Co3Cu17,1:2,1,1,60x1,60,C2/m,0.0424286010826878,True,False,False,1,True,False,,,,False,False
+Ce20Co6Cu34_sample_261,Ce10Co3Cu17,1:2,2,1,60x1,60,C2/m,0.0798787375294914,False,False,False,1,True,False,,,,False,False
+Ce10Co7Cu13_sample_199,Ce10Co7Cu13,1:2,1,1,30x1,30,Pm,0.0631655160841472,True,False,False,1,True,False,,,,False,False
+Ce30Co27Cu33_sample_414,Ce10Co9Cu11,1:2,1,2,90x2,90,R-3m,0.0919582624741402,True,False,False,1,True,False,,,,False,False
+Ce20Co18Cu24_sample_287,Ce10Co9Cu12,1:2,1,1,62x1,62,C2/m,0.0600512098506134,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co1Cu21_sample_117,Ce10CoCu21,6:13:1,1,1,32x1,32,Pm,0.0855558719061736,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co1Cu22_sample_123,Ce10CoCu22,6:13:1,1,1,33x1,33,P-1,0.0572923150939536,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe13Co7_sample_113,Ce10Fe13Co7,1:2,1,1,30x1,30,P1,0.0549832280749051,True,False,False,1,True,False,,,,False,False
+Ce20Fe18Co22_sample_255,Ce10Fe9Co11,1:2,1,1,60x1,60,P1,0.0694809557173273,True,False,False,1,True,False,,,,False,False
+Ce10Fe1Co13Cu6_sample_139,Ce10FeCo13Cu6,1:2,1,1,30x1,30,P1,0.0922528037764638,True,False,False,1,True,False,,,,False,False
+Ce20Fe2Cu40_sample_231,Ce10FeCu20,1:2,1,3,62x3,62,I4/m,0.0918280139652159,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce11Co1Cu22_sample_124,Ce11CoCu22,1:2,1,1,34x1,34,P-3m1,0.0784484270757093,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce11Fe10Co13_sample_34,Ce11Fe10Co13,1:2,1,1,34x1,34,Pm,0.0942181434265285,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce11Fe6Co17_sample_178,Ce11Fe6Co17,1:2,1,1,34x1,34,P1,0.0667486366822747,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce22Fe2Cu40_sample_316,Ce11FeCu20,1:2,1,1,64x1,64,C2,0.0715305982840315,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Co11Cu13_sample_11,Ce12Co11Cu13,1:2,1,1,36x1,36,Pm,0.0902575310006485,True,False,False,1,True,False,,,,False,False
+Ce12Co12Cu11_sample_157,Ce12Co12Cu11,1:2,1,1,35x1,35,P1,0.0938756521376783,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Co12Cu11_sample_158,Ce12Co12Cu11,1:2,2,1,35x1,35,Pm,0.0956964276545681,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce36Fe3Co69_sample_495,Ce12FeCo23,1:2,1,1,108x1,108,R-3,0.0953785435996557,True,False,False,1,True,False,,,,False,False
+Ce2Co10Cu1_sample_32,Ce2Co10Cu,other,1,1,13x1,13,P-3m1,0.0647332333459875,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co30Cu21_sample_453,Ce2Co10Cu7,2:17,1,2,57x2,57,R3m,0.0764792296311218,True,False,False,2,True,True,Th2Zn17,0.020722810495027583,,True,False
+Ce2Co11_sample_149,Ce2Co11,other,1,1,13x1,13,P-1,0.090121879516229,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co22_sample_227,Ce2Co11,other,2,1,26x1,26,P4_2/mnm,0.0447601376236145,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co33Cu18_sample_403,Ce2Co11Cu6,2:17,1,27,57x27,57,R-3m,0.0740713134766143,True,False,False,2,True,True,Th2Zn17,0.017623819974371624,,True,True
+Ce4Co22Cu12_sample_379,Ce2Co11Cu6,2:17,2,21,38x21,38,P6_3/mmc,0.0544758143643661,False,False,False,2,True,True,Th2Ni17 mp-2216,0.014765479725081817,,True,True
+Ce6Co33Cu18_sample_518,Ce2Co11Cu6,2:17,3,1,57x1,57,R-3m,0.0479988420843624,False,False,False,2,True,True,Th2Zn17,0.030601454383108656,,True,True
+Ce4Co24Cu10_sample_335,Ce2Co12Cu5,2:17,1,156,38x156,38,P6_3/mmc,0.0583543427403654,True,True,False,2,True,True,Th2Ni17 mp-2216,0.026829632895985136,,True,True
+Ce6Co36Cu15_sample_489,Ce2Co12Cu5,2:17,2,101,57x101,57,R-3m,0.0609300841444673,False,False,False,2,True,True,Th2Zn17,0.030921758671189275,,True,True
+Ce6Co36Cu15_sample_494,Ce2Co12Cu5,2:17,3,1,57x1,57,R3m,0.0393224395879733,False,False,False,2,True,True,Th2Zn17,0.017438487836194966,,True,False
+Ce2Co13Cu1_sample_184,Ce2Co13Cu,other,1,11,16x11,16,P6/mmm,0.0802896363170185,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co26Cu8_sample_241,Ce2Co13Cu4,2:17,1,13,38x13,38,C2/m,0.0386846627867984,True,False,False,2,True,True,Th2Zn17,0.02163344683746703,,True,False
+Ce6Co39Cu12_sample_439,Ce2Co13Cu4,2:17,2,7,57x7,57,R3m,0.042381268397955,False,False,False,2,True,True,Th2Zn17,0.01719649533489056,,True,False
+Ce6Co39Cu12_sample_476,Ce2Co13Cu4,2:17,3,7,57x7,57,R3m,0.0713371877350761,False,False,False,2,True,True,Th2Zn17,0.028827946201762086,,True,False
+Ce6Co39Cu12_sample_488,Ce2Co13Cu4,2:17,4,2,57x2,57,R3m,0.0374253743385198,False,False,False,2,True,True,Th2Zn17,0.02025019301294153,,True,False
+Ce8Co56Cu4_sample_646,Ce2Co14Cu,other,1,2,68x2,68,P4_2/mnm,0.0595733845494506,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co28Cu6_sample_326,Ce2Co14Cu3,2:17,1,199,38x199,38,P6_3/mmc,0.0655055467891427,True,True,False,2,True,True,Th2Ni17 mp-2216,0.021332667348809977,,True,True
+Ce6Co42Cu9_sample_595,Ce2Co14Cu3,2:17,2,167,57x167,57,R-3m,0.0733917810158384,False,False,False,2,True,True,Th2Zn17,0.026823179958045548,,True,True
+Ce4Co30Cu4_sample_269,Ce2Co15Cu2,2:17,1,184,38x184,38,P6_3/mmc,0.0161707734377358,True,True,False,2,True,True,Th2Ni17 mp-2216,0.007212699345820354,,True,True
+Ce6Co45Cu6_sample_517,Ce2Co15Cu2,2:17,2,153,38x3 57x150,57,R-3m,0.0104485084263735,False,False,False,2,True,True,Th2Zn17,0.012737089581709674,,True,True
+Ce4Co34_sample_384,Ce2Co17,2:17,1,200,38x200,38,P6_3/mmc,-0.0051901468778023,True,True,True,2,True,True,Th2Ni17 mp-2216,0.002971356411690481,,True,True
+Ce6Co51_sample_465,Ce2Co17,2:17,2,193,57x193,57,R-3m,-0.0072614080871173,False,False,True,2,True,True,Th2Zn17,0.0057685811502919335,,True,True
+Ce4Co44Cu2_sample_223,Ce2Co22Cu,1:12,1,1,50x1,50,C2/m,0.0959639029470553,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Co46Cu2_sample_268,Ce2Co23Cu,1:12,1,2,52x2,52,C2/m,0.0520743576605229,True,False,False,2,True,True,ThMn12 mp-1104899,0.01571453933766619,,True,False
+Ce8Co100_sample_622,Ce2Co25,1:13,1,2,108x2,108,Fm-3,0.0553393588763213,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Co4Cu42_sample_340,Ce2Co2Cu21,1:12,1,1,50x1,50,C2/m,0.0707021895961734,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co8Cu36_sample_623,Ce2Co2Cu9,other,1,2,52x2,52,Cmcm,0.0871898069163431,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu18_sample_221,Ce2Co2Cu9,other,2,1,26x1,26,C2/m,0.0899795987788185,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu18_sample_328,Ce2Co2Cu9,other,3,1,26x1,26,P-1,0.0860805582334356,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu18_sample_343,Ce2Co2Cu9,other,4,1,26x1,26,C2/m,0.0937603066676789,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu18_sample_364,Ce2Co2Cu9,other,5,1,26x1,26,Pbam,0.097928772905019,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu18_sample_368,Ce2Co2Cu9,other,6,1,26x1,26,C2/m,0.0802749225625938,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Co9Cu3_sample_586,Ce2Co3Cu,1:2,1,201,18x193 36x8,18,R-3m,-0.0123433576241954,True,True,False,1,True,True,MgCu2,0.0082911315860154,,False,False
+Ce4Co6Cu2_sample_359,Ce2Co3Cu,1:2,2,93,12x93,12,P6_3/mmc,0.0215962256099653,False,False,False,1,True,False,,,,False,False
+Ce4Co6Cu2_sample_302,Ce2Co3Cu,1:2,3,52,12x52,12,Cm,0.0375360747284281,False,False,False,1,True,False,,,,False,False
+Ce2Co3Cu1_sample_15,Ce2Co3Cu,1:2,4,20,6x20,6,P-6m2,0.0244531843760643,False,False,False,1,True,False,,,,False,False
+Ce12Co18Cu6_sample_1182,Ce2Co3Cu,1:2,5,12,36x12,36,R-3m,0.0685463062087468,False,False,False,1,True,False,,,,False,False
+Ce16Co24Cu8_sample_1515,Ce2Co3Cu,1:2,6,11,48x11,48,Fmmm,0.0092116093847117,False,False,False,1,True,False,,,,True,False
+Ce2Co3Cu1_sample_44,Ce2Co3Cu,1:2,7,5,6x5,6,P-3m1,0.0963048730267249,False,False,False,1,True,False,,,,False,False
+Ce16Co24Cu8_sample_1476,Ce2Co3Cu,1:2,8,2,48x2,48,Fmmm,0.0579527112595566,False,False,False,1,True,False,,,,True,False
+Ce18Co27Cu9_sample_1671,Ce2Co3Cu,1:2,9,2,54x2,54,R-3m,0.040841574530248,False,False,False,1,True,False,,,,False,False
+Ce8Co12Cu4_sample_610,Ce2Co3Cu,1:2,10,2,24x2,24,Cmcm,0.0729360797711621,False,False,False,1,True,False,,,,True,False
+Ce8Co12Cu4_sample_689,Ce2Co3Cu,1:2,11,2,24x2,24,Ibam,0.0478860028309026,False,False,False,1,True,False,,,,True,False
+Ce18Co27Cu9_sample_1747,Ce2Co3Cu,1:2,12,1,54x1,54,R-3m,0.0875422089346934,False,False,False,1,True,False,,,,False,False
+Ce24Co36Cu12_sample_2294,Ce2Co3Cu,1:2,13,1,72x1,72,Im-3,0.0787068812405054,False,False,False,1,True,False,,,,True,False
+Ce4Co6Cu2_sample_310,Ce2Co3Cu,1:2,14,1,12x1,12,R-3m,0.0725882198315437,False,False,False,1,True,False,,,,False,False
+Ce8Co12Cu4_sample_694,Ce2Co3Cu,1:2,15,1,24x1,24,P1,0.0709741696645419,False,False,False,1,True,False,,,,True,False
+Ce8Co12Cu4_sample_785,Ce2Co3Cu,1:2,16,1,24x1,24,Cmcm,0.0138583787335451,False,False,False,1,True,False,,,,True,False
+Ce4Co6Cu28_sample_345,Ce2Co3Cu14,2:17,1,200,38x200,38,P6_3/mmc,0.0509115576405346,True,True,False,2,True,True,Th2Ni17 mp-2216,0.01899526985383322,,True,True
+Ce6Co9Cu42_sample_550,Ce2Co3Cu14,2:17,2,200,57x200,57,R-3m,0.0511065293521455,False,False,False,2,True,True,Th2Zn17,0.021601257886470784,,True,True
+Ce8Co12Cu16_sample_644,Ce2Co3Cu4,2:7,1,82,36x82,36,Fmmm,0.0466778573047868,True,False,False,2,True,False,,,,True,False
+Ce16Co24Cu32_sample_1551,Ce2Co3Cu4,2:7,2,13,72x13,72,Fddd,0.0467994387710682,False,False,False,2,True,False,,,,True,False
+Ce4Co6Cu8_sample_284,Ce2Co3Cu4,2:7,3,10,18x10,18,C2/m,0.0404025518010639,False,False,False,2,True,False,,,,False,False
+Ce4Co6Cu8_sample_285,Ce2Co3Cu4,2:7,4,4,18x4,18,C2/m,0.0966492330229355,False,False,False,2,True,False,,,,False,False
+Ce12Co18Cu24_sample_1142,Ce2Co3Cu4,2:7,5,1,54x1,54,R-3m,0.0581807746936632,False,False,False,2,True,False,,,,True,True
+Ce18Co27Cu36_sample_1684,Ce2Co3Cu4,2:7,6,1,81x1,81,R-3,0.0901776042789367,False,False,False,2,True,False,,,,False,False
+Ce4Co6Cu8_sample_210,Ce2Co3Cu4,2:7,7,1,18x1,18,C2/m,0.0743573275959681,False,False,False,2,True,False,,,,False,False
+Ce8Co12Cu16_sample_744,Ce2Co3Cu4,2:7,8,1,36x1,36,Pnma,0.0574195886452204,False,False,False,2,True,False,,,,True,False
+Ce8Co12Cu16_sample_787,Ce2Co3Cu4,2:7,9,1,36x1,36,Ibam,0.0560185631659745,False,False,False,2,True,False,,,,True,False
+Ce4Co6Cu14_sample_203,Ce2Co3Cu7,1:5,1,23,24x23,24,Cmmm,0.051182030243799,True,False,False,1,True,True,CaCu5,0.0009952366765905822,,True,False
+Ce4Co6Cu14_sample_329,Ce2Co3Cu7,1:5,2,8,24x8,24,P6/mmm,0.0154042999498989,False,False,False,1,True,False,,,,True,True
+Ce2Co3Cu8_sample_184,Ce2Co3Cu8,other,1,1,13x1,13,Pm,0.0854108446927681,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co6Cu16_sample_220,Ce2Co3Cu8,other,2,1,26x1,26,C2/m,0.0808913550749337,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co6Cu16_sample_244,Ce2Co3Cu8,other,3,1,26x1,26,P2_1,0.0676034339398039,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co12Cu32_sample_781,Ce2Co3Cu8,other,4,1,52x1,52,Cmce,0.0674107204695407,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co12Cu39_sample_431,Ce2Co4Cu13,2:17,1,30,57x30,57,R3m,0.0513550249218551,True,False,False,2,True,True,Th2Zn17,0.039605488325578475,,True,False
+Ce4Co8Cu26_sample_210,Ce2Co4Cu13,2:17,2,5,38x5,38,C2/m,0.0805314627536519,False,False,False,2,True,True,Th2Zn17,0.04470708371574047,,True,False
+Ce4Co8Cu26_sample_273,Ce2Co4Cu13,2:17,3,4,38x4,38,C2/m,0.049423810522689,False,False,False,2,True,True,Th2Zn17,0.04165830902464401,,True,False
+Ce6Co12Cu39_sample_588,Ce2Co4Cu13,2:17,4,1,57x1,57,R3m,0.0690096754506537,False,False,False,2,True,True,Th2Zn17,0.035028970450243876,,True,False
+Ce16Co32Cu24_sample_1595,Ce2Co4Cu3,2:7,1,6,72x6,72,Fddd,0.0797637745373825,True,False,False,2,True,False,,,,True,False
+Ce4Co8Cu6_sample_383,Ce2Co4Cu3,2:7,2,4,18x4,18,C2/m,0.0894923607672002,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_213,Ce2Co4Cu3,2:7,3,2,18x2,18,C2/m,0.0836633233010467,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_234,Ce2Co4Cu3,2:7,4,2,18x2,18,C2/m,0.0643382988675784,False,False,False,2,True,False,,,,False,False
+Ce2Co4Cu3_sample_81,Ce2Co4Cu3,2:7,5,1,9x1,9,Pm,0.0920951171357794,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_253,Ce2Co4Cu3,2:7,6,1,18x1,18,C2/m,0.0803140234349915,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_284,Ce2Co4Cu3,2:7,7,1,18x1,18,Cmmm,0.071402522311428,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_327,Ce2Co4Cu3,2:7,8,1,18x1,18,C2/m,0.0953163629992629,False,False,False,2,True,False,,,,False,False
+Ce4Co8Cu6_sample_364,Ce2Co4Cu3,2:7,9,1,18x1,18,C2/m,0.0240792698877711,False,False,False,2,True,False,,,,False,False
+Ce8Co16Cu12_sample_704,Ce2Co4Cu3,2:7,10,1,36x1,36,Fmmm,0.0788979080380592,False,False,False,2,True,False,,,,True,False
+Ce2Co4Cu7_sample_63,Ce2Co4Cu7,other,1,1,13x1,13,P1,0.0638634039863396,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Co30Cu12_sample_1120,Ce2Co5Cu2,2:7,1,9,54x9,54,R-3m,0.0138973183596647,True,False,False,2,True,True,Gd2Co7,0.015609852381006444,,True,True
+Ce4Co10Cu4_sample_329,Ce2Co5Cu2,2:7,2,9,18x9,18,C2/m,0.0902422658979876,False,False,False,2,True,False,,,,False,False
+Ce8Co20Cu8_sample_621,Ce2Co5Cu2,2:7,3,5,36x5,36,P6_3/mmc,0.013882275250094,False,False,False,2,True,True,Ce2Ni7,0.019485090595161417,,True,True
+Ce4Co10Cu4_sample_273,Ce2Co5Cu2,2:7,4,4,18x4,18,C2/m,0.0880320391319521,False,False,False,2,True,False,,,,False,False
+Ce4Co10Cu4_sample_359,Ce2Co5Cu2,2:7,5,1,18x1,18,C2/m,0.0995063126308651,False,False,False,2,True,False,,,,False,False
+Ce8Co20Cu8_sample_705,Ce2Co5Cu2,2:7,6,1,36x1,36,Pnma,0.0883071016014709,False,False,False,2,True,False,,,,True,False
+Ce8Co20Cu12_sample_701,Ce2Co5Cu3,other,1,4,40x4,40,Ibam,0.084119899957508,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co10Cu8_sample_229,Ce2Co5Cu4,other,1,2,22x2,22,C2/m,0.0640825682405133,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co5Cu4_sample_151,Ce2Co5Cu4,other,2,1,11x1,11,Pmm2,0.0979691610526912,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Co5Cu4_sample_167,Ce2Co5Cu4,other,3,1,11x1,11,P2/m,0.0999278938184061,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Co18Cu3_sample_493,Ce2Co6Cu,2:7,1,57,18x1 27x56,27,R-3m,0.0886355522071167,True,False,False,2,True,False,,,,False,True
+Ce4Co12Cu2_sample_222,Ce2Co6Cu,2:7,2,3,18x3,18,C2/m,0.0722945574422135,False,False,False,2,True,False,,,,False,False
+Ce12Co36Cu6_sample_1128,Ce2Co6Cu,2:7,3,1,54x1,54,R-3m,0.0891943747971361,False,False,False,2,True,False,,,,True,True
+Ce12Co36Cu6_sample_1153,Ce2Co6Cu,2:7,4,1,54x1,54,R-3m,0.0139725803716965,False,False,False,2,True,True,Gd2Co7,0.004943972378809462,,True,True
+Ce4Co12Cu22_sample_332,Ce2Co6Cu11,2:17,1,31,38x31,38,P6_3/mmc,0.0774289804333459,True,False,False,2,True,True,Th2Ni17 mp-2216,0.008215533492885393,,True,True
+Ce6Co18Cu33_sample_550,Ce2Co6Cu11,2:17,2,11,57x11,57,R-3m,0.0528044023908971,False,False,False,2,True,True,Th2Zn17,0.05212163144922574,,True,True
+Ce6Co18Cu33_sample_454,Ce2Co6Cu11,2:17,3,5,57x5,57,R-3m,0.0793669297483645,False,False,False,2,True,True,Th2Zn17,0.01944146191588181,,True,True
+Ce4Co12Cu22_sample_254,Ce2Co6Cu11,2:17,4,1,38x1,38,C2/m,0.076991404676467,False,False,False,2,True,True,Th2Zn17,0.059182046792633634,,True,False
+Ce4Co12Cu22_sample_306,Ce2Co6Cu11,2:17,5,1,38x1,38,P-62c,0.0678623309330898,False,False,False,2,True,True,Th2Ni17 mp-2216,0.025196419571859335,,True,False
+Ce4Co12Cu22_sample_399,Ce2Co6Cu11,2:17,6,1,38x1,38,P6_3/mmc,0.0598940354133383,False,False,False,2,True,True,Th2Ni17 mp-2216,0.04179052813008483,,True,True
+Ce12Co42_sample_1032,Ce2Co7,2:7,1,200,54x200,54,R-3m,0.0002676929418835,False,False,True,2,True,True,Gd2Co7,0.005080405540238237,,True,True
+Ce8Co28_sample_725,Ce2Co7,2:7,2,200,36x200,36,P6_3/mmc,0.0002621368422478,True,True,True,2,True,True,Ce2Ni7,0.007254721127126766,,True,True
+Ce2Co7_sample_127,Ce2Co7,2:7,3,176,9x176,9,P-3m1,0.0845990551235783,False,False,True,2,True,False,,,,False,False
+Ce4Co14_sample_366,Ce2Co7,2:7,4,3,18x3,18,C2/m,0.060117545830632,False,False,True,2,True,False,,,,False,False
+Ce4Co14_sample_257,Ce2Co7,2:7,5,3,18x3,18,C2/m,0.0380932623521395,False,False,True,2,True,False,,,,False,False
+Ce4Co14_sample_225,Ce2Co7,2:7,6,2,18x2,18,C2/m,0.0422739684756907,False,False,True,2,True,False,,,,False,False
+Ce4Co14_sample_207,Ce2Co7,2:7,7,1,18x1,18,R-3m,0.0760517738441242,False,False,True,2,True,False,,,,False,True
+Ce4Co14_sample_231,Ce2Co7,2:7,8,1,18x1,18,P2_1,0.0624126057211365,False,False,True,2,True,False,,,,False,False
+Ce4Co14_sample_368,Ce2Co7,2:7,9,1,18x1,18,C2/m,0.0885053732884772,False,False,True,2,True,False,,,,False,False
+Ce18Co63Cu9_sample_1676,Ce2Co7Cu,other,1,1,90x1,90,R-3m,0.0650621943436947,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Co63Cu9_sample_1681,Ce2Co7Cu,other,2,1,90x1,90,R-3m,0.0817712979696785,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Co63Cu9_sample_1707,Ce2Co7Cu,other,3,1,90x1,90,R-3m,0.086582452296144,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Co63Cu9_sample_1729,Ce2Co7Cu,other,4,1,90x1,90,R-3m,0.0725201196061615,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Co63Cu9_sample_1735,Ce2Co7Cu,other,5,1,90x1,90,R-3m,0.0643989903349371,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co14Cu2_sample_221,Ce2Co7Cu,other,6,1,20x1,20,Cm,0.0904555575567654,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co14Cu20_sample_252,Ce2Co7Cu10,2:17,1,1,38x1,38,C2/m,0.0627602528059908,True,False,False,2,True,True,Th2Zn17,0.024002390426394647,,True,False
+Ce4Co14Cu4_sample_347,Ce2Co7Cu2,other,1,7,22x7,22,Imm2,0.0920651144843779,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co24Cu27_sample_555,Ce2Co8Cu9,2:17,1,29,57x29,57,R-3m,0.0747355950592448,True,False,False,2,True,True,Th2Zn17,0.044281900579897955,,True,True
+Ce4Co16Cu18_sample_379,Ce2Co8Cu9,2:17,2,6,38x6,38,P6_3/mmc,0.0739596228619557,False,False,False,2,True,True,Th2Ni17 mp-2216,0.03518028222013114,,True,True
+Ce12Co54_sample_1174,Ce2Co9,other,1,1,66x1,66,R-3c,0.0853439221221888,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co18_sample_274,Ce2Co9,other,2,1,22x1,22,C2/m,0.0974162928241557,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co36Cu12_sample_656,Ce2Co9Cu3,other,1,2,56x2,56,Cmcm,0.0979883817332982,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co27Cu24_sample_472,Ce2Co9Cu8,2:17,1,31,57x31,57,R-3m,0.0621069911517325,True,False,False,2,True,True,Th2Zn17,0.02921694290817783,,True,True
+Ce6Co27Cu24_sample_413,Ce2Co9Cu8,2:17,2,22,57x22,57,R-3m,0.0742267274687146,False,False,False,2,True,True,Th2Zn17,0.013581992251863446,,True,True
+Ce4Co18Cu16_sample_340,Ce2Co9Cu8,2:17,3,1,38x1,38,P6_3/mmc,0.0580954299729862,False,False,False,2,True,True,Th2Ni17 mp-2216,0.005804383257437829,,True,True
+Ce2Co1Cu10_sample_194,Ce2CoCu10,other,1,10,13x10,13,P-3m1,0.0817659028574356,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co1Cu10_sample_10,Ce2CoCu10,other,2,1,13x1,13,P-1,0.0859632569015661,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Co3Cu36_sample_527,Ce2CoCu12,other,1,14,30x1 45x13,45,R-3m,0.0818169205365077,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Co4Cu56_sample_627,Ce2CoCu14,other,1,6,68x6,68,P4_2/mnm,0.0646241798482817,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Co4Cu56_sample_624,Ce2CoCu14,other,2,3,68x3,68,P4_2/mnm,0.0752742943344507,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co4Cu56_sample_616,Ce2CoCu14,other,3,2,68x2,68,P4_2/mnm,0.0493360349488156,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co2Cu28_sample_252,Ce2CoCu14,other,4,1,34x1,34,C2/m,0.0627413542522118,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co4Cu56_sample_739,Ce2CoCu14,other,5,1,68x1,68,P2_1/c,0.0490953414332149,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co4Cu60_sample_697,Ce2CoCu15,2:17,1,1,72x1,72,P1,0.0822505928978347,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co4Cu60_sample_760,Ce2CoCu15,2:17,2,1,72x1,72,I4/mmm,0.0856618759223595,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Co2Cu32_sample_281,Ce2CoCu16,2:17,1,102,38x102,38,P-3m1,0.0264074434218595,True,True,False,2,True,True,Th2Ni17 mp-2216,0.03751913542540541,,True,False
+Ce6Co3Cu48_sample_437,Ce2CoCu16,2:17,2,55,57x55,57,R3m,0.0297913533675145,False,False,False,2,True,True,Th2Zn17,0.04863034773817679,,True,False
+Ce8Co4Cu100_sample_650,Ce2CoCu25,1:13,1,20,112x20,112,Fm-3,0.0200809570242302,True,False,False,1,True,True,NaZn13 mp-30559,0.009321772225189739,,True,False
+Ce2Co1Cu25_sample_167,Ce2CoCu25,1:13,2,1,28x1,28,P-3m1,0.0797077039034931,False,False,False,1,True,False,,,,False,False
+Ce6Co3Cu9_sample_475,Ce2CoCu3,1:2,1,208,18x200 36x8,18,R-3m,0.0137849541103525,True,True,False,1,True,True,MgCu2,0.02412232250083265,,False,False
+Ce4Co2Cu6_sample_244,Ce2CoCu3,1:2,2,117,12x117,12,Cm,0.0094275090397076,False,False,False,1,True,False,,,,False,False
+Ce16Co8Cu24_sample_1508,Ce2CoCu3,1:2,3,114,48x114,48,Fmmm,0.035235432256526,False,False,False,1,True,False,,,,True,False
+Ce4Co2Cu6_sample_336,Ce2CoCu3,1:2,4,61,12x57 24x4,12,P6_3/mmc,-0.0233385138231487,False,False,False,1,True,False,,,,False,False
+Ce2Co1Cu3_sample_176,Ce2CoCu3,1:2,5,11,6x11,6,P-3m1,0.0590385496772862,False,False,False,1,True,False,,,,False,False
+Ce2Co1Cu3_sample_129,Ce2CoCu3,1:2,6,10,6x10,6,P-6m2,0.0521397950446162,False,False,False,1,True,False,,,,False,False
+Ce16Co8Cu24_sample_1553,Ce2CoCu3,1:2,7,2,48x2,48,Fmmm,0.0644124937911979,False,False,False,1,True,False,,,,True,False
+Ce2Co1Cu3_sample_165,Ce2CoCu3,1:2,8,2,6x2,6,P4mm,0.0379091031670019,False,False,False,1,True,False,,,,False,False
+Ce4Co2Cu6_sample_274,Ce2CoCu3,1:2,9,2,12x2,12,Cmmm,0.0961813508676938,False,False,False,1,True,False,,,,False,False
+Ce10Co5Cu15_sample_924,Ce2CoCu3,1:2,10,1,30x1,30,P1,0.0836781335374327,False,False,False,1,True,False,,,,False,False
+Ce24Co12Cu36_sample_2324,Ce2CoCu3,1:2,11,1,72x1,72,Cmc2_1,0.0975257479877371,False,False,False,1,True,False,,,,True,False
+Ce36Co18Cu54_sample_3586,Ce2CoCu3,1:2,12,1,108x1,108,R-3c,0.0035148360031697,False,False,False,1,True,False,,,,False,False
+Ce8Co4Cu12_sample_631,Ce2CoCu3,1:2,13,1,24x1,24,Cmmm,0.0950580496147591,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_641,Ce2CoCu3,1:2,14,1,24x1,24,Cmcm,-0.0062460602656248,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_650,Ce2CoCu3,1:2,15,1,24x1,24,C2/m,0.091638896460598,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_659,Ce2CoCu3,1:2,16,1,24x1,24,Pnma,0.0470887205499409,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_660,Ce2CoCu3,1:2,17,1,24x1,24,C2/m,0.0816775259282276,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_669,Ce2CoCu3,1:2,18,1,24x1,24,Pnma,0.0358892710649103,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_672,Ce2CoCu3,1:2,19,1,24x1,24,Pna2_1,0.0845259159893135,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_728,Ce2CoCu3,1:2,20,1,24x1,24,C2/m,0.0270118326629543,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_761,Ce2CoCu3,1:2,21,1,24x1,24,P2_1/c,0.0925114839394718,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_779,Ce2CoCu3,1:2,22,1,24x1,24,C2/m,0.0349418257074734,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_780,Ce2CoCu3,1:2,23,1,24x1,24,Pnma,0.0402024348099312,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_786,Ce2CoCu3,1:2,24,1,24x1,24,Imma,0.0619272225263485,False,False,False,1,True,False,,,,True,False
+Ce8Co4Cu12_sample_797,Ce2CoCu3,1:2,25,1,24x1,24,C2/m,0.0423063734416285,False,False,False,1,True,False,,,,True,False
+Ce6Co3Cu18_sample_559,Ce2CoCu6,2:7,1,68,18x3 27x65,27,R-3m,0.0785738525392568,True,False,False,2,True,False,,,,False,True
+Ce4Co2Cu12_sample_264,Ce2CoCu6,2:7,2,3,18x3,18,C2/m,0.0332798336127992,False,False,False,2,True,False,,,,False,False
+Ce4Co2Cu12_sample_213,Ce2CoCu6,2:7,3,2,18x2,18,P-3m1,0.0916807379630512,False,False,False,2,True,False,,,,False,False
+Ce12Co6Cu36_sample_1055,Ce2CoCu6,2:7,4,1,54x1,54,R-3m,0.0832041879200873,False,False,False,2,True,False,,,,True,True
+Ce12Co6Cu36_sample_1086,Ce2CoCu6,2:7,5,1,54x1,54,R-3m,0.0853324376757884,False,False,False,2,True,False,,,,True,True
+Ce4Co2Cu12_sample_220,Ce2CoCu6,2:7,6,1,18x1,18,C2/m,0.0417557827817389,False,False,False,2,True,False,,,,False,False
+Ce4Co2Cu12_sample_320,Ce2CoCu6,2:7,7,1,18x1,18,C2/m,0.0969803140177389,False,False,False,2,True,False,,,,False,False
+Ce4Co2Cu18_sample_209,Ce2CoCu9,1:5,1,2,24x2,24,Cmmm,0.0247950465482859,True,False,False,1,True,True,CaCu5,0.002587193438278407,,True,False
+Ce6Fe30Co21_sample_466,Ce2Fe10Co7,2:17,1,1,57x1,57,R3m,0.0553068769315208,True,False,False,2,True,True,Th2Zn17,0.032687016798123754,,True,False
+Ce6Fe30Co21_sample_541,Ce2Fe10Co7,2:17,2,1,57x1,57,R3m,0.0739586656645074,False,False,False,2,True,True,Th2Zn17,0.00943994618299601,,True,False
+Ce6Fe30Cu21_sample_497,Ce2Fe10Cu7,2:17,1,2,57x2,57,R3m,0.0799438171422461,True,False,False,2,True,True,Th2Zn17,0.01642768996923124,,True,False
+Ce4Fe22_sample_219,Ce2Fe11,other,1,2,26x2,26,P4_2/mnm,0.0940965241757776,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe22Co12_sample_375,Ce2Fe11Co6,2:17,1,45,38x45,38,P6_3/mmc,0.0663736170158823,True,False,False,2,True,True,Th2Ni17 mp-2216,0.03600823159329823,,True,True
+Ce6Fe33Co18_sample_434,Ce2Fe11Co6,2:17,2,25,57x25,57,R-3m,0.0614275283825275,False,False,False,2,True,True,Th2Zn17,0.03355998276210227,,True,True
+Ce4Fe22Co12_sample_225,Ce2Fe11Co6,2:17,3,1,38x1,38,C2/m,0.0627300305405151,False,False,False,2,True,True,Th2Zn17,0.016207473551204107,,True,False
+Ce6Fe33Co18_sample_520,Ce2Fe11Co6,2:17,4,1,57x1,57,R-3m,0.0737864276014092,False,False,False,2,True,True,Th2Zn17,0.011374263688284052,,True,True
+Ce4Fe26Co8_sample_389,Ce2Fe13Co4,2:17,1,21,38x21,38,C2/m,0.0607204097557412,True,False,False,2,True,True,Th2Zn17,0.024428627170361712,,True,False
+Ce6Fe39Co12_sample_520,Ce2Fe13Co4,2:17,2,15,57x15,57,R3m,0.063149060988116,False,False,False,2,True,True,Th2Zn17,0.033209672069660724,,True,False
+Ce6Fe39Co12_sample_461,Ce2Fe13Co4,2:17,3,2,57x2,57,R3m,0.0598353067934666,False,False,False,2,True,True,Th2Zn17,0.024001729914679408,,True,False
+Ce6Fe39Co12_sample_401,Ce2Fe13Co4,2:17,4,1,57x1,57,R3m,0.0625341015704099,False,False,False,2,True,True,Th2Zn17,0.027717370215787077,,True,False
+Ce6Fe39Cu12_sample_528,Ce2Fe13Cu4,2:17,1,5,57x5,57,R3m,0.0807311803280783,True,False,False,2,True,True,Th2Zn17,0.013229379998549637,,True,False
+Ce6Fe39Cu12_sample_482,Ce2Fe13Cu4,2:17,2,1,57x1,57,R3m,0.0840924989278708,False,False,False,2,True,True,Th2Zn17,0.010723802332283773,,True,False
+Ce8Fe56Co4_sample_656,Ce2Fe14Co,other,1,1,68x1,68,P4_2/mnm,0.0931894187570631,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe28Co4Cu2_sample_205,Ce2Fe14Co2Cu,2:17,1,23,38x23,38,C2/m,0.0924199266909331,True,False,False,2,True,True,Th2Zn17,0.02868533201750664,,True,False
+Ce4Fe28Co4Cu2_sample_323,Ce2Fe14Co2Cu,2:17,2,6,38x6,38,C2/m,0.0691553812439959,False,False,False,2,True,True,Th2Zn17,0.02573579181047014,,True,False
+Ce6Fe42Co9_sample_492,Ce2Fe14Co3,2:17,1,176,57x176,57,R-3m,0.0513744009140822,True,True,False,2,True,True,Th2Zn17,0.022908161146761953,,True,True
+Ce4Fe28Co6_sample_234,Ce2Fe14Co3,2:17,2,167,38x167,38,P6_3/mmc,0.0501471136885563,False,False,False,2,True,True,Th2Ni17 mp-2216,0.015871701988757068,,True,True
+Ce6Fe45Co6_sample_432,Ce2Fe15Co2,2:17,1,195,38x10 57x185,57,R-3m,0.0710480236550824,True,True,False,2,True,True,Th2Zn17,0.023692443883563886,,True,True
+Ce4Fe30Co4_sample_392,Ce2Fe15Co2,2:17,2,175,38x175,38,P6_3/mmc,0.0717781644656932,False,False,False,2,True,True,Th2Ni17 mp-2216,0.022015098588259185,,True,True
+Ce4Fe30Co4_sample_222,Ce2Fe15Co2,2:17,3,2,38x2,38,C2/m,0.051744330917558,False,False,False,2,True,True,Th2Zn17,0.03285271518311861,,True,False
+Ce4Fe30Cu4_sample_280,Ce2Fe15Cu2,2:17,1,164,38x164,38,P6_3/mmc,0.0738817238250783,True,True,False,2,True,True,Th2Ni17 mp-2216,0.02064061975242763,,True,True
+Ce6Fe45Cu6_sample_506,Ce2Fe15Cu2,2:17,2,153,38x10 57x143,57,R-3m,0.0709275501611659,False,False,False,2,True,True,Th2Zn17,0.025296207132447807,,True,True
+Ce4Fe30Cu4_sample_222,Ce2Fe15Cu2,2:17,3,3,38x3,38,P2_1/c,0.0738667358309593,False,False,False,2,True,True,Th2Zn17,0.018971902014256584,,True,False
+Ce6Fe48Cu3_sample_491,Ce2Fe16Cu,2:17,1,127,38x1 57x126,57,R3m,0.0633839270889132,True,True,False,2,True,True,Th2Zn17,0.0219705063650682,,True,False
+Ce4Fe32Cu2_sample_390,Ce2Fe16Cu,2:17,2,30,38x30,38,P-3m1,0.0646346576730667,False,False,False,2,True,True,Th2Ni17 mp-2216,0.019272054928095545,,True,False
+Ce4Fe32Cu2_sample_377,Ce2Fe16Cu,2:17,3,3,38x3,38,C2/m,0.0677063896035558,False,False,False,2,True,True,Th2Zn17,0.027319469903992668,,True,False
+Ce4Fe34_sample_275,Ce2Fe17,2:17,1,200,38x200,38,P6_3/mmc,0.0452351988820202,True,True,True,2,True,True,Th2Ni17 mp-2216,0.020973144337289713,,True,True
+Ce6Fe51_sample_489,Ce2Fe17,2:17,2,173,57x173,57,R-3m,0.0445277118584954,False,False,True,2,True,True,Th2Zn17,0.024812190059283673,,True,True
+Ce4Fe46Co2_sample_228,Ce2Fe23Co,1:12,1,4,52x4,52,C2/m,0.0538356794253716,True,False,False,2,True,True,ThMn12 mp-1104899,0.007246642107419812,,True,False
+Ce4Fe46Cu2_sample_394,Ce2Fe23Cu,1:12,1,5,52x5,52,C2/m,0.0676708569123235,True,False,False,2,True,True,ThMn12 mp-1104899,0.00977046722139339,,True,False
+Ce8Fe100Co4_sample_619,Ce2Fe25Co,1:13,1,48,112x48,112,Fm-3,0.0972690397012609,True,False,False,1,True,True,NaZn13 mp-30559,0.012818519202353383,,True,False
+Ce6Fe6Co36Cu9_sample_475,Ce2Fe2Co12Cu3,2:17,1,162,57x162,57,R-3m,0.0680681808825832,True,True,False,2,True,True,Th2Zn17,0.029017156665511336,,True,True
+Ce4Fe4Co24Cu6_sample_223,Ce2Fe2Co12Cu3,2:17,2,56,38x56,38,P6_3/mmc,0.0577455743557302,False,False,False,2,True,True,Th2Ni17 mp-2216,0.02588642425499471,,True,True
+Ce4Fe4Co24Cu6_sample_288,Ce2Fe2Co12Cu3,2:17,3,1,38x1,38,C2/m,0.0454041609508584,False,False,False,2,True,True,Th2Zn17,0.019956758255059784,,True,False
+Ce4Fe4Co28Cu2_sample_328,Ce2Fe2Co14Cu,2:17,1,6,38x6,38,C2/m,0.0353654035944958,True,False,False,2,True,True,Th2Zn17,0.01776072739054582,,True,False
+Ce4Fe4Co28Cu2_sample_206,Ce2Fe2Co14Cu,2:17,2,5,38x5,38,C2/m,0.0185448197826978,False,False,False,2,True,True,Th2Zn17,0.01738455504673927,,True,False
+Ce4Fe4Co28Cu2_sample_375,Ce2Fe2Co14Cu,2:17,3,1,38x1,38,Cm,0.0178682096371719,False,False,False,2,True,True,Th2Zn17,0.01348902624842758,,True,False
+Ce6Fe6Co45_sample_487,Ce2Fe2Co15,2:17,1,199,57x199,57,R-3m,-0.0034659843488528,True,True,False,2,True,True,Th2Zn17,0.007742153842136075,,True,True
+Ce4Fe4Co30_sample_275,Ce2Fe2Co15,2:17,2,170,38x170,38,P6_3/mmc,0.0006527439170769,False,False,False,2,True,True,Th2Ni17 mp-2216,0.004341749338550156,,True,True
+Ce4Fe4Co30_sample_395,Ce2Fe2Co15,2:17,3,8,38x8,38,C2/m,0.0090074851195059,False,False,False,2,True,True,Th2Zn17,0.008608634278596074,,True,False
+Ce4Fe4Co30_sample_228,Ce2Fe2Co15,2:17,4,2,38x2,38,C2/m,0.0095483188013929,False,False,False,2,True,True,Th2Zn17,0.01412295053704197,,True,False
+Ce4Fe4Co6Cu10_sample_323,Ce2Fe2Co3Cu5,1:5,1,1,24x1,24,C2/m,0.0791980735873492,True,False,False,1,True,False,,,,True,False
+Ce8Fe8Co20_sample_756,Ce2Fe2Co5,2:7,1,4,36x4,36,P6_3/mmc,0.0316219637484384,True,False,False,2,True,True,Ce2Ni7,0.012859029822164697,,True,True
+Ce12Fe12Co30_sample_1023,Ce2Fe2Co5,2:7,2,2,54x2,54,R-3m,0.0315975877190583,False,False,False,2,True,True,Gd2Co7,0.00784130620943229,,True,True
+Ce4Fe4Co10_sample_216,Ce2Fe2Co5,2:7,3,1,18x1,18,P6_3/mmc,0.088869074855773,False,False,False,2,True,False,,,,False,True
+Ce4Fe4Co10_sample_326,Ce2Fe2Co5,2:7,4,1,18x1,18,C2/m,0.0981271004992062,False,False,False,2,True,False,,,,False,False
+Ce4Fe6Co2_sample_280,Ce2Fe3Co,1:2,1,200,12x200,12,P6_3/mmc,0.0197584962478964,True,True,False,1,True,False,,,,False,False
+Ce6Fe9Co3_sample_476,Ce2Fe3Co,1:2,2,190,18x189 36x1,18,R-3m,0.0094846733909948,False,False,False,1,True,True,MgCu2,0.001769622497770836,,False,False
+Ce8Fe12Co4_sample_632,Ce2Fe3Co,1:2,3,2,24x2,24,Cmmm,0.0508594043287138,False,False,False,1,True,False,,,,True,False
+Ce12Fe18Co6_sample_1040,Ce2Fe3Co,1:2,4,1,36x1,36,R-3m,0.0895104073876504,False,False,False,1,True,False,,,,False,False
+Ce8Fe12Co4_sample_685,Ce2Fe3Co,1:2,5,1,24x1,24,Immm,0.0805359626516504,False,False,False,1,True,False,,,,True,False
+Ce6Fe9Co36Cu6_sample_418,Ce2Fe3Co12Cu2,2:17,1,81,38x1 57x80,57,R-3m,0.0368098884168566,True,False,False,2,True,True,Th2Zn17,0.011929967269653986,,True,True
+Ce4Fe6Co24Cu4_sample_266,Ce2Fe3Co12Cu2,2:17,2,31,38x31,38,P6_3/mmc,0.0452943196817095,False,False,False,2,True,True,Th2Ni17 mp-2216,0.009017280149109717,,True,True
+Ce6Fe9Co42_sample_402,Ce2Fe3Co14,2:17,1,185,57x185,57,R-3m,0.0198264843120953,True,True,False,2,True,True,Th2Zn17,0.008978781321539862,,True,True
+Ce4Fe6Co28_sample_357,Ce2Fe3Co14,2:17,2,181,38x181,38,P6_3/mmc,0.0271617369520829,False,False,False,2,True,True,Th2Ni17 mp-2216,0.007257738913453616,,True,True
+Ce2Fe3Co3_sample_180,Ce2Fe3Co3,1:3,1,1,8x1,8,Pm,0.0941472493666703,True,False,False,1,True,False,,,,False,False
+Ce4Fe6Co14_sample_335,Ce2Fe3Co7,1:5,1,6,24x6,24,Cmmm,0.061193338831567,True,False,False,1,True,True,CaCu5,0.049004324378205955,,True,False
+Ce4Fe6Co14_sample_357,Ce2Fe3Co7,1:5,2,3,24x3,24,Cmmm,0.0608917742932815,False,False,False,1,True,True,CaCu5,0.03585831973659351,,True,False
+Ce2Fe3Co7_sample_154,Ce2Fe3Co7,1:5,3,1,12x1,12,Pm,0.0986928571349421,False,False,False,1,True,False,,,,True,False
+Ce2Fe3Co8_sample_188,Ce2Fe3Co8,other,1,5,13x5,13,P-3m1,0.0877961557727233,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe9Cu3_sample_544,Ce2Fe3Cu,1:2,1,182,18x173 36x9,18,R-3m,0.0378041055133735,True,True,False,1,True,True,MgCu2,0.0062358377485506235,,False,False
+Ce4Fe6Cu2_sample_228,Ce2Fe3Cu,1:2,2,151,12x151,12,P6_3/mmc,0.0376382661444406,False,False,False,1,True,False,,,,False,False
+Ce4Fe6Cu2_sample_317,Ce2Fe3Cu,1:2,3,46,12x46,12,Cm,0.0416368641756869,False,False,False,1,True,False,,,,False,False
+Ce16Fe24Cu8_sample_1414,Ce2Fe3Cu,1:2,4,7,48x7,48,Fmmm,0.0468306479562056,False,False,False,1,True,False,,,,True,False
+Ce18Fe27Cu9_sample_1695,Ce2Fe3Cu,1:2,5,3,54x3,54,R-3m,0.0960583869942363,False,False,False,1,True,False,,,,False,False
+Ce18Fe27Cu9_sample_1733,Ce2Fe3Cu,1:2,6,2,54x2,54,R-3m,0.0585068360549549,False,False,False,1,True,False,,,,False,False
+Ce8Fe12Cu4_sample_741,Ce2Fe3Cu,1:2,7,2,24x2,24,Cm,0.0868407521535247,False,False,False,1,True,False,,,,True,False
+Ce8Fe12Cu4_sample_677,Ce2Fe3Cu,1:2,8,1,24x1,24,Pmn2_1,0.075394059841972,False,False,False,1,True,False,,,,True,False
+Ce6Fe9Cu42_sample_564,Ce2Fe3Cu14,2:17,1,199,57x199,57,R-3m,0.0787874467228253,True,True,False,2,True,True,Th2Zn17,0.021056814741826087,,True,True
+Ce4Fe6Cu28_sample_237,Ce2Fe3Cu14,2:17,2,192,38x192,38,P6_3/mmc,0.0678074296350974,False,False,False,2,True,True,Th2Ni17 mp-2216,0.015000018964502385,,True,True
+Ce4Fe6Cu14_sample_234,Ce2Fe3Cu7,1:5,1,5,24x5,24,Cmmm,0.0842633942002368,True,False,False,1,True,True,CaCu5,0.0057071797980158745,,True,False
+Ce2Fe3Cu7_sample_84,Ce2Fe3Cu7,1:5,2,1,12x1,12,Pmm2,0.0661372328523016,False,False,False,1,True,True,CaCu5,0.01443907464627592,,True,False
+Ce4Fe6Cu14_sample_257,Ce2Fe3Cu7,1:5,3,1,24x1,24,P6/mmm,0.0261657116398238,False,False,False,1,True,False,,,,True,True
+Ce6Fe12Co33_sample_467,Ce2Fe4Co11,other,1,1,51x1,51,R-3m,0.0800424132472921,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe12Co39_sample_521,Ce2Fe4Co13,2:17,1,26,57x26,57,R3m,0.0226406585462123,True,False,False,2,True,True,Th2Zn17,0.012159734452948177,,True,False
+Ce4Fe8Co26_sample_385,Ce2Fe4Co13,2:17,2,16,38x16,38,C2/m,0.0309389724112282,False,False,False,2,True,True,Th2Zn17,0.029765930339700403,,True,False
+Ce4Fe8Co26_sample_392,Ce2Fe4Co13,2:17,3,10,38x10,38,C2/m,0.017088984101975,False,False,False,2,True,True,Th2Zn17,0.025754156504433107,,True,False
+Ce4Fe8Co6_sample_330,Ce2Fe4Co3,2:7,1,20,18x20,18,C2/m,0.0696460734182033,True,False,False,2,True,False,,,,False,False
+Ce4Fe10Co24_sample_370,Ce2Fe5Co12,2:17,1,194,38x194,38,P6_3/mmc,0.03905803499756,True,True,False,2,True,True,Th2Ni17 mp-2216,0.010630723023033594,,True,True
+Ce6Fe15Co36_sample_549,Ce2Fe5Co12,2:17,2,99,57x99,57,R-3m,0.0321342143902436,False,False,False,2,True,True,Th2Zn17,0.008110429396024382,,True,True
+Ce12Fe30Co12_sample_1150,Ce2Fe5Co2,2:7,1,15,54x15,54,R-3m,0.0638693151043774,True,False,False,2,True,True,Gd2Co7,0.01133083320129574,,True,True
+Ce4Fe10Co4_sample_314,Ce2Fe5Co2,2:7,2,2,18x2,18,C2/m,0.0820838511434077,False,False,False,2,True,False,,,,False,False
+Ce4Fe10Co4_sample_395,Ce2Fe5Co2,2:7,3,1,18x1,18,P6_3/mmc,0.0607055791987064,False,False,False,2,True,False,,,,False,True
+Ce2Fe5Co5_sample_122,Ce2Fe5Co5,1:5,1,36,12x36,12,Pmmm,0.0564593519973147,True,False,False,1,True,True,CaCu5,0.0013939416157550987,,True,False
+Ce2Fe5Co5_sample_157,Ce2Fe5Co5,1:5,2,1,12x1,12,Pm,0.0586992548733944,False,False,False,1,True,False,,,,True,False
+Ce4Fe10Co10_sample_338,Ce2Fe5Co5,1:5,3,1,24x1,24,Cmmm,0.0785465670239663,False,False,False,1,True,True,CaCu5,0.06049095646871382,,True,False
+Ce4Fe10Co10_sample_346,Ce2Fe5Co5,1:5,4,1,24x1,24,Imm2,0.0639794726817793,False,False,False,1,True,True,CaCu5,0.0065346253721261915,,True,False
+Ce4Fe10Cu24_sample_343,Ce2Fe5Cu12,2:17,1,181,38x181,38,P6_3/mmc,0.0834888117972049,True,True,False,2,True,True,Th2Ni17 mp-2216,0.010710818761793982,,True,True
+Ce6Fe15Cu36_sample_402,Ce2Fe5Cu12,2:17,2,145,57x145,57,R-3m,0.0928611584358895,False,False,False,2,True,True,Th2Zn17,0.021789662211010464,,True,True
+Ce2Fe5Cu5_sample_159,Ce2Fe5Cu5,1:5,1,11,12x11,12,Pmmm,0.0903808165579694,True,False,False,1,True,True,CaCu5,0.02013702627598354,,True,False
+Ce2Fe5Cu5_sample_52,Ce2Fe5Cu5,1:5,2,1,12x1,12,Pmmm,0.079498089838781,False,False,False,1,True,True,CaCu5,0.004686819958623443,,True,False
+Ce12Fe36Co6_sample_1153,Ce2Fe6Co,2:7,1,3,54x3,54,R-3m,0.0349695972882527,True,False,False,2,True,True,Gd2Co7,0.01238241596330835,,True,True
+Ce4Fe12Co2_sample_242,Ce2Fe6Co,2:7,2,3,18x3,18,C2/m,0.0885024400550897,False,False,False,2,True,False,,,,False,False
+Ce4Fe12Co2_sample_222,Ce2Fe6Co,2:7,3,2,18x2,18,C2/m,0.090853131958157,False,False,False,2,True,False,,,,False,False
+Ce6Fe18Co33_sample_564,Ce2Fe6Co11,2:17,1,17,57x17,57,R-3m,0.0468244254879818,True,False,False,2,True,True,Th2Zn17,0.02695325139793188,,True,True
+Ce4Fe12Co22_sample_377,Ce2Fe6Co11,2:17,2,4,38x4,38,C2/m,0.047467418447027,False,False,False,2,True,True,Th2Zn17,0.01888352933040222,,True,False
+Ce6Fe18Co33_sample_410,Ce2Fe6Co11,2:17,3,2,57x2,57,R-3m,0.0555698004127585,False,False,False,2,True,True,Th2Zn17,0.00570339103190913,,True,True
+Ce4Fe12Co22_sample_324,Ce2Fe6Co11,2:17,4,1,38x1,38,P6_3/mmc,0.0526237733147462,False,False,False,2,True,True,Th2Ni17 mp-2216,0.009132118909263588,,True,True
+Ce2Fe6Co19_sample_19,Ce2Fe6Co19,1:13,1,1,27x1,27,P4/mmm,0.0962128554801986,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Fe12Cu2_sample_341,Ce2Fe6Cu,2:7,1,3,18x3,18,C2/m,0.0821081022931612,True,False,False,2,True,False,,,,False,False
+Ce4Fe12Cu2_sample_304,Ce2Fe6Cu,2:7,2,2,18x2,18,C2/m,0.0925800368617463,False,False,False,2,True,False,,,,False,False
+Ce12Fe36Cu6_sample_1153,Ce2Fe6Cu,2:7,3,1,54x1,54,R-3m,0.0365576864744879,False,False,False,2,True,True,Gd2Co7,0.012478257354886039,,True,True
+Ce8Fe28_sample_695,Ce2Fe7,2:7,1,200,36x200,36,P6_3/mmc,0.0220461750329405,True,True,False,2,True,True,Ce2Ni7,0.015639182382169863,,True,True
+Ce12Fe42_sample_1058,Ce2Fe7,2:7,2,123,54x123,54,R-3m,0.0220532764598672,False,False,False,2,True,True,Gd2Co7,0.014881461758146244,,True,True
+Ce4Fe14_sample_246,Ce2Fe7,2:7,3,4,9x1 18x3,18,C2/m,0.0946185094004223,False,False,False,2,True,False,,,,False,False
+Ce4Fe14_sample_259,Ce2Fe7,2:7,4,2,18x2,18,C2/m,0.0773446072274878,False,False,False,2,True,False,,,,False,False
+Ce4Fe14_sample_250,Ce2Fe7,2:7,5,1,18x1,18,C2/m,0.085707526774134,False,False,False,2,True,False,,,,False,False
+Ce18Fe63Co9_sample_1650,Ce2Fe7Co,other,1,1,90x1,90,R-3m,0.0697723701143101,True,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe63Co9_sample_1747,Ce2Fe7Co,other,2,1,90x1,90,R-3m,0.0798178148440289,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe14Co20_sample_271,Ce2Fe7Co10,2:17,1,3,38x3,38,C2/m,0.0563942099060929,True,False,False,2,True,True,Th2Zn17,0.014851393532836179,,True,False
+Ce4Fe14Co6_sample_398,Ce2Fe7Co3,1:5,1,10,24x10,24,P6/mmm,0.0761940383775962,True,False,False,1,True,True,CaCu5,9.274222879160425e-14,,True,True
+Ce4Fe14Co6_sample_346,Ce2Fe7Co3,1:5,2,6,24x6,24,Imm2,0.057454116242268,False,False,False,1,True,True,CaCu5,0.009633692245282226,,True,False
+Ce4Fe14Co6_sample_227,Ce2Fe7Co3,1:5,3,1,24x1,24,P6/mmm,0.0750963839394685,False,False,False,1,True,False,,,,True,True
+Ce4Fe14Co6_sample_253,Ce2Fe7Co3,1:5,4,1,24x1,24,P6/mmm,0.0317463903400657,False,False,False,1,True,True,CaCu5,0.00044516033061774444,,True,True
+Ce4Fe14Co6_sample_267,Ce2Fe7Co3,1:5,5,1,24x1,24,P6/mmm,0.0464462618729408,False,False,False,1,True,True,CaCu5,1.0790141283395685e-15,,True,True
+Ce2Fe7Co5_sample_153,Ce2Fe7Co5,other,1,1,14x1,14,Pm,0.092258767234781,True,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe63Cu9_sample_1654,Ce2Fe7Cu,other,1,2,90x2,90,R-3m,0.0868727165259069,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe14Cu2_sample_250,Ce2Fe7Cu,other,2,1,20x1,20,C2/m,0.0734255555427284,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe14Cu6_sample_395,Ce2Fe7Cu3,1:5,1,14,24x14,24,Imm2,0.0632276729890409,True,False,False,1,True,True,CaCu5,0.023493225556543856,,True,False
+Ce4Fe14Cu6_sample_397,Ce2Fe7Cu3,1:5,2,6,24x6,24,P6/mmm,0.073384243462456,False,False,False,1,True,True,CaCu5,8.291602433831802e-16,,True,True
+Ce4Fe14Cu6_sample_245,Ce2Fe7Cu3,1:5,3,2,24x2,24,Cmmm,0.0696499271011861,False,False,False,1,True,True,CaCu5,0.0010010376921105522,,True,False
+Ce2Fe7Cu3_sample_41,Ce2Fe7Cu3,1:5,4,1,12x1,12,Pmm2,0.0719779557462058,False,False,False,1,True,True,CaCu5,0.00477765498355834,,True,False
+Ce2Fe7Cu3_sample_43,Ce2Fe7Cu3,1:5,5,1,12x1,12,P-6m2,0.0735694539061571,False,False,False,1,True,True,CaCu5,0.006386920766246331,,True,False
+Ce6Fe24Co27_sample_423,Ce2Fe8Co9,2:17,1,31,57x31,57,R-3m,0.0465281858211448,True,False,False,2,True,True,Th2Zn17,0.03400660502580347,,True,True
+Ce6Fe24Co27_sample_492,Ce2Fe8Co9,2:17,2,8,57x8,57,R-3m,0.0625602934005377,False,False,False,2,True,True,Th2Zn17,0.005345984440096722,,True,True
+Ce4Fe16Co18_sample_271,Ce2Fe8Co9,2:17,3,4,38x4,38,P6_3/mmc,0.0569436328677759,False,False,False,2,True,True,Th2Ni17 mp-2216,0.009444103128877186,,True,True
+Ce4Fe18Co2_sample_329,Ce2Fe9Co,1:5,1,1,24x1,24,Cmmm,0.0332815778529931,True,False,False,1,True,True,CaCu5,0.002039526550363622,,True,False
+Ce4Fe18Co14Cu2_sample_367,Ce2Fe9Co7Cu,2:17,1,1,38x1,38,Cm,0.0849689423838881,True,False,False,2,True,True,Th2Zn17,0.0368093475294216,,True,False
+Ce6Fe27Co24_sample_461,Ce2Fe9Co8,2:17,1,16,57x16,57,R-3m,0.0782082228017001,True,False,False,2,True,True,Th2Zn17,0.00877421136599083,,True,True
+Ce6Fe27Co24_sample_561,Ce2Fe9Co8,2:17,2,8,57x8,57,R-3m,0.0840609389977197,False,False,False,2,True,True,Th2Zn17,0.030244919290624134,,True,True
+Ce4Fe18Co16_sample_202,Ce2Fe9Co8,2:17,3,1,38x1,38,P6_3/mmc,0.0864808568695182,False,False,False,2,True,True,Th2Ni17 mp-2216,0.032484399973751084,,True,True
+Ce4Fe18Co16_sample_397,Ce2Fe9Co8,2:17,4,1,38x1,38,C2/m,0.0545675121006302,False,False,False,2,True,True,Th2Zn17,0.037882215410174,,True,False
+Ce6Fe27Cu24_sample_404,Ce2Fe9Cu8,2:17,1,26,57x26,57,R-3m,0.0864215661995481,True,False,False,2,True,True,Th2Zn17,0.0165079535529099,,True,True
+Ce2Fe1Co10_sample_168,Ce2FeCo10,other,1,2,13x2,13,P-3m1,0.073199562317146,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe1Co10_sample_142,Ce2FeCo10,other,2,1,13x1,13,P-3m1,0.0694922437864167,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe4Co52_sample_600,Ce2FeCo13,other,1,2,64x2,64,P4_2/mnm,0.0286866184079896,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe1Co13_sample_46,Ce2FeCo13,other,2,1,16x1,16,P6/mmm,0.0747629580569663,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe2Co30_sample_298,Ce2FeCo15,2:17,1,195,36x195,36,P6_3/mmc,0.0959262693708788,True,True,False,2,False,False,,,reduced formula differs from the template after the mapping,False,True
+Ce6Fe3Co45_sample_461,Ce2FeCo15,2:17,2,110,54x110,54,R-3m,0.0993281616376176,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,True
+Ce2Fe1Co15_sample_36,Ce2FeCo15,2:17,3,3,18x3,18,Pmmm,0.0953727528553322,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe3Co45Cu3_sample_476,Ce2FeCo15Cu,2:17,1,6,57x6,57,R3m,0.0071914789442517,True,False,False,2,True,True,Th2Zn17,0.01246571268330253,,True,False
+Ce6Fe3Co48_sample_541,Ce2FeCo16,2:17,1,148,57x148,57,R3m,-0.0080526367128499,True,True,False,2,True,True,Th2Zn17,0.0075044547446958855,,True,False
+Ce4Fe2Co32_sample_374,Ce2FeCo16,2:17,2,113,38x113,38,P-3m1,-0.0047549165937438,False,False,False,2,True,True,Th2Ni17 mp-2216,0.004846435598668931,,True,False
+Ce4Fe2Co32Cu2_sample_225,Ce2FeCo16Cu,2:17,1,1,40x1,40,C2/m,0.0878805056095923,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Fe4Co8Cu4_sample_741,Ce2FeCo2Cu,1:2,1,38,24x38,24,Ibam,0.0336050969799109,True,False,False,1,True,False,,,,True,False
+Ce2Fe1Co2Cu1_sample_42,Ce2FeCo2Cu,1:2,2,24,6x24,6,P-4m2,0.05544467473451,False,False,False,1,True,False,,,,False,False
+Ce16Fe8Co16Cu8_sample_1490,Ce2FeCo2Cu,1:2,3,14,48x14,48,Fmmm,0.0456995236751116,False,False,False,1,True,False,,,,True,False
+Ce16Fe8Co16Cu8_sample_1418,Ce2FeCo2Cu,1:2,4,10,48x10,48,Fmmm,0.0194001750343244,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co4Cu2_sample_336,Ce2FeCo2Cu,1:2,5,4,12x4,12,Cm,0.0410571635293419,False,False,False,1,True,False,,,,False,False
+Ce12Fe6Co12Cu6_sample_1017,Ce2FeCo2Cu,1:2,6,1,36x1,36,Pm,0.0910215061669741,False,False,False,1,True,False,,,,False,False
+Ce16Fe8Co16Cu8_sample_1495,Ce2FeCo2Cu,1:2,7,1,48x1,48,Fmmm,0.0937965784378182,False,False,False,1,True,False,,,,True,False
+Ce18Fe9Co18Cu9_sample_1632,Ce2FeCo2Cu,1:2,8,1,54x1,54,R-3m,0.0758464436419102,False,False,False,1,True,False,,,,False,False
+Ce4Fe2Co4Cu2_sample_301,Ce2FeCo2Cu,1:2,9,1,12x1,12,Cm,0.0394209388788699,False,False,False,1,True,False,,,,False,False
+Ce8Fe4Co8Cu4_sample_687,Ce2FeCo2Cu,1:2,10,1,24x1,24,Cmcm,0.0963288722271132,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co6_sample_398,Ce2FeCo3,1:2,1,193,12x193,12,P6_3/mmc,0.0293032934785253,True,True,False,1,True,False,,,,False,False
+Ce6Fe3Co9_sample_464,Ce2FeCo3,1:2,2,180,18x178 36x2,18,R-3m,-0.0074602975960406,False,False,False,1,True,True,MgCu2,0.0070564389776399,,False,False
+Ce16Fe8Co24_sample_1508,Ce2FeCo3,1:2,3,63,48x63,48,Fmmm,0.0501531101412753,False,False,False,1,True,False,,,,True,False
+Ce16Fe8Co24_sample_1475,Ce2FeCo3,1:2,4,5,48x5,48,Fmmm,0.0700971650574181,False,False,False,1,True,False,,,,True,False
+Ce2Fe1Co3_sample_18,Ce2FeCo3,1:2,5,4,6x4,6,P-4m2,0.0957886704925662,False,False,False,1,True,False,,,,False,False
+Ce4Fe2Co6_sample_308,Ce2FeCo3,1:2,6,4,12x4,12,Cm,0.0736674661714376,False,False,False,1,True,False,,,,False,False
+Ce8Fe4Co12_sample_609,Ce2FeCo3,1:2,7,4,24x4,24,Ibam,0.0630159466254593,False,False,False,1,True,False,,,,True,False
+Ce16Fe8Co24_sample_1418,Ce2FeCo3,1:2,8,1,48x1,48,Cmme,0.0898940905307997,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co6_sample_233,Ce2FeCo3,1:2,9,1,12x1,12,C2/m,0.0541070768241446,False,False,False,1,True,False,,,,False,False
+Ce8Fe4Co12_sample_615,Ce2FeCo3,1:2,10,1,24x1,24,C2/m,0.0715653567101281,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Co12_sample_645,Ce2FeCo3,1:2,11,1,24x1,24,C2/m,0.0903239438197217,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co6Cu12_sample_243,Ce2FeCo3Cu6,1:5,1,2,24x2,24,Cmmm,0.0707852657775741,True,False,False,1,True,False,,,,True,False
+Ce2Fe1Co3Cu6_sample_134,Ce2FeCo3Cu6,1:5,2,1,12x1,12,Pm,0.082664996030626,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co6Cu12_sample_310,Ce2FeCo3Cu6,1:5,3,1,24x1,24,Cmmm,0.0577085753256978,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Co10Cu12_sample_202,Ce2FeCo5Cu6,other,1,1,28x1,28,Amm2,0.0743337027221977,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe3Co18_sample_434,Ce2FeCo6,2:7,1,10,27x9 54x1,27,R-3m,0.0925955699315616,True,False,False,2,True,False,,,,False,True
+Ce12Fe6Co36_sample_1008,Ce2FeCo6,2:7,2,5,54x5,54,R-3m,0.0924334327262599,False,False,False,2,True,False,,,,True,True
+Ce12Fe6Co36_sample_1076,Ce2FeCo6,2:7,3,5,54x5,54,R-3m,0.0876214025743793,False,False,False,2,True,False,,,,True,True
+Ce4Fe2Co12_sample_267,Ce2FeCo6,2:7,4,5,18x5,18,C2/m,0.0745543706292808,False,False,False,2,True,False,,,,False,False
+Ce4Fe2Co12_sample_252,Ce2FeCo6,2:7,5,4,18x4,18,P-3m1,0.0949383921994422,False,False,False,2,True,False,,,,False,False
+Ce4Fe2Co12_sample_237,Ce2FeCo6,2:7,6,2,18x2,18,C2/m,0.0713214269015923,False,False,False,2,True,False,,,,False,False
+Ce4Fe2Co12_sample_310,Ce2FeCo6,2:7,7,2,18x2,18,C2/m,0.0763408273618822,False,False,False,2,True,False,,,,False,False
+Ce8Fe4Co24_sample_685,Ce2FeCo6,2:7,8,2,36x2,36,P6_3/mmc,0.0995459486797977,False,False,False,2,True,False,,,,True,True
+Ce18Fe9Co54_sample_1642,Ce2FeCo6,2:7,9,1,81x1,81,R-3m,0.0906792989035168,False,False,False,2,True,False,,,,False,True
+Ce6Fe3Co18_sample_536,Ce2FeCo6,2:7,10,1,27x1,27,P-3m1,0.0902729511206564,False,False,False,2,True,False,,,,False,False
+Ce4Fe2Co18_sample_275,Ce2FeCo9,1:5,1,7,24x7,24,Cmmm,0.0231806347654822,True,False,False,1,True,True,CaCu5,0.022250510934512614,,True,False
+Ce2Fe1Co9_sample_89,Ce2FeCo9,1:5,2,1,12x1,12,Pmmm,0.0252187603408711,False,False,False,1,True,True,CaCu5,0.01003749872163998,,True,False
+Ce4Fe2Cu22_sample_250,Ce2FeCu11,other,1,1,28x1,28,Amm2,0.0341425613943337,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe4Cu100_sample_650,Ce2FeCu25,1:13,1,22,112x22,112,Fm-3,0.0278552720378284,True,False,False,1,True,True,NaZn13 mp-30559,0.010396023611021531,,True,False
+Ce2Fe1Cu25_sample_167,Ce2FeCu25,1:13,2,1,28x1,28,P-3m1,0.0885386074611593,False,False,False,1,True,False,,,,False,False
+Ce2Fe1Cu25_sample_60,Ce2FeCu25,1:13,3,1,28x1,28,P-3m1,0.0609690799906672,False,False,False,1,True,False,,,,False,False
+Ce4Fe2Cu52_sample_383,Ce2FeCu26,1:13,1,1,58x1,58,C2/m,0.0896362984780809,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe3Cu9_sample_599,Ce2FeCu3,1:2,1,210,18x198 36x12,18,R-3m,0.0533448087868673,True,True,False,1,True,True,MgCu2,0.02716184780638495,,False,False
+Ce16Fe8Cu24_sample_1442,Ce2FeCu3,1:2,2,136,48x136,48,Fmmm,0.0856255037592547,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Cu6_sample_260,Ce2FeCu3,1:2,3,110,12x110,12,Cm,0.0130268657839899,False,False,False,1,True,False,,,,False,False
+Ce4Fe2Cu6_sample_262,Ce2FeCu3,1:2,4,67,12x67,12,P6_3/mmc,0.0207308846856812,False,False,False,1,True,False,,,,False,False
+Ce2Fe1Cu3_sample_135,Ce2FeCu3,1:2,5,30,6x30,6,P-6m2,0.0891616368331022,False,False,False,1,True,False,,,,False,False
+Ce2Fe1Cu3_sample_126,Ce2FeCu3,1:2,6,8,6x8,6,P-3m1,0.0987508065221479,False,False,False,1,True,False,,,,False,False
+Ce2Fe1Cu3_sample_13,Ce2FeCu3,1:2,7,4,6x4,6,P4mm,0.0560467816022282,False,False,False,1,True,False,,,,False,False
+Ce8Fe4Cu12_sample_627,Ce2FeCu3,1:2,8,2,24x2,24,C2/m,0.0645601129331099,False,False,False,1,True,False,,,,True,False
+Ce10Fe5Cu15_sample_850,Ce2FeCu3,1:2,9,1,30x1,30,P1,0.0774395026380459,False,False,False,1,True,False,,,,False,False
+Ce12Fe6Cu18_sample_1138,Ce2FeCu3,1:2,10,1,36x1,36,Cm,0.0530993362461585,False,False,False,1,True,False,,,,False,False
+Ce16Fe8Cu24_sample_1525,Ce2FeCu3,1:2,11,1,48x1,48,Fmmm,0.062327409613044,False,False,False,1,True,False,,,,True,False
+Ce20Fe10Cu30_sample_1865,Ce2FeCu3,1:2,12,1,60x1,60,P-1,0.0680299471888103,False,False,False,1,True,False,,,,False,False
+Ce4Fe2Cu6_sample_368,Ce2FeCu3,1:2,13,1,12x1,12,Cm,0.0503514347183846,False,False,False,1,True,False,,,,False,False
+Ce8Fe4Cu12_sample_615,Ce2FeCu3,1:2,14,1,24x1,24,C2/m,0.0809183455641043,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_670,Ce2FeCu3,1:2,15,1,24x1,24,Pnma,0.0586346173313551,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_681,Ce2FeCu3,1:2,16,1,24x1,24,P2_1,0.0623018667286734,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_686,Ce2FeCu3,1:2,17,1,24x1,24,C2/m,0.0627792804922083,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_690,Ce2FeCu3,1:2,18,1,24x1,24,C2/m,0.0892186152703358,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_722,Ce2FeCu3,1:2,19,1,24x1,24,Pnma,0.0719648264371721,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_728,Ce2FeCu3,1:2,20,1,24x1,24,C2/m,0.0681421173769653,False,False,False,1,True,False,,,,True,False
+Ce8Fe4Cu12_sample_765,Ce2FeCu3,1:2,21,1,24x1,24,Cmcm,0.030410788742875,False,False,False,1,True,False,,,,True,False
+Ce2Fe1Cu9_sample_108,Ce2FeCu9,1:5,1,1,12x1,12,P2/m,0.0791644411818373,False,False,False,1,True,False,,,,True,False
+Ce4Fe2Cu18_sample_376,Ce2FeCu9,1:5,2,1,24x1,24,Cmmm,0.0301970270269237,True,False,False,1,True,True,CaCu5,0.0003435063331720289,,True,False
+Ce9Co30_sample_477,Ce3Co10,2:7,1,13,39x13,39,R-3m,0.0988322209128276,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,True
+Ce3Co10Cu2_sample_121,Ce3Co10Cu2,other,1,1,15x1,15,Pm,0.0842016281762478,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co10Cu7_sample_39,Ce3Co10Cu7,other,1,1,20x1,20,P6/mmm,0.0992775941500498,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co11Cu4_sample_153,Ce3Co11Cu4,1:5,1,52,18x52,18,P6/mmm,0.0364152378834433,True,False,False,1,True,True,CaCu5,1.4386614875578575e-15,,True,True
+Ce6Co22Cu8_sample_361,Ce3Co11Cu4,1:5,2,6,36x6,36,P6_3/mmc,0.0831236367507023,False,False,False,1,True,False,,,,True,False
+Ce6Co22Cu8_sample_258,Ce3Co11Cu4,1:5,3,2,36x2,36,P6_3/mmc,0.0737685346401854,False,False,False,1,True,False,,,,True,False
+Ce3Co11Cu5_sample_192,Ce3Co11Cu5,other,1,1,19x1,19,P6/mmm,0.0491543914932852,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co12Cu2_sample_3,Ce3Co12Cu2,other,1,8,17x8,17,P-62m,0.0419428201904532,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co24Cu4_sample_317,Ce3Co12Cu2,other,2,1,34x1,34,C2/m,0.0999523175466822,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Co13_sample_187,Ce3Co13,other,1,27,16x27,16,P6/mmm,0.0812751852470086,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co13Cu2_sample_149,Ce3Co13Cu2,1:5,1,187,18x187,18,P6/mmm,0.0282918290131787,True,True,False,1,True,True,CaCu5,4.4340567000103135e-15,,True,True
+Ce6Co26Cu4_sample_306,Ce3Co13Cu2,1:5,2,5,36x5,36,P6_3/mmc,0.0638792150287475,False,False,False,1,True,False,,,,True,False
+Ce3Co13Cu3_sample_47,Ce3Co13Cu3,other,1,5,19x5,19,P6/mmm,0.081913529648025,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co13Cu3_sample_92,Ce3Co13Cu3,other,2,1,19x1,19,P-6m2,0.0752208527290515,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Co13Cu4_sample_42,Ce3Co13Cu4,other,1,1,20x1,20,P-6m2,0.0960933436276826,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co28Cu2_sample_341,Ce3Co14Cu,1:5,1,32,36x32,36,P6_3/mmc,0.0400193657997727,True,False,False,1,True,False,,,,True,False
+Ce3Co14Cu1_sample_94,Ce3Co14Cu,1:5,2,5,18x5,18,P-62m,0.0158790032557493,False,False,False,1,True,True,CaCu5,0.0005077527432823778,,True,False
+Ce3Co14Cu5_sample_74,Ce3Co14Cu5,other,1,1,22x1,22,P6/mmm,0.0877104849851039,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co14Cu7_sample_107,Ce3Co14Cu7,other,1,7,24x7,24,P6/mmm,0.0955171936080111,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co30Cu2_sample_213,Ce3Co15Cu,other,1,42,38x42,38,P6_3/mmc,0.0711342929561424,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co30Cu2_sample_254,Ce3Co15Cu,other,2,22,38x22,38,P6_3/mmc,0.0711515128173442,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Co32_sample_208,Ce3Co16,other,1,1,38x1,38,P6_3/mmc,0.0429656185549062,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co44Cu4_sample_263,Ce3Co22Cu2,2:17,1,1,54x1,54,Fmmm,0.0784732046223377,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co44Cu4_sample_291,Ce3Co22Cu2,2:17,2,1,54x1,54,C2/m,0.087988357355151,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co4Cu26_sample_311,Ce3Co2Cu13,1:5,1,5,36x5,36,P6_3/mmc,0.0448413435745769,True,False,False,1,True,False,,,,True,False
+Ce6Co4Cu26_sample_247,Ce3Co2Cu13,1:5,2,2,36x2,36,P6_3/mmc,0.0785849777192417,False,False,False,1,True,False,,,,True,False
+Ce3Co2Cu13_sample_114,Ce3Co2Cu13,1:5,3,1,18x1,18,P6/mmm,0.0351431861019394,False,False,False,1,True,True,CaCu5,9.416663668460712e-15,,True,True
+Ce6Co4Cu26_sample_285,Ce3Co2Cu13,1:5,4,1,36x1,36,C2,0.0588681347221589,False,False,False,1,True,False,,,,True,False
+Ce3Co2Cu4_sample_7,Ce3Co2Cu4,1:2,1,70,9x70,9,P-62m,-0.0288195947484559,True,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_286,Ce3Co2Cu4,1:2,2,41,18x41,18,C2/m,0.028725509176415,False,False,False,1,True,False,,,,False,False
+Ce3Co2Cu4_sample_146,Ce3Co2Cu4,1:2,3,28,9x28,9,P-6,0.0194483155988974,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_369,Ce3Co2Cu4,1:2,4,20,18x20,18,C2/m,0.0833679921993842,False,False,False,1,True,False,,,,False,False
+Ce3Co2Cu4_sample_164,Ce3Co2Cu4,1:2,5,7,9x7,9,P-62m,0.0509818645436606,False,False,False,1,True,False,,,,False,False
+Ce27Co18Cu36_sample_1648,Ce3Co2Cu4,1:2,6,5,81x5,81,R-3,0.0664025284604802,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_265,Ce3Co2Cu4,1:2,7,4,18x4,18,C2/m,0.0465427724227421,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_226,Ce3Co2Cu4,1:2,8,4,18x4,18,C2/m,0.0408774963487521,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_724,Ce3Co2Cu4,1:2,9,3,36x3,36,Fmmm,0.0831575545646566,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_333,Ce3Co2Cu4,1:2,10,3,18x3,18,C2/m,0.0940066767154394,False,False,False,1,True,False,,,,False,False
+Ce27Co18Cu36_sample_1666,Ce3Co2Cu4,1:2,11,2,81x2,81,R-3,-0.0003214595499124,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_632,Ce3Co2Cu4,1:2,12,1,36x1,36,Pnma,0.0968378661800498,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_646,Ce3Co2Cu4,1:2,13,1,36x1,36,C2/c,0.0959060900543216,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_683,Ce3Co2Cu4,1:2,14,1,36x1,36,Pnma,0.0667999646858484,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_689,Ce3Co2Cu4,1:2,15,1,36x1,36,Cmcm,0.0651151406664071,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_711,Ce3Co2Cu4,1:2,16,1,36x1,36,Cmc2_1,0.0761875428763223,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_762,Ce3Co2Cu4,1:2,17,1,36x1,36,C2/c,0.0457480745616201,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_773,Ce3Co2Cu4,1:2,18,1,36x1,36,Pnma,0.0789113993740707,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu16_sample_790,Ce3Co2Cu4,1:2,19,1,36x1,36,P2_1/c,0.096577394244541,False,False,False,1,True,False,,,,False,False
+Ce24Co16Cu32_sample_1474,Ce3Co2Cu4,1:2,20,1,72x1,72,Fdd2,0.0970743332574317,False,False,False,1,True,False,,,,True,False
+Ce27Co18Cu36_sample_1630,Ce3Co2Cu4,1:2,21,1,81x1,81,R-3m,0.0664017508781833,False,False,False,1,True,False,,,,False,False
+Ce27Co18Cu36_sample_1774,Ce3Co2Cu4,1:2,22,1,81x1,81,R-3,0.0989642495940869,False,False,False,1,True,False,,,,False,False
+Ce27Co18Cu36_sample_1775,Ce3Co2Cu4,1:2,23,1,81x1,81,R-3,0.0962830474318534,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_272,Ce3Co2Cu4,1:2,24,1,18x1,18,C2/m,0.0974041592903617,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_274,Ce3Co2Cu4,1:2,25,1,18x1,18,C2/m,0.0667888461534133,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_285,Ce3Co2Cu4,1:2,26,1,18x1,18,C2/m,0.0150964598020665,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_298,Ce3Co2Cu4,1:2,27,1,18x1,18,Immm,0.0728986486476335,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_306,Ce3Co2Cu4,1:2,28,1,18x1,18,C2/m,0.0251700261224719,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_323,Ce3Co2Cu4,1:2,29,1,18x1,18,C2/m,0.0568375238655385,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu8_sample_349,Ce3Co2Cu4,1:2,30,1,18x1,18,C2/m,0.0415806298995911,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_636,Ce3Co2Cu5,6:13:1,1,2,40x2,40,C2/c,0.0997541229732028,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu10_sample_332,Ce3Co2Cu5,6:13:1,2,2,20x2,20,Pmmn,0.0738318090225141,True,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_631,Ce3Co2Cu5,6:13:1,3,1,40x1,40,Cmcm,0.0970097745147789,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_639,Ce3Co2Cu5,6:13:1,4,1,40x1,40,C2/c,0.0354077279496116,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_690,Ce3Co2Cu5,6:13:1,5,1,40x1,40,P-1,0.0534737469854916,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_711,Ce3Co2Cu5,6:13:1,6,1,40x1,40,Cmcm,0.0965288650098166,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu20_sample_790,Ce3Co2Cu5,6:13:1,7,1,40x1,40,C2/c,0.0669213186766845,False,False,False,1,True,False,,,,False,False
+Ce18Co12Cu30_sample_1031,Ce3Co2Cu5,6:13:1,8,1,60x1,60,C2/m,0.0793333291676624,False,False,False,1,True,False,,,,False,False
+Ce3Co2Cu5_sample_177,Ce3Co2Cu5,6:13:1,9,1,10x1,10,Pm,0.0497986366296039,False,False,False,1,True,False,,,,False,False
+Ce3Co2Cu5_sample_189,Ce3Co2Cu5,6:13:1,10,1,10x1,10,Pm,0.0491835253420887,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu10_sample_241,Ce3Co2Cu5,6:13:1,11,1,20x1,20,Imm2,0.0714754373560999,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu10_sample_257,Ce3Co2Cu5,6:13:1,12,1,20x1,20,Amm2,0.097955440499632,False,False,False,1,True,False,,,,False,False
+Ce9Co6Cu21_sample_548,Ce3Co2Cu7,1:3,1,200,36x200,36,R-3m,0.0855846579034962,True,True,False,1,True,True,PuNi3,0.03432542244065173,,True,True
+Ce6Co4Cu14_sample_239,Ce3Co2Cu7,1:3,2,5,24x5,24,P6_3/mmc,0.0221114359474798,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu14_sample_337,Ce3Co2Cu7,1:3,3,5,24x5,24,Cmmm,0.0652267000713939,False,False,False,1,True,False,,,,False,False
+Ce12Co8Cu28_sample_689,Ce3Co2Cu7,1:3,4,1,48x1,48,C2/m,0.0756065719465732,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu14_sample_223,Ce3Co2Cu7,1:3,5,1,24x1,24,Cmmm,0.0875637416904846,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu14_sample_264,Ce3Co2Cu7,1:3,6,1,24x1,24,P6_3/mmc,0.0312309285020027,False,False,False,1,True,False,,,,False,False
+Ce6Co4Cu14_sample_307,Ce3Co2Cu7,1:3,7,1,24x1,24,Cm,0.0941185196307516,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_260,Ce3Co3Cu4,6:13:1,1,18,20x18,20,I4/mmm,0.0231537086645562,True,False,False,1,True,False,,,,False,False
+Ce18Co18Cu24_sample_1013,Ce3Co3Cu4,6:13:1,2,15,60x15,60,R-3,0.0940768770570465,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_317,Ce3Co3Cu4,6:13:1,3,2,20x2,20,C2/m,0.0287579166654803,False,False,False,1,True,False,,,,False,False
+Ce3Co3Cu4_sample_106,Ce3Co3Cu4,6:13:1,4,1,10x1,10,Pm,0.0785637457214686,False,False,False,1,True,False,,,,False,False
+Ce3Co3Cu4_sample_168,Ce3Co3Cu4,6:13:1,5,1,10x1,10,Pm,0.087964071524379,False,False,False,1,True,False,,,,False,False
+Ce3Co3Cu4_sample_181,Ce3Co3Cu4,6:13:1,6,1,10x1,10,Pm,0.0949320461218614,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_231,Ce3Co3Cu4,6:13:1,7,1,20x1,20,P1,0.0995408271139541,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_313,Ce3Co3Cu4,6:13:1,8,1,20x1,20,C2/m,0.0275059058905372,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_334,Ce3Co3Cu4,6:13:1,9,1,20x1,20,C2/m,0.0720608153734121,False,False,False,1,True,False,,,,False,False
+Ce6Co6Cu8_sample_349,Ce3Co3Cu4,6:13:1,10,1,20x1,20,C2/m,0.0717048079110124,False,False,False,1,True,False,,,,False,False
+Ce6Co8Cu10_sample_340,Ce3Co4Cu5,1:3,1,3,24x3,24,Pmmn,0.0893046102075584,True,False,False,1,True,False,,,,False,False
+Ce3Co4Cu5_sample_192,Ce3Co4Cu5,1:3,2,1,12x1,12,Pm,0.0540408448655933,False,False,False,1,True,False,,,,False,False
+Ce3Co4Cu5_sample_24,Ce3Co4Cu5,1:3,3,1,12x1,12,Pmm2,0.0582281637502684,False,False,False,1,True,False,,,,False,False
+Ce3Co4Cu5_sample_26,Ce3Co4Cu5,1:3,4,1,12x1,12,P2/m,0.0936664556817054,False,False,False,1,True,False,,,,False,False
+Ce6Co8Cu10_sample_219,Ce3Co4Cu5,1:3,5,1,24x1,24,C2/m,0.0936731517943748,False,False,False,1,True,False,,,,False,False
+Ce6Co8Cu10_sample_322,Ce3Co4Cu5,1:3,6,1,24x1,24,C2/m,0.024688982004893,False,False,False,1,True,False,,,,False,False
+Ce6Co8Cu16_sample_347,Ce3Co4Cu8,other,1,9,30x9,30,P6_3mc,0.0866330719594362,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co8Cu16_sample_205,Ce3Co4Cu8,other,2,4,30x4,30,P6_3mc,0.0951426412328486,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Co5Cu2_sample_16,Ce3Co5Cu2,6:13:1,1,1,10x1,10,Pm,0.089069767757015,False,False,False,1,True,False,,,,False,False
+Ce6Co10Cu4_sample_260,Ce3Co5Cu2,6:13:1,2,1,20x1,20,Pmmn,0.0718182507139663,True,False,False,1,True,False,,,,False,False
+Ce12Co20Cu16_sample_649,Ce3Co5Cu4,1:3,1,1,48x1,48,Pm,0.0809917780501282,False,False,False,1,True,False,,,,False,False
+Ce12Co20Cu16_sample_770,Ce3Co5Cu4,1:3,2,1,48x1,48,Cmcm,0.0492112377936439,True,False,False,1,True,False,,,,False,False
+Ce3Co5Cu4_sample_114,Ce3Co5Cu4,1:3,3,1,12x1,12,Pmm2,0.087730540936168,False,False,False,1,True,False,,,,False,False
+Ce6Co12Cu2_sample_382,Ce3Co6Cu,6:13:1,1,14,20x14,20,I4/mmm,0.0843387003610772,True,False,False,1,True,False,,,,False,False
+Ce18Co36Cu6_sample_1019,Ce3Co6Cu,6:13:1,2,2,60x2,60,R-3c,0.0930238974959073,False,False,False,1,True,False,,,,False,False
+Ce12Co24Cu4_sample_610,Ce3Co6Cu,6:13:1,3,1,40x1,40,P6_3/mmc,0.0480974776127852,False,False,False,1,True,False,,,,False,False
+Ce6Co14_sample_342,Ce3Co7,6:13:1,1,15,20x14 40x1,20,P6_3/mmc,0.0732456721225749,True,False,False,1,True,False,,,,False,False
+Ce6Co14_sample_358,Ce3Co7,6:13:1,2,11,20x11,20,P6_3/mmc,0.0988120903496796,False,False,False,1,True,False,,,,False,False
+Ce12Co28_sample_634,Ce3Co7,6:13:1,3,1,40x1,40,Cmcm,0.0609124327831754,False,False,False,1,True,False,,,,False,False
+Ce18Co42_sample_1104,Ce3Co7,6:13:1,4,1,60x1,60,R-3c,0.0745313814109237,False,False,False,1,True,False,,,,False,False
+Ce9Co21Cu6_sample_456,Ce3Co7Cu2,1:3,1,200,36x200,36,R-3m,0.0021855584602002,True,True,False,1,True,True,PuNi3,0.026115554026261433,,True,True
+Ce3Co7Cu2_sample_7,Ce3Co7Cu2,1:3,2,37,12x37,12,P-3m1,0.0835358376777181,False,False,False,1,True,False,,,,False,False
+Ce6Co14Cu4_sample_329,Ce3Co7Cu2,1:3,3,21,24x21,24,P6_3/mmc,0.0241323182196265,False,False,False,1,True,False,,,,False,False
+Ce6Co14Cu4_sample_328,Ce3Co7Cu2,1:3,4,10,24x10,24,P6_3/mmc,0.0034038456645653,False,False,False,1,True,False,,,,False,False
+Ce12Co28Cu8_sample_603,Ce3Co7Cu2,1:3,5,1,48x1,48,Cmcm,0.0588077218421498,False,False,False,1,True,False,,,,False,False
+Ce18Co42Cu24_sample_1097,Ce3Co7Cu4,2:7,1,5,84x5,84,R-3,0.0866673095320391,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co14Cu8_sample_328,Ce3Co7Cu4,2:7,2,1,28x1,28,Immm,0.077605073498533,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co14Cu10_sample_215,Ce3Co7Cu5,other,1,1,30x1,30,P6_3mc,0.0904050391309822,True,False,False,0,,,,,no template (off-family),False,False
+Ce9Co24Cu3_sample_493,Ce3Co8Cu,1:3,1,200,36x200,36,R-3m,0.0183052624968604,True,True,False,1,True,True,PuNi3,0.013213626479684878,,True,True
+Ce6Co16Cu2_sample_252,Ce3Co8Cu,1:3,2,64,24x64,24,P6_3/mmc,0.0017384369114429,False,False,False,1,True,False,,,,False,False
+Ce3Co8Cu1_sample_176,Ce3Co8Cu,1:3,3,15,12x15,12,P3m1,0.0522684063910539,False,False,False,1,True,False,,,,False,False
+Ce3Co8Cu1_sample_15,Ce3Co8Cu,1:3,4,1,12x1,12,P3m1,0.0973019772027316,False,False,False,1,True,False,,,,False,False
+Ce3Co8Cu4_sample_112,Ce3Co8Cu4,other,1,52,15x52,15,P6/mmm,0.0532142606373232,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co16Cu8_sample_367,Ce3Co8Cu4,other,2,12,30x12,30,P6_3mc,0.0658918643348926,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Co16Cu8_sample_248,Ce3Co8Cu4,other,3,9,30x9,30,P6_3mc,0.0902853733707038,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Co9Cu1_sample_133,Ce3Co9Cu,2:7,1,1,13x1,13,P-6m2,0.0966323372866299,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co2Cu22_sample_374,Ce3CoCu11,other,1,1,30x1,30,P6_3mc,0.0333608367042843,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co1Cu14_sample_80,Ce3CoCu14,1:5,1,3,18x3,18,P-62m,0.0095682614973886,True,False,False,1,True,False,,,,True,False
+Ce3Co1Cu16_sample_176,Ce3CoCu16,other,1,1,20x1,20,P2/m,0.0612505230168991,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co1Cu22_sample_9,Ce3CoCu22,other,1,2,26x2,26,P-3m1,0.0943193374792655,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Co1Cu5_sample_101,Ce3CoCu5,1:2,1,200,9x200,9,P-62m,0.022367689940507,True,True,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_759,Ce3CoCu5,1:2,2,3,36x3,36,Cmcm,0.0956667463250577,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_666,Ce3CoCu5,1:2,3,2,36x2,36,Cmcm,0.0137343144170708,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_649,Ce3CoCu5,1:2,4,1,36x1,36,Pnma,0.0945060589146933,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_689,Ce3CoCu5,1:2,5,1,36x1,36,Cmcm,0.049722161211306,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_740,Ce3CoCu5,1:2,6,1,36x1,36,Pnma,0.0749969294640148,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu20_sample_786,Ce3CoCu5,1:2,7,1,36x1,36,Pnma,0.0715310219411259,False,False,False,1,True,False,,,,False,False
+Ce18Co6Cu30_sample_1101,Ce3CoCu5,1:2,8,1,54x1,54,R-3,0.0763674785473761,False,False,False,1,True,False,,,,False,False
+Ce18Co6Cu30_sample_1152,Ce3CoCu5,1:2,9,1,54x1,54,R-3,0.0645646733949105,False,False,False,1,True,False,,,,False,False
+Ce18Co6Cu30_sample_1172,Ce3CoCu5,1:2,10,1,54x1,54,R-3,0.0805440537596592,False,False,False,1,True,False,,,,False,False
+Ce18Co6Cu30_sample_1195,Ce3CoCu5,1:2,11,1,54x1,54,R-3,0.080561616806031,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu24_sample_765,Ce3CoCu6,6:13:1,1,1,40x1,40,Cmcm,0.0839175204192806,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu24_sample_789,Ce3CoCu6,6:13:1,2,1,40x1,40,Pnma,0.0635730607692927,False,False,False,1,True,False,,,,False,False
+Ce3Co1Cu6_sample_184,Ce3CoCu6,6:13:1,3,1,10x1,10,Pm,0.0806697441840583,False,False,False,1,True,False,,,,False,False
+Ce6Co2Cu12_sample_232,Ce3CoCu6,6:13:1,4,1,20x1,20,Immm,0.0459038687577916,True,False,False,1,True,False,,,,False,False
+Ce9Co3Cu24_sample_487,Ce3CoCu8,1:3,1,180,36x180,36,R-3m,-0.0089734401668354,True,True,False,1,True,True,PuNi3,0.04653926886312838,,True,True
+Ce6Co2Cu16_sample_224,Ce3CoCu8,1:3,2,105,24x105,24,P6_3/mmc,0.0475018780466938,False,False,False,1,True,False,,,,False,False
+Ce6Co2Cu16_sample_244,Ce3CoCu8,1:3,3,19,24x19,24,P6_3/mmc,-0.005707913641498,False,False,False,1,True,False,,,,False,False
+Ce3Co1Cu8_sample_156,Ce3CoCu8,1:3,4,4,12x4,12,P3m1,0.0803949905013435,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu32_sample_699,Ce3CoCu8,1:3,5,1,48x1,48,Cmcm,0.0810787329096015,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu32_sample_756,Ce3CoCu8,1:3,6,1,48x1,48,Cmcm,0.0895478463382183,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu32_sample_770,Ce3CoCu8,1:3,7,1,48x1,48,Cmcm,0.0985230095958795,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu32_sample_795,Ce3CoCu8,1:3,8,1,48x1,48,Cmcm,0.013940149845386,False,False,False,1,True,False,,,,False,False
+Ce24Co8Cu64_sample_1585,Ce3CoCu8,1:3,9,1,96x1,96,Cmce,0.0751089405807379,False,False,False,1,True,False,,,,False,False
+Ce3Co1Cu8_sample_104,Ce3CoCu8,1:3,10,1,12x1,12,Pm,0.0902492863209802,False,False,False,1,True,False,,,,False,False
+Ce3Co1Cu8_sample_177,Ce3CoCu8,1:3,11,1,12x1,12,P3m1,0.0739743991169149,False,False,False,1,True,False,,,,False,False
+Ce12Co4Cu36_sample_743,Ce3CoCu9,2:7,1,1,52x1,52,P2_13,0.092725504988206,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Co6Cu54_sample_1129,Ce3CoCu9,2:7,2,1,78x1,78,R-3,0.0760683425998648,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Co1Cu9_sample_16,Ce3CoCu9,2:7,3,1,13x1,13,P-6m2,0.0693377933798035,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Co1Cu9_sample_171,Ce3CoCu9,2:7,4,1,13x1,13,P1,0.0593736700062549,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Co1Cu9_sample_180,Ce3CoCu9,2:7,5,1,13x1,13,P1,0.0829852135490102,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Co1Cu9_sample_24,Ce3CoCu9,2:7,6,1,13x1,13,P-6m2,0.0629110026206612,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Co1Cu9_sample_69,Ce3CoCu9,2:7,7,1,13x1,13,P1,0.0693776025140386,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Fe11Co4_sample_74,Ce3Fe11Co4,1:5,1,41,18x41,18,P6/mmm,0.0701949212847112,True,False,False,1,True,True,CaCu5,5.1340750801227085e-14,,True,True
+Ce3Fe11Co5_sample_170,Ce3Fe11Co5,other,1,11,19x11,19,P6/mmm,0.0944331225583892,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe24Co8_sample_240,Ce3Fe12Co4,other,1,102,38x102,38,P6_3/mmc,0.0811792188882461,True,True,False,0,,,,,no template (off-family),False,False
+Ce6Fe24Co8_sample_339,Ce3Fe12Co4,other,2,15,38x15,38,P6_3/mmc,0.0832623117815523,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe24Co8_sample_375,Ce3Fe12Co4,other,3,15,38x15,38,P6_3/mmc,0.0743802653330447,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe13Co3_sample_133,Ce3Fe13Co3,other,1,18,19x18,19,P6/mmm,0.0800280756852322,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe26Co6_sample_298,Ce3Fe13Co3,other,2,1,38x1,38,P6_3/mmc,0.0775248190893627,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe13Cu3_sample_119,Ce3Fe13Cu3,other,1,1,19x1,19,P-6m2,0.0803855381175671,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe26Cu6_sample_213,Ce3Fe13Cu3,other,2,1,38x1,38,P6_3/mmc,0.0955148936069507,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe32_sample_326,Ce3Fe16,other,1,1,38x1,38,P6_3/mmc,0.0689130997732915,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe2Co13_sample_124,Ce3Fe2Co13,1:5,1,2,18x2,18,P6/mmm,0.0386356023304819,True,False,False,1,True,True,CaCu5,5.674345641794096e-16,,True,True
+Ce6Fe4Co26_sample_203,Ce3Fe2Co13,1:5,2,1,36x1,36,P2_1,0.0814139693583146,False,False,False,1,True,False,,,,True,False
+Ce6Fe4Co26_sample_347,Ce3Fe2Co13,1:5,3,1,36x1,36,P6_3/mmc,0.0692326821192302,False,False,False,1,True,False,,,,True,False
+Ce3Fe2Co34_sample_125,Ce3Fe2Co34,1:12,1,1,39x1,39,P-3m1,0.0765912159416981,True,False,False,2,True,False,,,,False,False
+Ce6Fe4Co8_sample_262,Ce3Fe2Co4,1:2,1,85,18x85,18,C2/m,0.0608390202644525,True,False,False,1,True,False,,,,False,False
+Ce6Fe4Co8_sample_201,Ce3Fe2Co4,1:2,2,1,18x1,18,C2/m,0.0704884394825089,False,False,False,1,True,False,,,,False,False
+Ce9Fe6Co21_sample_496,Ce3Fe2Co7,1:3,1,200,36x200,36,R-3m,0.0284988761435595,True,True,False,1,True,True,PuNi3,0.02159891594624615,,True,True
+Ce6Fe4Co14_sample_330,Ce3Fe2Co7,1:3,2,14,24x14,24,Cmmm,0.0823116785600866,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Co14_sample_263,Ce3Fe2Co7,1:3,3,7,24x7,24,Cmmm,0.0868600997092369,False,False,False,1,True,False,,,,False,False
+Ce18Fe12Co42_sample_1086,Ce3Fe2Co7,1:3,4,2,72x2,72,R-3c,0.0991646132244085,False,False,False,1,True,False,,,,True,False
+Ce3Fe2Cu10_sample_79,Ce3Fe2Cu10,other,1,1,15x1,15,Cm,0.0702226240878113,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe4Cu20_sample_204,Ce3Fe2Cu10,other,2,1,30x1,30,P-1,0.0475927388639149,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe4Cu20_sample_251,Ce3Fe2Cu10,other,3,1,30x1,30,Imm2,0.0635719118173558,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe4Cu30_sample_332,Ce3Fe2Cu15,other,1,1,40x1,40,P-1,0.0909727868197681,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe2Cu4_sample_172,Ce3Fe2Cu4,1:2,1,100,9x100,9,P-62m,0.0381335931914018,True,True,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_331,Ce3Fe2Cu4,1:2,2,49,18x49,18,C2/m,0.0611896349467939,False,False,False,1,True,False,,,,False,False
+Ce3Fe2Cu4_sample_80,Ce3Fe2Cu4,1:2,3,34,9x34,9,P-6,0.0911908429727453,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_390,Ce3Fe2Cu4,1:2,4,12,18x12,18,C2/m,0.0939696972560968,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_260,Ce3Fe2Cu4,1:2,5,4,18x4,18,C2/m,0.0644273241791437,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_265,Ce3Fe2Cu4,1:2,6,2,18x2,18,C2/m,0.0854697097815825,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_605,Ce3Fe2Cu4,1:2,7,1,36x1,36,C2/c,0.0532849733204945,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_617,Ce3Fe2Cu4,1:2,8,1,36x1,36,Pc,0.0862609875994021,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_629,Ce3Fe2Cu4,1:2,9,1,36x1,36,Cmce,0.0921312385832403,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_643,Ce3Fe2Cu4,1:2,10,1,36x1,36,C2/c,0.067245022789839,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_667,Ce3Fe2Cu4,1:2,11,1,36x1,36,Pnma,0.0829476245441411,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_678,Ce3Fe2Cu4,1:2,12,1,36x1,36,C2/c,0.0600748865229323,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_681,Ce3Fe2Cu4,1:2,13,1,36x1,36,Cmcm,0.0593992239340244,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_690,Ce3Fe2Cu4,1:2,14,1,36x1,36,Cmcm,0.0820413771845583,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_691,Ce3Fe2Cu4,1:2,15,1,36x1,36,Cmcm,0.0673031342478877,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_715,Ce3Fe2Cu4,1:2,16,1,36x1,36,P1,0.057144974128751,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_723,Ce3Fe2Cu4,1:2,17,1,36x1,36,Pca2_1,0.0231369378636382,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_728,Ce3Fe2Cu4,1:2,18,1,36x1,36,Pbcm,0.0307373555678617,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_753,Ce3Fe2Cu4,1:2,19,1,36x1,36,Pnma,0.0641082366536362,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu16_sample_762,Ce3Fe2Cu4,1:2,20,1,36x1,36,C2/c,0.0781087387576101,False,False,False,1,True,False,,,,False,False
+Ce24Fe16Cu32_sample_1401,Ce3Fe2Cu4,1:2,21,1,72x1,72,P1,0.072499950217227,False,False,False,1,True,False,,,,True,False
+Ce24Fe16Cu32_sample_1407,Ce3Fe2Cu4,1:2,22,1,72x1,72,P1,0.0706451419374092,False,False,False,1,True,False,,,,True,False
+Ce27Fe18Cu36_sample_1676,Ce3Fe2Cu4,1:2,23,1,81x1,81,R-3,0.0835562539590402,False,False,False,1,True,False,,,,False,False
+Ce27Fe18Cu36_sample_1689,Ce3Fe2Cu4,1:2,24,1,81x1,81,R-3,0.0789710776965315,False,False,False,1,True,False,,,,False,False
+Ce27Fe18Cu36_sample_1714,Ce3Fe2Cu4,1:2,25,1,81x1,81,R-3,0.0578494384258055,False,False,False,1,True,False,,,,False,False
+Ce27Fe18Cu36_sample_1734,Ce3Fe2Cu4,1:2,26,1,81x1,81,R-3,0.0880926890669701,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_255,Ce3Fe2Cu4,1:2,27,1,18x1,18,C2/m,0.0225946814292767,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_257,Ce3Fe2Cu4,1:2,28,1,18x1,18,C2/m,0.0502850990913959,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_261,Ce3Fe2Cu4,1:2,29,1,18x1,18,C2/m,0.0323648522151779,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_311,Ce3Fe2Cu4,1:2,30,1,18x1,18,C2/m,0.0331182836421459,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_317,Ce3Fe2Cu4,1:2,31,1,18x1,18,P-1,0.0627080152405222,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_374,Ce3Fe2Cu4,1:2,32,1,18x1,18,C2/m,0.0543538688432068,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu8_sample_393,Ce3Fe2Cu4,1:2,33,1,18x1,18,C2/m,0.049079359271194,False,False,False,1,True,False,,,,False,False
+Ce9Fe6Cu21_sample_426,Ce3Fe2Cu7,1:3,1,200,36x200,36,R-3m,0.0797493878761734,True,True,False,1,True,True,PuNi3,0.022354203473758983,,True,True
+Ce6Fe4Cu14_sample_335,Ce3Fe2Cu7,1:3,2,3,24x3,24,Cmmm,0.0773002609919725,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu28_sample_724,Ce3Fe2Cu7,1:3,3,1,48x1,48,Pc,0.0906679166160602,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu14_sample_314,Ce3Fe2Cu7,1:3,4,1,24x1,24,P-1,0.0482812323224584,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu14_sample_333,Ce3Fe2Cu7,1:3,5,1,24x1,24,C2/m,0.0642482253898284,False,False,False,1,True,False,,,,False,False
+Ce6Fe4Cu14_sample_377,Ce3Fe2Cu7,1:3,6,1,24x1,24,P1,0.0887140194775086,False,False,False,1,True,False,,,,False,False
+Ce12Fe8Cu36_sample_675,Ce3Fe2Cu9,2:7,1,1,56x1,56,P1,0.0968549173198634,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe8Cu36_sample_765,Ce3Fe2Cu9,2:7,2,1,56x1,56,Cmcm,0.0584765301079485,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe8Cu36_sample_792,Ce3Fe2Cu9,2:7,3,1,56x1,56,C2/c,0.0956201341272261,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe6Co24Cu2_sample_327,Ce3Fe3Co12Cu,other,1,2,38x2,38,P6_3/mmc,0.0911719753605288,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe6Co8_sample_369,Ce3Fe3Co4,6:13:1,1,3,20x3,20,C2/m,0.0775003418131738,True,False,False,1,True,False,,,,False,False
+Ce6Fe6Co8_sample_244,Ce3Fe3Co4,6:13:1,2,2,20x2,20,C2/m,0.0469554735226828,False,False,False,1,True,False,,,,False,False
+Ce6Fe6Co8_sample_351,Ce3Fe3Co4,6:13:1,3,2,20x2,20,C2/m,0.073020537701641,False,False,False,1,True,False,,,,False,False
+Ce3Fe3Co4_sample_126,Ce3Fe3Co4,6:13:1,4,1,10x1,10,Pm,0.0826103382847115,False,False,False,1,True,False,,,,False,False
+Ce3Fe3Co4_sample_16,Ce3Fe3Co4,6:13:1,5,1,10x1,10,Pm,0.0674603112771698,False,False,False,1,True,False,,,,False,False
+Ce6Fe6Co8_sample_301,Ce3Fe3Co4,6:13:1,6,1,20x1,20,C2/m,0.0354515469715344,False,False,False,1,True,False,,,,False,False
+Ce18Fe18Cu24_sample_1001,Ce3Fe3Cu4,6:13:1,1,2,60x2,60,R-3,0.0999829585701582,False,False,False,1,True,False,,,,False,False
+Ce18Fe18Cu24_sample_1008,Ce3Fe3Cu4,6:13:1,2,2,60x2,60,R-3,0.0465020667736075,True,False,False,1,True,False,,,,False,False
+Ce12Fe12Cu16_sample_733,Ce3Fe3Cu4,6:13:1,3,1,40x1,40,P2_1/c,0.0884794268127558,False,False,False,1,True,False,,,,False,False
+Ce18Fe18Cu24_sample_1024,Ce3Fe3Cu4,6:13:1,4,1,60x1,60,R-3,0.0839332728681821,False,False,False,1,True,False,,,,False,False
+Ce3Fe3Cu4_sample_151,Ce3Fe3Cu4,6:13:1,5,1,10x1,10,Pm,0.0985156069914489,False,False,False,1,True,False,,,,False,False
+Ce3Fe3Cu4_sample_165,Ce3Fe3Cu4,6:13:1,6,1,10x1,10,Pm,0.0819347515434885,False,False,False,1,True,False,,,,False,False
+Ce6Fe6Cu8_sample_289,Ce3Fe3Cu4,6:13:1,7,1,20x1,20,Cm,0.0323808217821161,False,False,False,1,True,False,,,,False,False
+Ce6Fe6Cu8_sample_301,Ce3Fe3Cu4,6:13:1,8,1,20x1,20,C2/m,0.0963350401190809,False,False,False,1,True,False,,,,False,False
+Ce6Fe6Cu8_sample_316,Ce3Fe3Cu4,6:13:1,9,1,20x1,20,Amm2,0.0878366884259201,False,False,False,1,True,False,,,,False,False
+Ce6Fe8Co22_sample_307,Ce3Fe4Co11,1:5,1,3,36x3,36,P6_3/mmc,0.0721439138594785,True,False,False,1,True,False,,,,True,False
+Ce6Fe8Co24_sample_327,Ce3Fe4Co12,other,1,31,38x31,38,P6_3/mmc,0.0821018208663166,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe4Co3_sample_72,Ce3Fe4Co3,6:13:1,1,3,10x3,10,Pm,0.082269405348721,True,False,False,1,True,False,,,,False,False
+Ce3Fe4Co3_sample_152,Ce3Fe4Co3,6:13:1,2,1,10x1,10,Pm,0.0998168201653313,False,False,False,1,True,False,,,,False,False
+Ce3Fe4Co5_sample_9,Ce3Fe4Co5,1:3,1,1,12x1,12,Pm,0.0997581805684122,True,False,False,1,True,False,,,,False,False
+Ce3Fe4Cu5_sample_11,Ce3Fe4Cu5,1:3,1,1,12x1,12,Pm,0.0991147498655109,False,False,False,1,True,False,,,,False,False
+Ce3Fe4Cu5_sample_113,Ce3Fe4Cu5,1:3,2,1,12x1,12,Pm,0.0733439487177108,False,False,False,1,True,False,,,,False,False
+Ce3Fe4Cu5_sample_6,Ce3Fe4Cu5,1:3,3,1,12x1,12,Pm,0.0727849643265983,False,False,False,1,True,False,,,,False,False
+Ce6Fe8Cu10_sample_265,Ce3Fe4Cu5,1:3,4,1,24x1,24,Pmmn,0.0484662789210114,False,False,False,1,True,False,,,,False,False
+Ce6Fe8Cu10_sample_352,Ce3Fe4Cu5,1:3,5,1,24x1,24,C2/m,0.0890587926088452,False,False,False,1,True,False,,,,False,False
+Ce6Fe8Cu10_sample_357,Ce3Fe4Cu5,1:3,6,1,24x1,24,C2/m,0.0371935182089333,True,False,False,1,True,False,,,,False,False
+Ce6Fe10Co22_sample_224,Ce3Fe5Co11,other,1,5,38x5,38,P6_3/mmc,0.0957163592563252,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe5Cu4_sample_152,Ce3Fe5Cu4,1:3,1,1,12x1,12,Pm,0.0677667954925429,True,False,False,1,True,False,,,,False,False
+Ce3Fe5Cu4_sample_179,Ce3Fe5Cu4,1:3,2,1,12x1,12,Pm,0.0904971302684102,False,False,False,1,True,False,,,,False,False
+Ce3Fe5Cu4_sample_7,Ce3Fe5Cu4,1:3,3,1,12x1,12,Pm,0.0998646137887674,False,False,False,1,True,False,,,,False,False
+Ce6Fe14_sample_254,Ce3Fe7,6:13:1,1,11,20x11,20,P6_3/mmc,0.0902473072202267,True,False,False,1,True,False,,,,False,False
+Ce12Fe28_sample_777,Ce3Fe7,6:13:1,2,3,40x3,40,Cmcm,0.0746612375490128,False,False,False,1,True,False,,,,False,False
+Ce18Fe42_sample_1100,Ce3Fe7,6:13:1,3,1,60x1,60,R-3c,0.0608212771287888,False,False,False,1,True,False,,,,False,False
+Ce9Fe21Co6_sample_582,Ce3Fe7Co2,1:3,1,200,36x200,36,R-3m,0.0439847972027149,True,True,False,1,True,True,PuNi3,0.020690847003539445,,True,True
+Ce6Fe14Co4_sample_305,Ce3Fe7Co2,1:3,2,6,24x6,24,P6_3/mmc,0.0288029254671483,False,False,False,1,True,False,,,,False,False
+Ce6Fe14Co4_sample_224,Ce3Fe7Co2,1:3,3,2,24x2,24,Cmmm,0.0815637324960529,False,False,False,1,True,False,,,,False,False
+Ce6Fe14Co4_sample_219,Ce3Fe7Co2,1:3,4,1,24x1,24,P6_3/mmc,0.0446706480159212,False,False,False,1,True,False,,,,False,False
+Ce9Fe24Co3_sample_440,Ce3Fe8Co,1:3,1,200,36x200,36,R-3m,0.0187432665958539,True,True,False,1,True,True,PuNi3,0.02454071891069371,,True,True
+Ce6Fe16Co2_sample_256,Ce3Fe8Co,1:3,2,86,24x86,24,P6_3/mmc,0.024467998228848,False,False,False,1,True,False,,,,False,False
+Ce3Fe8Co1_sample_60,Ce3Fe8Co,1:3,3,4,12x4,12,P-4m2,0.0903749937339741,False,False,False,1,True,False,,,,False,False
+Ce3Fe8Co1_sample_32,Ce3Fe8Co,1:3,4,3,12x3,12,P3m1,0.0832975378323239,False,False,False,1,True,False,,,,False,False
+Ce6Fe16Co2_sample_380,Ce3Fe8Co,1:3,5,1,24x1,24,P6_3/mmc,0.0275745310806943,False,False,False,1,True,False,,,,False,False
+Ce9Fe24Cu3_sample_476,Ce3Fe8Cu,1:3,1,200,36x200,36,R-3m,0.0411160011952109,True,True,False,1,True,True,PuNi3,0.017438715780114064,,True,True
+Ce6Fe16Cu2_sample_231,Ce3Fe8Cu,1:3,2,88,24x88,24,P6_3/mmc,0.0315271476350135,False,False,False,1,True,False,,,,False,False
+Ce3Fe8Cu1_sample_32,Ce3Fe8Cu,1:3,3,19,12x19,12,P3m1,0.0916602740456944,False,False,False,1,True,False,,,,False,False
+Ce3Fe8Cu1_sample_123,Ce3Fe8Cu,1:3,4,6,12x6,12,P3m1,0.09561045537258,False,False,False,1,True,False,,,,False,False
+Ce3Fe8Cu1_sample_37,Ce3Fe8Cu,1:3,5,4,12x4,12,P-4m2,0.0744102673825793,False,False,False,1,True,False,,,,False,False
+Ce6Fe16Cu2_sample_379,Ce3Fe8Cu,1:3,6,1,24x1,24,Cmmm,0.0892660877559717,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Co13Cu2_sample_169,Ce3FeCo13Cu2,other,1,2,19x2,19,P6/mmm,0.0709631201377042,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe1Co14_sample_185,Ce3FeCo14,1:5,1,2,18x2,18,P-62m,0.0219753942373867,True,False,False,1,True,True,CaCu5,0.0009172151865742091,,True,False
+Ce3Fe1Co18_sample_127,Ce3FeCo18,other,1,4,22x4,22,P6/mmm,0.0572516948199082,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe1Co20_sample_161,Ce3FeCo20,other,1,1,24x1,24,Pmm2,0.0810478121708357,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe1Co33_sample_64,Ce3FeCo33,1:12,1,9,37x9,37,Pm-3m,0.0988637342193171,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Fe1Co33_sample_127,Ce3FeCo33,1:12,2,1,37x1,37,P1,0.0928909724155492,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Fe1Co33_sample_63,Ce3FeCo33,1:12,3,1,37x1,37,Pm-3m,0.0993534848143288,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe4Co12Cu20_sample_646,Ce3FeCo3Cu5,1:3,1,1,48x1,48,Cmc2_1,0.0927842898342127,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Co18Cu30_sample_1148,Ce3FeCo3Cu5,1:3,2,1,72x1,72,R-3m,0.0848764790324669,True,False,False,1,True,False,,,,True,True
+Ce18Fe6Co18Cu30_sample_1192,Ce3FeCo3Cu5,1:3,3,1,72x1,72,R-3m,0.0978152633667599,False,False,False,1,True,False,,,,True,True
+Ce3Fe1Co3Cu5_sample_60,Ce3FeCo3Cu5,1:3,4,1,12x1,12,P4/mmm,0.0867598392586062,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Co6Cu10_sample_296,Ce3FeCo3Cu5,1:3,5,1,24x1,24,Cm,0.0949396588319726,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Co4Cu4_sample_43,Ce3FeCo4Cu4,1:3,1,1,12x1,12,Pm,0.080207089656358,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Co4Cu4_sample_70,Ce3FeCo4Cu4,1:3,2,1,12x1,12,Pm,0.0737894366761374,True,False,False,1,True,False,,,,False,False
+Ce12Fe4Co20_sample_777,Ce3FeCo5,1:2,1,2,36x2,36,Cmcm,0.0959344936193108,True,False,False,1,True,False,,,,False,False
+Ce12Fe4Co20_sample_740,Ce3FeCo5,1:2,2,1,36x1,36,Pnma,0.0922239831972231,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Co12_sample_291,Ce3FeCo6,6:13:1,1,30,20x30,20,I4/mmm,0.0925502945481046,True,False,False,1,True,False,,,,False,False
+Ce12Fe4Co24_sample_795,Ce3FeCo6,6:13:1,2,1,40x1,40,Cmcm,0.0849065292053556,False,False,False,1,True,False,,,,False,False
+Ce9Fe3Co24_sample_516,Ce3FeCo8,1:3,1,200,36x200,36,R-3m,0.029110209066485,True,True,False,1,True,True,PuNi3,0.012661661973232903,,True,True
+Ce6Fe2Co16_sample_220,Ce3FeCo8,1:3,2,113,24x113,24,P6_3/mmc,0.0137465057154322,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Co16_sample_278,Ce3FeCo8,1:3,3,31,24x31,24,P6_3/mmc,0.0292229220752957,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Co8_sample_105,Ce3FeCo8,1:3,4,18,12x18,12,P3m1,0.0825549568981993,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Co16_sample_391,Ce3FeCo8,1:3,5,6,24x6,24,P6_3/mmc,0.0186149971520476,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Co16_sample_253,Ce3FeCo8,1:3,6,1,24x1,24,C2/m,0.0932666451929307,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Cu60_sample_1192,Ce3FeCu10,2:7,1,4,84x4,84,R-3,0.0876874449622294,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe2Cu20_sample_357,Ce3FeCu10,2:7,2,2,28x2,28,P6_3mc,0.062502589685442,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe4Cu40_sample_654,Ce3FeCu10,2:7,3,1,56x1,56,Pm,0.0601301511836732,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe4Cu40_sample_688,Ce3FeCu10,2:7,4,1,56x1,56,Cmc2_1,0.0943122369134611,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe4Cu40_sample_782,Ce3FeCu10,2:7,5,1,56x1,56,Cmcm,0.0748755019444862,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Fe6Cu60_sample_1047,Ce3FeCu10,2:7,6,1,84x1,84,P1,0.073109621549759,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Fe6Cu60_sample_1094,Ce3FeCu10,2:7,7,1,84x1,84,R-3,0.0932185023192388,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Fe6Cu60_sample_1140,Ce3FeCu10,2:7,8,1,84x1,84,P1,0.0621024542910743,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Fe6Cu60_sample_1185,Ce3FeCu10,2:7,9,1,84x1,84,P1,0.0794039334429188,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Fe1Cu10_sample_58,Ce3FeCu10,2:7,10,1,14x1,14,P3m1,0.0950486560811614,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe2Cu20_sample_272,Ce3FeCu10,2:7,11,1,28x1,28,Cm,0.0457172974059526,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe2Cu20_sample_273,Ce3FeCu10,2:7,12,1,28x1,28,C2/m,0.0646134786174672,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce3Fe1Cu11_sample_139,Ce3FeCu11,other,1,1,15x1,15,P-62m,0.0876574787353971,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe2Cu22_sample_204,Ce3FeCu11,other,2,1,30x1,30,P6_3/mmc,0.0888615215251517,False,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe2Cu22_sample_258,Ce3FeCu11,other,3,1,30x1,30,P6_3mc,0.0389006750999838,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe1Cu5_sample_98,Ce3FeCu5,1:2,1,200,9x200,9,P-62m,0.0468409707265331,True,True,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_715,Ce3FeCu5,1:2,2,3,36x3,36,Cmcm,0.069411712228036,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_615,Ce3FeCu5,1:2,3,2,36x2,36,Cmcm,0.0986528551111416,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_734,Ce3FeCu5,1:2,4,2,36x2,36,Cmcm,0.0707703013056592,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Cu30_sample_1091,Ce3FeCu5,1:2,5,2,54x2,54,R-3,0.0942231808643807,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_653,Ce3FeCu5,1:2,6,1,36x1,36,Cmcm,0.0315815028840568,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_724,Ce3FeCu5,1:2,7,1,36x1,36,P1,0.0894576559757815,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_746,Ce3FeCu5,1:2,8,1,36x1,36,Cmcm,0.0805336824635709,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_766,Ce3FeCu5,1:2,9,1,36x1,36,Pnma,0.0838485694511241,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_786,Ce3FeCu5,1:2,10,1,36x1,36,Cmcm,0.0622301288268043,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu20_sample_796,Ce3FeCu5,1:2,11,1,36x1,36,Cmcm,0.0637663196862159,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Cu30_sample_1143,Ce3FeCu5,1:2,12,1,54x1,54,P3,0.0984692897926612,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Cu30_sample_1192,Ce3FeCu5,1:2,13,1,54x1,54,R-3,0.0805078465918907,False,False,False,1,True,False,,,,False,False
+Ce18Fe6Cu30_sample_1193,Ce3FeCu5,1:2,14,1,54x1,54,R-3,0.0980713482540981,False,False,False,1,True,False,,,,False,False
+Ce24Fe8Cu40_sample_1568,Ce3FeCu5,1:2,15,1,72x1,72,Pbca,0.0959878481652536,False,False,False,1,True,False,,,,True,False
+Ce6Fe2Cu10_sample_315,Ce3FeCu5,1:2,16,1,18x1,18,P2_1/m,0.0076140377014348,False,False,False,1,True,False,,,,False,False
+Ce9Fe3Cu24_sample_565,Ce3FeCu8,1:3,1,184,36x184,36,R-3m,0.0098727458638946,True,True,False,1,True,True,PuNi3,0.05075942484710852,,True,True
+Ce6Fe2Cu16_sample_235,Ce3FeCu8,1:3,2,70,24x70,24,P6_3/mmc,0.064663081094807,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_244,Ce3FeCu8,1:3,3,17,24x17,24,P6_3/mmc,0.0118415869117815,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Cu8_sample_168,Ce3FeCu8,1:3,4,3,12x3,12,P3m1,0.0841301669320033,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Cu8_sample_120,Ce3FeCu8,1:3,5,2,12x2,12,P3m1,0.0871493371786587,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu32_sample_645,Ce3FeCu8,1:3,6,1,48x1,48,Cmcm,0.099193898526311,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu32_sample_666,Ce3FeCu8,1:3,7,1,48x1,48,Cmcm,0.0975836900131807,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu32_sample_712,Ce3FeCu8,1:3,8,1,48x1,48,Cmcm,0.09768796988952,False,False,False,1,True,False,,,,False,False
+Ce12Fe4Cu32_sample_792,Ce3FeCu8,1:3,9,1,48x1,48,Cmc2_1,0.0921858395248955,False,False,False,1,True,False,,,,False,False
+Ce3Fe1Cu8_sample_181,Ce3FeCu8,1:3,10,1,12x1,12,P3m1,0.0874050730370313,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_200,Ce3FeCu8,1:3,11,1,24x1,24,P6_3/mmc,0.0465533056915037,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_216,Ce3FeCu8,1:3,12,1,24x1,24,P2_1/m,-0.0080249306963269,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_217,Ce3FeCu8,1:3,13,1,24x1,24,Pmmn,0.0959483675569273,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_258,Ce3FeCu8,1:3,14,1,24x1,24,C2/m,0.0956003636987358,False,False,False,1,True,False,,,,False,False
+Ce6Fe2Cu16_sample_279,Ce3FeCu8,1:3,15,1,24x1,24,Immm,0.0979343990079231,False,False,False,1,True,False,,,,False,False
+Ce8Co22Cu2_sample_316,Ce4Co11Cu,1:3,1,1,32x1,32,Cmmm,0.0945999926594947,True,False,False,1,True,False,,,,False,False
+Ce12Co39Cu3_sample_525,Ce4Co13Cu,2:7,1,60,54x60,54,R-3m,0.0133480766735426,True,False,False,2,True,True,Gd2Co7,0.013536936405949936,,True,True
+Ce8Co26Cu2_sample_320,Ce4Co13Cu,2:7,2,9,36x9,36,P6_3/mmc,0.0133060649585248,False,False,False,2,True,True,Ce2Ni7,0.013602461482494345,,True,True
+Ce8Co26Cu2_sample_217,Ce4Co13Cu,2:7,3,3,36x3,36,Cmmm,0.0985072623564022,False,False,False,2,True,False,,,,True,False
+Ce8Co26Cu2_sample_239,Ce4Co13Cu,2:7,4,3,36x3,36,Cmmm,0.0702320508348003,False,False,False,2,True,False,,,,True,False
+Ce8Co26Cu2_sample_338,Ce4Co13Cu,2:7,5,1,36x1,36,C2/m,0.0599269179901506,False,False,False,2,True,False,,,,True,False
+Ce8Co26Cu2_sample_389,Ce4Co13Cu,2:7,6,1,36x1,36,R-3m,0.0822310439187371,False,False,False,2,True,False,,,,True,True
+Ce4Co17_sample_7,Ce4Co17,other,1,1,21x1,21,P-3m1,0.0812483622263344,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co3Cu13_sample_188,Ce4Co3Cu13,other,1,1,20x1,20,P2/m,0.0815957103328358,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Co21Cu3_sample_417,Ce4Co7Cu,1:2,1,11,36x11,36,R-3m,-0.0151846166273903,True,False,False,1,True,True,MgCu2,0.0013401752307356351,,False,False
+Ce4Co7Cu1_sample_120,Ce4Co7Cu,1:2,2,7,12x7,12,Pmm2,0.092407912541706,False,False,False,1,True,False,,,,False,False
+Ce4Co7Cu1_sample_2,Ce4Co7Cu,1:2,3,7,12x7,12,P-3m1,0.0270077341953618,False,False,False,1,True,False,,,,False,False
+Ce8Co14Cu2_sample_321,Ce4Co7Cu,1:2,4,6,24x6,24,P6_3/mmc,0.0919584093804603,False,False,False,1,True,False,,,,True,False
+Ce4Co7Cu1_sample_124,Ce4Co7Cu,1:2,5,3,12x3,12,Pmm2,0.080386921000462,False,False,False,1,True,False,,,,False,False
+Ce8Co14Cu2_sample_228,Ce4Co7Cu,1:2,6,3,24x3,24,P6_3/mmc,0.0392400318042466,False,False,False,1,True,False,,,,True,False
+Ce4Co7Cu1_sample_159,Ce4Co7Cu,1:2,7,2,12x2,12,Pmmm,0.0897293386495052,False,False,False,1,True,False,,,,False,False
+Ce4Co7Cu1_sample_110,Ce4Co7Cu,1:2,8,1,12x1,12,P-6m2,0.0852270978266024,False,False,False,1,True,False,,,,False,False
+Ce4Co7Cu1_sample_130,Ce4Co7Cu,1:2,9,1,12x1,12,Pmmm,0.0487224758037252,False,False,False,1,True,False,,,,False,False
+Ce4Co9Cu11_sample_144,Ce4Co9Cu11,1:5,1,1,24x1,24,P1,0.0905031401464676,True,False,False,1,True,False,,,,True,False
+Ce12Co27Cu15_sample_437,Ce4Co9Cu5,2:7,1,15,54x15,54,R-3m,0.0180678058152601,True,False,False,2,True,True,Gd2Co7,0.02186945969316008,,True,True
+Ce8Co18Cu10_sample_329,Ce4Co9Cu5,2:7,2,11,36x11,36,P6_3/mmc,0.0180491987094583,False,False,False,2,True,True,Ce2Ni7,0.025236661992315907,,True,True
+Ce8Co18Cu10_sample_281,Ce4Co9Cu5,2:7,3,2,36x2,36,P6_3/mmc,0.0995804741944511,False,False,False,2,True,False,,,,True,True
+Ce8Co18Cu10_sample_206,Ce4Co9Cu5,2:7,4,1,36x1,36,P6_3/mmc,0.0155222401529814,False,False,False,2,True,True,Ce2Ni7,0.033673179695547374,,True,True
+Ce8Co18Cu10_sample_243,Ce4Co9Cu5,2:7,5,1,36x1,36,Cmmm,0.0941026512701724,False,False,False,2,True,False,,,,True,False
+Ce8Co2Cu36_sample_294,Ce4CoCu18,1:5,1,1,46x1,46,C2/m,0.0555053920827507,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co2Cu36_sample_374,Ce4CoCu18,1:5,2,1,46x1,46,P1,0.0668202941493899,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe9Co30Cu9_sample_524,Ce4Fe3Co10Cu3,other,1,11,60x11,60,R-3m,0.0882850383778902,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe6Co22_sample_330,Ce4Fe3Co11,2:7,1,25,36x25,36,P6_3/mmc,0.0944123506457717,True,False,False,2,True,False,,,,True,True
+Ce12Fe9Co33_sample_490,Ce4Fe3Co11,2:7,2,3,54x3,54,R-3m,0.0424563285181042,False,False,False,2,True,True,Gd2Co7,0.012585151048791024,,True,True
+Ce4Fe3Co17_sample_176,Ce4Fe3Co17,1:5,1,1,24x1,24,P6/mmm,0.0377653618148178,True,False,False,1,True,True,CaCu5,2.3466520260776767e-15,,True,True
+Ce4Fe3Co18_sample_77,Ce4Fe3Co18,1:5,1,1,25x1,25,P-1,0.0780969106209877,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe9Co54Cu3_sample_523,Ce4Fe3Co18Cu,other,1,1,78x1,78,R-3m,0.0828084713422399,True,False,False,0,,,,,no template (off-family),False,False
+Ce16Fe12Cu44_sample_787,Ce4Fe3Cu11,2:7,1,1,72x1,72,Cc,0.0994447485674464,False,False,False,2,True,False,,,,True,False
+Ce4Fe3Cu11_sample_153,Ce4Fe3Cu11,2:7,2,1,18x1,18,P1,0.095640999134312,False,False,False,2,True,False,,,,False,False
+Ce4Fe3Cu11_sample_75,Ce4Fe3Cu11,2:7,3,1,18x1,18,Pm,0.0878373906053342,True,False,False,2,True,False,,,,False,False
+Ce16Fe12Cu52_sample_653,Ce4Fe3Cu13,other,1,1,80x1,80,Cmc2_1,0.099240941104564,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe3Cu13_sample_52,Ce4Fe3Cu13,other,2,1,20x1,20,Pm,0.0716244352960705,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe3Cu5_sample_192,Ce4Fe3Cu5,1:2,1,6,12x6,12,Pm,0.0576430355531739,True,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_194,Ce4Fe3Cu5,1:2,2,2,12x2,12,Pm,0.0536910235126395,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_60,Ce4Fe3Cu5,1:2,3,2,12x2,12,Pm,0.0017414800621159,False,False,False,1,True,False,,,,False,False
+Ce8Fe6Cu10_sample_305,Ce4Fe3Cu5,1:2,4,2,24x2,24,C2/m,0.0796496344109881,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_341,Ce4Fe3Cu5,1:2,5,2,24x2,24,C2,0.0839855231622591,False,False,False,1,True,False,,,,True,False
+Ce12Fe9Cu15_sample_440,Ce4Fe3Cu5,1:2,6,1,36x1,36,R3m,0.0787862935962192,False,False,False,1,True,False,,,,False,False
+Ce16Fe12Cu20_sample_600,Ce4Fe3Cu5,1:2,7,1,48x1,48,Pca2_1,0.0386097565985365,False,False,False,1,True,False,,,,True,False
+Ce16Fe12Cu20_sample_601,Ce4Fe3Cu5,1:2,8,1,48x1,48,Pc,0.0813670019664052,False,False,False,1,True,False,,,,True,False
+Ce16Fe12Cu20_sample_627,Ce4Fe3Cu5,1:2,9,1,48x1,48,Cmc2_1,0.0680956732088405,False,False,False,1,True,False,,,,True,False
+Ce32Fe24Cu40_sample_1556,Ce4Fe3Cu5,1:2,10,1,96x1,96,Cmce,0.0849928965080781,False,False,False,1,True,False,,,,True,False
+Ce4Fe3Cu5_sample_102,Ce4Fe3Cu5,1:2,11,1,12x1,12,Pm,0.0277682230871262,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_108,Ce4Fe3Cu5,1:2,12,1,12x1,12,Pm,0.0411142817580548,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_112,Ce4Fe3Cu5,1:2,13,1,12x1,12,Pm,0.0734506474065188,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_135,Ce4Fe3Cu5,1:2,14,1,12x1,12,Pm,0.080266027405497,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_74,Ce4Fe3Cu5,1:2,15,1,12x1,12,Pm,0.0863621154637043,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_79,Ce4Fe3Cu5,1:2,16,1,12x1,12,P1,0.0931180953069657,False,False,False,1,True,False,,,,False,False
+Ce4Fe3Cu5_sample_86,Ce4Fe3Cu5,1:2,17,1,12x1,12,Pm,0.065778096878948,False,False,False,1,True,False,,,,False,False
+Ce8Fe6Cu10_sample_208,Ce4Fe3Cu5,1:2,18,1,24x1,24,Cm,0.0997997031491966,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_211,Ce4Fe3Cu5,1:2,19,1,24x1,24,C2/m,0.0718533290800937,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_272,Ce4Fe3Cu5,1:2,20,1,24x1,24,Cm,0.0403043573105647,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_283,Ce4Fe3Cu5,1:2,21,1,24x1,24,Amm2,0.0741665256770496,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_304,Ce4Fe3Cu5,1:2,22,1,24x1,24,Immm,0.0503339929577197,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_344,Ce4Fe3Cu5,1:2,23,1,24x1,24,C2/m,0.0662919021870435,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_362,Ce4Fe3Cu5,1:2,24,1,24x1,24,Pm,0.0455586256339568,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_371,Ce4Fe3Cu5,1:2,25,1,24x1,24,Cm,0.0370622391843517,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_376,Ce4Fe3Cu5,1:2,26,1,24x1,24,C2/m,0.0284963076712679,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_393,Ce4Fe3Cu5,1:2,27,1,24x1,24,Pm,0.0963583470865779,False,False,False,1,True,False,,,,True,False
+Ce8Fe6Cu10_sample_399,Ce4Fe3Cu5,1:2,28,1,24x1,24,P1,0.0458843469518506,False,False,False,1,True,False,,,,True,False
+Ce4Fe5Co27_sample_166,Ce4Fe5Co27,2:17,1,1,36x1,36,P4/mmm,0.0954276310007071,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Fe5Cu3_sample_133,Ce4Fe5Cu3,1:2,1,18,12x18,12,Pm,0.0802016907797672,True,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_141,Ce4Fe5Cu3,1:2,2,7,12x7,12,Pm,0.0598871862659472,False,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_95,Ce4Fe5Cu3,1:2,3,3,12x3,12,Pm,0.0256784226528767,False,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_118,Ce4Fe5Cu3,1:2,4,3,12x3,12,Pm,0.0647474017825705,False,False,False,1,True,False,,,,False,False
+Ce8Fe10Cu6_sample_342,Ce4Fe5Cu3,1:2,5,3,24x3,24,Amm2,0.0601834760695581,False,False,False,1,True,False,,,,True,False
+Ce4Fe5Cu3_sample_117,Ce4Fe5Cu3,1:2,6,1,12x1,12,Pm,0.0525458018696845,False,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_183,Ce4Fe5Cu3,1:2,7,1,12x1,12,Pm,0.067433675003145,False,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_54,Ce4Fe5Cu3,1:2,8,1,12x1,12,Pm,0.0538844939545231,False,False,False,1,True,False,,,,False,False
+Ce4Fe5Cu3_sample_61,Ce4Fe5Cu3,1:2,9,1,12x1,12,Pm,0.0421024884171425,False,False,False,1,True,False,,,,False,False
+Ce8Fe10Cu6_sample_308,Ce4Fe5Cu3,1:2,10,1,24x1,24,Cm,0.0474338689171373,False,False,False,1,True,False,,,,True,False
+Ce4Fe7Co1_sample_153,Ce4Fe7Co,1:2,1,16,12x16,12,P-3m1,0.024302315793522,True,False,False,1,True,False,,,,False,False
+Ce4Fe7Co1_sample_71,Ce4Fe7Co,1:2,2,4,12x4,12,Pmm2,0.0505153828578692,False,False,False,1,True,False,,,,False,False
+Ce8Fe14Co2_sample_343,Ce4Fe7Co,1:2,3,3,24x3,24,P6_3/mmc,0.0842847478087637,False,False,False,1,True,False,,,,True,False
+Ce4Fe7Co1_sample_107,Ce4Fe7Co,1:2,4,2,12x2,12,Pmm2,0.0849936822200173,False,False,False,1,True,False,,,,False,False
+Ce8Fe14Co2_sample_363,Ce4Fe7Co,1:2,5,2,24x2,24,P6_3/mmc,0.0670723891904452,False,False,False,1,True,False,,,,True,False
+Ce12Fe21Co3_sample_426,Ce4Fe7Co,1:2,6,1,36x1,36,R3m,0.0726047603525356,False,False,False,1,True,False,,,,False,False
+Ce12Fe21Co3_sample_489,Ce4Fe7Co,1:2,7,1,36x1,36,R-3m,0.007187419919342,False,False,False,1,True,True,MgCu2,0.002268204507968234,,False,False
+Ce4Fe7Co1_sample_29,Ce4Fe7Co,1:2,8,1,12x1,12,P4mm,0.0773477332869819,False,False,False,1,True,False,,,,False,False
+Ce8Fe14Co2_sample_380,Ce4Fe7Co,1:2,9,1,24x1,24,P6_3/mmc,0.0885424752152036,False,False,False,1,True,False,,,,True,False
+Ce12Fe21Cu3_sample_526,Ce4Fe7Cu,1:2,1,3,36x3,36,R-3m,0.0268768496820412,True,False,False,1,True,True,MgCu2,0.005106874690390886,,False,False
+Ce8Fe14Cu2_sample_262,Ce4Fe7Cu,1:2,2,3,24x3,24,P6_3/mmc,0.0888543250140812,False,False,False,1,True,False,,,,True,False
+Ce8Fe14Cu2_sample_226,Ce4Fe7Cu,1:2,3,2,24x2,24,P6_3/mmc,0.0686940481222639,False,False,False,1,True,False,,,,True,False
+Ce8Fe14Cu2_sample_395,Ce4Fe7Cu,1:2,4,1,24x1,24,P1,0.0811350120459251,False,False,False,1,True,False,,,,True,False
+Ce12Fe24Co3_sample_453,Ce4Fe8Co,6:13:1,1,5,39x5,39,R-3m,0.0988225441416642,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe24Cu3_sample_496,Ce4Fe8Cu,6:13:1,1,2,39x2,39,R-3m,0.0895816765363595,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe27_sample_562,Ce4Fe9,6:13:1,1,9,39x9,39,R-3m,0.098005266450194,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Fe27_sample_523,Ce4Fe9,6:13:1,2,7,39x7,39,R-3m,0.0755290356924892,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Fe18Co10_sample_294,Ce4Fe9Co5,2:7,1,13,36x13,36,P6_3/mmc,0.0643115373767792,True,False,False,2,True,True,Ce2Ni7,0.012481822497230408,,True,True
+Ce8Fe18Co10_sample_228,Ce4Fe9Co5,2:7,2,12,36x12,36,P6_3/mmc,0.0984091502173351,False,False,False,2,True,False,,,,True,True
+Ce12Fe27Co15_sample_414,Ce4Fe9Co5,2:7,3,6,54x6,54,R-3m,0.0643271960958011,False,False,False,2,True,True,Gd2Co7,0.009881997637309781,,True,True
+Ce8Fe18Co10_sample_265,Ce4Fe9Co5,2:7,4,1,36x1,36,P6_3/mmc,0.0466850855952425,False,False,False,2,True,True,Ce2Ni7,0.015278343531278693,,True,True
+Ce8Fe2Co20Cu2_sample_278,Ce4FeCo10Cu,1:3,1,1,32x1,32,C2/m,0.0879998598004848,True,False,False,1,True,False,,,,False,False
+Ce8Fe2Co22_sample_216,Ce4FeCo11,1:3,1,1,32x1,32,P6_3/mmc,0.0913638838739602,True,False,False,1,True,False,,,,False,False
+Ce12Fe3Co36Cu3_sample_476,Ce4FeCo12Cu,2:7,1,38,54x38,54,R-3m,0.0920040466098933,True,False,False,2,True,False,,,,True,True
+Ce12Fe3Co36Cu3_sample_545,Ce4FeCo12Cu,2:7,2,11,54x11,54,R-3m,0.0950196690593824,False,False,False,2,True,False,,,,True,True
+Ce12Fe3Co36Cu3_sample_558,Ce4FeCo12Cu,2:7,3,7,54x7,54,R-3m,0.0932471216342552,False,False,False,2,True,False,,,,True,True
+Ce12Fe3Co39_sample_554,Ce4FeCo13,2:7,1,12,54x12,54,R-3m,0.0219024507714425,True,False,False,2,True,True,Gd2Co7,0.0078951292214401,,True,True
+Ce12Fe3Co39_sample_495,Ce4FeCo13,2:7,2,11,54x11,54,R-3m,0.0863435451302468,False,False,False,2,True,False,,,,True,True
+Ce12Fe3Co39_sample_577,Ce4FeCo13,2:7,3,1,54x1,54,R-3m,0.0896080090243432,False,False,False,2,True,False,,,,True,True
+Ce8Fe2Co26_sample_333,Ce4FeCo13,2:7,4,1,36x1,36,C2/m,0.0664453903691593,False,False,False,2,True,False,,,,True,False
+Ce8Fe2Co32_sample_270,Ce4FeCo16,other,1,1,42x1,42,I4/mmm,0.0911217580138152,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe3Co63_sample_438,Ce4FeCo21,other,1,1,78x1,78,R-3m,0.0631344625564056,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe2Co50_sample_355,Ce4FeCo25,other,1,1,60x1,60,Pmc2_1,0.0995241766241884,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe3Co81Cu6_sample_461,Ce4FeCo27Cu2,other,1,1,102x1,102,R-3m,0.06026902590559,False,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe3Co81Cu6_sample_481,Ce4FeCo27Cu2,other,2,1,102x1,102,R-3m,0.0563722571603062,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe3Co81Cu6_sample_495,Ce4FeCo27Cu2,other,3,1,102x1,102,R-3m,0.0774345871059693,False,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe3Co81Cu6_sample_553,Ce4FeCo27Cu2,other,4,1,102x1,102,R-3m,0.0787104284161541,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe1Co33Cu2_sample_184,Ce4FeCo33Cu2,2:17,1,1,40x1,40,P1,0.0911336409260726,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Fe1Co4Cu3_sample_43,Ce4FeCo4Cu3,1:2,1,3,12x3,12,Pm,0.0245517156805048,True,False,False,1,True,False,,,,False,False
+Ce4Fe1Co4Cu3_sample_54,Ce4FeCo4Cu3,1:2,2,1,12x1,12,Pm,0.062482893882648,False,False,False,1,True,False,,,,False,False
+Ce4Fe1Co4Cu3_sample_68,Ce4FeCo4Cu3,1:2,3,1,12x1,12,Pm,0.0828974120471413,False,False,False,1,True,False,,,,False,False
+Ce8Fe2Co8Cu6_sample_237,Ce4FeCo4Cu3,1:2,4,1,24x1,24,Cm,0.0060597320434553,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Co8Cu6_sample_383,Ce4FeCo4Cu3,1:2,5,1,24x1,24,Cm,0.0860108078478836,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Co8Cu6_sample_397,Ce4FeCo4Cu3,1:2,6,1,24x1,24,Amm2,0.0877326712182897,False,False,False,1,True,False,,,,True,False
+Ce4Fe1Co7_sample_173,Ce4FeCo7,1:2,1,6,12x6,12,P-3m1,0.0332727324624846,True,False,False,1,True,False,,,,False,False
+Ce8Fe2Co14_sample_377,Ce4FeCo7,1:2,2,3,24x3,24,P6_3/mmc,0.0918292120048998,False,False,False,1,True,False,,,,True,False
+Ce4Fe1Co7_sample_133,Ce4FeCo7,1:2,3,2,12x2,12,Pmm2,0.0792099954168336,False,False,False,1,True,False,,,,False,False
+Ce12Fe3Co21_sample_574,Ce4FeCo7,1:2,4,1,36x1,36,R-3m,-0.0074847161410863,False,False,False,1,True,True,MgCu2,0.003039388314838368,,False,False
+Ce4Fe1Co7_sample_158,Ce4FeCo7,1:2,5,1,12x1,12,Pmm2,0.0972846430182452,False,False,False,1,True,False,,,,False,False
+Ce4Fe1Co7_sample_33,Ce4FeCo7,1:2,6,1,12x1,12,Pm,0.0924519676440811,False,False,False,1,True,False,,,,False,False
+Ce8Fe2Co14_sample_255,Ce4FeCo7,1:2,7,1,24x1,24,P6_3/mmc,0.0364824635292265,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Co14_sample_341,Ce4FeCo7,1:2,8,1,24x1,24,Cm,0.057819888991496,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Co14_sample_348,Ce4FeCo7,1:2,9,1,24x1,24,P6_3/mmc,0.0726427613604595,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Co14_sample_380,Ce4FeCo7,1:2,10,1,24x1,24,P2_1/m,0.0917228795738192,False,False,False,1,True,False,,,,True,False
+Ce4Fe1Cu15_sample_21,Ce4FeCu15,other,1,1,20x1,20,P1,0.0963715035642059,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe1Cu15_sample_93,Ce4FeCu15,other,2,1,20x1,20,P1,0.0606306438218139,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe2Cu30_sample_333,Ce4FeCu15,other,3,1,40x1,40,C2/m,0.0921337375876339,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe1Cu25_sample_59,Ce4FeCu25,other,1,1,30x1,30,P2/m,0.0734833242829359,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe1Cu7_sample_64,Ce4FeCu7,1:2,1,4,12x4,12,P4mm,0.0747175908895322,True,False,False,1,True,False,,,,False,False
+Ce8Fe2Cu14_sample_359,Ce4FeCu7,1:2,2,3,24x3,24,Imm2,0.0982382640481042,False,False,False,1,True,False,,,,True,False
+Ce8Fe2Cu14_sample_360,Ce4FeCu7,1:2,3,2,24x2,24,Imm2,0.0055302371623365,False,False,False,1,True,False,,,,True,False
+Ce16Fe4Cu28_sample_678,Ce4FeCu7,1:2,4,1,48x1,48,Pm,0.0826399512258033,False,False,False,1,True,False,,,,True,False
+Ce4Fe1Cu7_sample_41,Ce4FeCu7,1:2,5,1,12x1,12,Pmm2,0.0966877260978818,False,False,False,1,True,False,,,,False,False
+Ce4Fe1Cu7_sample_93,Ce4FeCu7,1:2,6,1,12x1,12,Pm,-0.0078748644828321,False,False,False,1,True,False,,,,False,False
+Ce8Fe2Cu14_sample_324,Ce4FeCu7,1:2,7,1,24x1,24,Cm,0.0943421313708295,False,False,False,1,True,False,,,,True,False
+Ce15Co30Cu3_sample_407,Ce5Co10Cu,6:13:1,1,8,48x8,48,R-3m,0.0950898646855038,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co20Cu2_sample_230,Ce5Co10Cu,6:13:1,2,1,32x1,32,C2/m,0.0358944013278903,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce15Co30Cu6_sample_426,Ce5Co10Cu2,6:13:1,1,2,51x2,51,R-3m,0.0921250131165684,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co20Cu4_sample_307,Ce5Co10Cu2,6:13:1,2,1,34x1,34,P6_3/mmc,0.0674083781539247,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce30Co60Cu12_sample_1118,Ce5Co10Cu2,6:13:1,3,1,102x1,102,R-3m,0.0906345026392388,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co10Cu2_sample_14,Ce5Co10Cu2,6:13:1,4,1,17x1,17,P-3m1,0.0373954323485755,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co22Cu2_sample_368,Ce5Co11Cu,6:13:1,1,1,34x1,34,P6_3/mmc,0.0914421500673467,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co11Cu1_sample_71,Ce5Co11Cu,6:13:1,2,1,17x1,17,P-6m2,0.0750921029274085,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co11Cu4_sample_17,Ce5Co11Cu4,1:3,1,3,20x3,20,P4/m,0.0939861345074387,True,False,False,1,True,False,,,,False,False
+Ce10Co22Cu8_sample_281,Ce5Co11Cu4,1:3,2,1,40x1,40,P6_3/mmc,0.0922158849167818,False,False,False,1,True,False,,,,False,False
+Ce10Co24_sample_244,Ce5Co12,6:13:1,1,16,34x16,34,P6_3/mmc,0.0821432488810641,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce15Co36Cu9_sample_571,Ce5Co12Cu3,1:3,1,17,60x17,60,R-3m,0.0923309235674633,True,False,False,1,True,False,,,,False,True
+Ce5Co13Cu2_sample_164,Ce5Co13Cu2,1:3,1,37,20x37,20,P4/m,0.097112597146593,True,False,False,1,True,False,,,,False,False
+Ce15Co39Cu6_sample_518,Ce5Co13Cu2,1:3,2,6,60x6,60,R-3m,0.0810896495531027,False,False,False,1,True,False,,,,False,True
+Ce10Co28Cu2_sample_330,Ce5Co14Cu,1:3,1,1,40x1,40,P1,0.0793079885496311,True,False,False,1,True,False,,,,False,False
+Ce15Co54Cu6_sample_503,Ce5Co18Cu2,other,1,5,75x5,75,R-3m,0.0763984721396964,True,False,False,0,,,,,no template (off-family),False,False
+Ce15Co54Cu6_sample_521,Ce5Co18Cu2,other,2,1,75x1,75,R-3m,0.0926800453800815,False,False,False,0,,,,,no template (off-family),False,False
+Ce5Co19Cu2_sample_79,Ce5Co19Cu2,other,1,1,26x1,26,P-3m1,0.0554053381627553,True,False,False,0,,,,,no template (off-family),False,False
+Ce5Co19Cu6_sample_116,Ce5Co19Cu6,1:5,1,2,30x2,30,P6/mmm,0.0350464283487362,True,False,False,1,True,True,CaCu5,3.022033818527751e-14,,True,True
+Ce5Co19Cu6_sample_94,Ce5Co19Cu6,1:5,2,1,30x1,30,P6/mmm,0.0340530370911312,False,False,False,1,True,True,CaCu5,8.793078101332826e-16,,True,True
+Ce5Co22_sample_115,Ce5Co22,other,1,1,27x1,27,P-3m1,0.0832100127676804,True,False,False,0,,,,,no template (off-family),False,False
+Ce5Co22Cu2_sample_191,Ce5Co22Cu2,1:5,1,1,29x1,29,P-3m1,0.0828385130343324,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co25Cu2_sample_125,Ce5Co25Cu2,other,1,1,32x1,32,P-3m1,0.0915281292242148,True,False,False,0,,,,,no template (off-family),False,False
+Ce15Co84Cu3_sample_556,Ce5Co28Cu,other,1,1,102x1,102,R-3m,0.0934399873983378,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Co4Cu16_sample_273,Ce5Co2Cu8,1:2,1,1,30x1,30,C2/m,0.0754139549527212,False,False,False,1,True,False,,,,False,False
+Ce10Co4Cu16_sample_359,Ce5Co2Cu8,1:2,2,1,30x1,30,C2/m,0.0854749938261333,False,False,False,1,True,False,,,,False,False
+Ce10Co4Cu16_sample_364,Ce5Co2Cu8,1:2,3,1,30x1,30,P-1,0.0647293823253636,False,False,False,1,True,False,,,,False,False
+Ce10Co4Cu16_sample_378,Ce5Co2Cu8,1:2,4,1,30x1,30,C2/m,0.0631077373660339,False,False,False,1,True,False,,,,False,False
+Ce20Co8Cu32_sample_714,Ce5Co2Cu8,1:2,5,1,60x1,60,C2/c,0.0998397341829556,False,False,False,1,True,False,,,,False,False
+Ce20Co8Cu32_sample_738,Ce5Co2Cu8,1:2,6,1,60x1,60,Cmce,0.0610706657285047,True,False,False,1,True,False,,,,False,False
+Ce20Co8Cu32_sample_740,Ce5Co2Cu8,1:2,7,1,60x1,60,Pnma,0.068967141624792,False,False,False,1,True,False,,,,False,False
+Ce5Co2Cu8_sample_17,Ce5Co2Cu8,1:2,8,1,15x1,15,Pmm2,0.0871302063786968,False,False,False,1,True,False,,,,False,False
+Ce5Co2Cu8_sample_41,Ce5Co2Cu8,1:2,9,1,15x1,15,P2/m,0.0646835402853646,False,False,False,1,True,False,,,,False,False
+Ce5Co30Cu1_sample_103,Ce5Co30Cu,other,1,2,36x2,36,P6/mmm,0.0954559385790176,True,False,False,0,,,,,no template (off-family),False,False
+Ce5Co30Cu1_sample_102,Ce5Co30Cu,other,2,1,36x1,36,P-6,0.0968754634347984,False,False,False,0,,,,,no template (off-family),False,False
+Ce10Co6Cu14_sample_282,Ce5Co3Cu7,1:2,1,1,30x1,30,C2,0.0872679062530643,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_1,Ce5Co3Cu7,1:2,2,1,15x1,15,Pmm2,0.0874274630084364,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_103,Ce5Co3Cu7,1:2,3,1,15x1,15,Pm,0.0633089200620462,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_165,Ce5Co3Cu7,1:2,4,1,15x1,15,P31m,0.0838735851416503,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_27,Ce5Co3Cu7,1:2,5,1,15x1,15,P2/m,0.0844500789419903,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_32,Ce5Co3Cu7,1:2,6,1,15x1,15,P2/m,0.0683477726363346,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_34,Ce5Co3Cu7,1:2,7,1,15x1,15,P-6,0.0526073233085779,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_35,Ce5Co3Cu7,1:2,8,1,15x1,15,Pm,0.0766440553554376,False,False,False,1,True,False,,,,False,False
+Ce5Co3Cu7_sample_52,Ce5Co3Cu7,1:2,9,1,15x1,15,P3m1,0.0497201452152303,True,False,False,1,True,False,,,,False,False
+Ce10Co8Cu62_sample_258,Ce5Co4Cu31,other,1,1,80x1,80,I4/m,0.084957749555723,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Co8Cu12_sample_227,Ce5Co4Cu6,1:2,1,2,30x2,30,C2/m,0.0943871270922702,True,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_209,Ce5Co4Cu6,1:2,2,1,30x1,30,Cm,0.0406187498564172,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_214,Ce5Co4Cu6,1:2,3,1,30x1,30,C2/m,0.058149694311998,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_235,Ce5Co4Cu6,1:2,4,1,30x1,30,C2/m,0.0656254529200711,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_245,Ce5Co4Cu6,1:2,5,1,30x1,30,C2/m,0.0610546437545691,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_246,Ce5Co4Cu6,1:2,6,1,30x1,30,C2/m,0.0333886733723899,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_270,Ce5Co4Cu6,1:2,7,1,30x1,30,C2/m,0.0990515498559672,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_290,Ce5Co4Cu6,1:2,8,1,30x1,30,C2/m,0.0774199284307403,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_319,Ce5Co4Cu6,1:2,9,1,30x1,30,Amm2,0.0989907716433599,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_334,Ce5Co4Cu6,1:2,10,1,30x1,30,C2/m,0.0590406101604318,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_347,Ce5Co4Cu6,1:2,11,1,30x1,30,C2/m,0.0954066598145832,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_353,Ce5Co4Cu6,1:2,12,1,30x1,30,C2/m,0.0427946778201462,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_368,Ce5Co4Cu6,1:2,13,1,30x1,30,C2/m,0.0879450759018001,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_373,Ce5Co4Cu6,1:2,14,1,30x1,30,C2/m,0.0505181017744569,False,False,False,1,True,False,,,,False,False
+Ce10Co8Cu12_sample_385,Ce5Co4Cu6,1:2,15,1,30x1,30,P-1,0.0689178299687467,False,False,False,1,True,False,,,,False,False
+Ce20Co16Cu24_sample_679,Ce5Co4Cu6,1:2,16,1,60x1,60,C2/c,0.0952785774471714,False,False,False,1,True,False,,,,False,False
+Ce5Co4Cu6_sample_14,Ce5Co4Cu6,1:2,17,1,15x1,15,Pm,0.0493709596441365,False,False,False,1,True,False,,,,False,False
+Ce5Co4Cu6_sample_143,Ce5Co4Cu6,1:2,18,1,15x1,15,Pm,0.0865246046209547,False,False,False,1,True,False,,,,False,False
+Ce5Co4Cu6_sample_151,Ce5Co4Cu6,1:2,19,1,15x1,15,P2/m,0.0885073013687629,False,False,False,1,True,False,,,,False,False
+Ce5Co4Cu6_sample_164,Ce5Co4Cu6,1:2,20,1,15x1,15,P-1,0.0974759602634987,False,False,False,1,True,False,,,,False,False
+Ce5Co4Cu6_sample_57,Ce5Co4Cu6,1:2,21,1,15x1,15,Pm,0.088395783776443,False,False,False,1,True,False,,,,False,False
+Ce15Co18Cu12_sample_466,Ce5Co6Cu4,1:2,1,8,45x8,45,R-3m,0.078776621990488,True,False,False,1,True,False,,,,False,False
+Ce15Co18Cu12_sample_498,Ce5Co6Cu4,1:2,2,2,45x2,45,R-3m,0.0947245864825029,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu8_sample_201,Ce5Co6Cu4,1:2,3,1,30x1,30,Pbam,0.0598534502247031,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu8_sample_233,Ce5Co6Cu4,1:2,4,1,30x1,30,C2/m,0.0756911122513762,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu8_sample_311,Ce5Co6Cu4,1:2,5,1,30x1,30,C2,0.0748357341463097,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu8_sample_326,Ce5Co6Cu4,1:2,6,1,30x1,30,C2/m,0.0649500712474645,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu8_sample_353,Ce5Co6Cu4,1:2,7,1,30x1,30,C2/m,0.0671177153267708,False,False,False,1,True,False,,,,False,False
+Ce15Co18Cu12_sample_450,Ce5Co6Cu4,1:2,8,1,45x1,45,R-3m,0.0474789451962836,False,False,False,1,True,False,,,,False,False
+Ce15Co18Cu12_sample_539,Ce5Co6Cu4,1:2,9,1,45x1,45,R-3m,0.0813632837513301,False,False,False,1,True,False,,,,False,False
+Ce20Co24Cu16_sample_647,Ce5Co6Cu4,1:2,10,1,60x1,60,C2/m,0.0902397460921067,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu4_sample_102,Ce5Co6Cu4,1:2,11,1,15x1,15,Pm,0.0853211798987901,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu4_sample_105,Ce5Co6Cu4,1:2,12,1,15x1,15,Pm,0.0662182252229856,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu4_sample_167,Ce5Co6Cu4,1:2,13,1,15x1,15,P2/m,0.0885947787401299,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu4_sample_196,Ce5Co6Cu4,1:2,14,1,15x1,15,Pm,0.0853782805332989,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu4_sample_45,Ce5Co6Cu4,1:2,15,1,15x1,15,Pm,0.0814146599000169,False,False,False,1,True,False,,,,False,False
+Ce15Co18Cu15_sample_489,Ce5Co6Cu5,6:13:1,1,6,48x6,48,R-3m,0.0458147167865634,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu10_sample_331,Ce5Co6Cu5,6:13:1,2,1,32x1,32,C2/m,0.0879555358080802,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu10_sample_346,Ce5Co6Cu5,6:13:1,3,1,32x1,32,Amm2,0.0848196595893104,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce15Co18Cu15_sample_485,Ce5Co6Cu5,6:13:1,4,1,48x1,48,R-3m,0.0918026086267097,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co6Cu5_sample_108,Ce5Co6Cu5,6:13:1,5,1,16x1,16,Pm,0.0896623387392085,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co6Cu5_sample_170,Ce5Co6Cu5,6:13:1,6,1,16x1,16,Pm,0.0956290294067804,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co6Cu5_sample_30,Ce5Co6Cu5,6:13:1,7,1,16x1,16,P2/m,0.0572302346287877,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu12_sample_228,Ce5Co6Cu6,6:13:1,1,1,34x1,34,C2/m,0.0733448611136326,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu12_sample_243,Ce5Co6Cu6,6:13:1,2,1,34x1,34,C2/m,0.0799540099416461,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu12_sample_284,Ce5Co6Cu6,6:13:1,3,1,34x1,34,C2/m,0.0977760452585002,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu12_sample_340,Ce5Co6Cu6,6:13:1,4,1,34x1,34,C2/m,0.0990258141166977,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co12Cu18_sample_253,Ce5Co6Cu9,1:3,1,1,40x1,40,C2/m,0.0788271354700536,False,False,False,1,True,False,,,,False,False
+Ce10Co12Cu18_sample_283,Ce5Co6Cu9,1:3,2,1,40x1,40,C2/m,0.0818887451179665,False,False,False,1,True,False,,,,False,False
+Ce5Co6Cu9_sample_164,Ce5Co6Cu9,1:3,3,1,20x1,20,P2/m,0.0764515997881555,True,False,False,1,True,False,,,,False,False
+Ce5Co6Cu9_sample_41,Ce5Co6Cu9,1:3,4,1,20x1,20,Pm,0.0847061717409405,False,False,False,1,True,False,,,,False,False
+Ce15Co24Cu6_sample_438,Ce5Co8Cu2,1:2,1,2,45x2,45,R-3m,0.0547139104515594,True,False,False,1,True,False,,,,False,False
+Ce15Co27Cu3_sample_500,Ce5Co9Cu,1:2,1,1,45x1,45,R3m,0.0594672339504895,True,False,False,1,True,False,,,,False,False
+Ce10Co18Cu6_sample_243,Ce5Co9Cu3,6:13:1,1,11,34x11,34,P6_3/mmc,0.069394822123062,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co18Cu6_sample_269,Ce5Co9Cu3,6:13:1,2,2,34x2,34,P6_3/mmc,0.0950639249400765,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Co18Cu12_sample_344,Ce5Co9Cu6,1:3,1,2,40x2,40,P6_3/mmc,0.0661943713230176,True,False,False,1,True,False,,,,False,False
+Ce5Co1Cu11_sample_179,Ce5CoCu11,6:13:1,1,1,17x1,17,Pm,0.036366022386773,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co1Cu11_sample_23,Ce5CoCu11,6:13:1,2,1,17x1,17,Pm,0.0396869874876578,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Co1Cu24_sample_143,Ce5CoCu24,1:5,1,1,30x1,30,P4/mmm,0.0915472189627287,True,False,False,1,True,False,,,,True,False
+Ce10Fe52_sample_258,Ce5Fe26,1:5,1,1,62x1,62,P4_2/mnm,0.0744795752354365,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe4Co20_sample_248,Ce5Fe2Co10,6:13:1,1,1,34x1,34,P6_3/mmc,0.0913242827445334,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe4Cu16_sample_217,Ce5Fe2Cu8,1:2,1,1,30x1,30,P2_1/c,0.0668158280524569,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_218,Ce5Fe2Cu8,1:2,2,1,30x1,30,Pm,0.097086693821337,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_289,Ce5Fe2Cu8,1:2,3,1,30x1,30,P-1,0.0386017633136038,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_315,Ce5Fe2Cu8,1:2,4,1,30x1,30,P-1,0.0188338194050306,True,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_331,Ce5Fe2Cu8,1:2,5,1,30x1,30,Pmmn,0.0871825651691882,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_334,Ce5Fe2Cu8,1:2,6,1,30x1,30,C2/m,0.0582615909425109,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_339,Ce5Fe2Cu8,1:2,7,1,30x1,30,C2/m,0.0518124419102253,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_361,Ce5Fe2Cu8,1:2,8,1,30x1,30,P-1,0.025307529983064,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu16_sample_399,Ce5Fe2Cu8,1:2,9,1,30x1,30,C2/m,0.05049297561209,False,False,False,1,True,False,,,,False,False
+Ce20Fe8Cu32_sample_773,Ce5Fe2Cu8,1:2,10,1,60x1,60,C2/c,0.0817018140055949,False,False,False,1,True,False,,,,False,False
+Ce20Fe8Cu32_sample_787,Ce5Fe2Cu8,1:2,11,1,60x1,60,C2/c,0.0821461800942746,False,False,False,1,True,False,,,,False,False
+Ce5Fe2Cu8_sample_115,Ce5Fe2Cu8,1:2,12,1,15x1,15,P2/m,0.0705437305906077,False,False,False,1,True,False,,,,False,False
+Ce5Fe2Cu8_sample_4,Ce5Fe2Cu8,1:2,13,1,15x1,15,P2/m,0.0824982079374497,False,False,False,1,True,False,,,,False,False
+Ce5Fe2Cu8_sample_40,Ce5Fe2Cu8,1:2,14,1,15x1,15,P2/m,0.0357913221301486,False,False,False,1,True,False,,,,False,False
+Ce5Fe2Cu8_sample_53,Ce5Fe2Cu8,1:2,15,1,15x1,15,P1,0.0908066293087338,False,False,False,1,True,False,,,,False,False
+Ce10Fe4Cu18_sample_255,Ce5Fe2Cu9,6:13:1,1,1,32x1,32,P2_1,0.0589904312552249,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe4Cu18_sample_351,Ce5Fe2Cu9,6:13:1,2,1,32x1,32,C2/m,0.0255618913764257,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Fe2Cu9_sample_159,Ce5Fe2Cu9,6:13:1,3,1,16x1,16,P2/m,0.0867642711845517,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe6Co32Cu2_sample_392,Ce5Fe3Co16Cu,other,1,1,50x1,50,Amm2,0.0536637990532437,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Fe6Co18_sample_354,Ce5Fe3Co9,6:13:1,1,10,34x10,34,P6_3/mmc,0.0870450436040357,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce5Fe4Co13Cu3_sample_101,Ce5Fe4Co13Cu3,other,1,1,25x1,25,Pm,0.0913639847972034,True,False,False,0,,,,,no template (off-family),False,False
+Ce15Fe12Co18_sample_492,Ce5Fe4Co6,1:2,1,5,45x5,45,R-3m,0.0958481739836593,True,False,False,1,True,False,,,,False,False
+Ce10Fe8Co12_sample_384,Ce5Fe4Co6,1:2,2,1,30x1,30,C2/m,0.090162889001222,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Co16_sample_201,Ce5Fe4Co8,6:13:1,1,1,34x1,34,C2/m,0.0706775779203952,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe8Cu12_sample_213,Ce5Fe4Cu6,1:2,1,1,30x1,30,C2/m,0.0912507541699919,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_228,Ce5Fe4Cu6,1:2,2,1,30x1,30,C2/m,0.0494611973150568,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_257,Ce5Fe4Cu6,1:2,3,1,30x1,30,C2/m,0.0897405621498885,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_282,Ce5Fe4Cu6,1:2,4,1,30x1,30,P-1,0.0411636553955067,True,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_302,Ce5Fe4Cu6,1:2,5,1,30x1,30,C2/m,0.0765435295031608,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_332,Ce5Fe4Cu6,1:2,6,1,30x1,30,C2/m,0.0653877940574394,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_338,Ce5Fe4Cu6,1:2,7,1,30x1,30,P1,0.0985300256996339,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_348,Ce5Fe4Cu6,1:2,8,1,30x1,30,P1,0.0926668539046517,False,False,False,1,True,False,,,,False,False
+Ce10Fe8Cu12_sample_361,Ce5Fe4Cu6,1:2,9,1,30x1,30,C2/m,0.0954567395756754,False,False,False,1,True,False,,,,False,False
+Ce30Fe24Cu36_sample_1024,Ce5Fe4Cu6,1:2,10,1,90x1,90,R-3,0.0604256545526971,False,False,False,1,True,False,,,,False,False
+Ce30Fe24Cu36_sample_1158,Ce5Fe4Cu6,1:2,11,1,90x1,90,P3,0.0993527226011738,False,False,False,1,True,False,,,,False,False
+Ce5Fe4Cu6_sample_163,Ce5Fe4Cu6,1:2,12,1,15x1,15,P2/m,0.0908948951763022,False,False,False,1,True,False,,,,False,False
+Ce5Fe4Cu6_sample_179,Ce5Fe4Cu6,1:2,13,1,15x1,15,Pm,0.0786530956506273,False,False,False,1,True,False,,,,False,False
+Ce5Fe4Cu6_sample_60,Ce5Fe4Cu6,1:2,14,1,15x1,15,Pm,0.0828969302579745,False,False,False,1,True,False,,,,False,False
+Ce5Fe4Cu6_sample_61,Ce5Fe4Cu6,1:2,15,1,15x1,15,P1,0.0623330237674006,False,False,False,1,True,False,,,,False,False
+Ce5Fe5Co29_sample_26,Ce5Fe5Co29,other,1,1,39x1,39,P6/mmm,0.0754869281652237,True,False,False,0,,,,,no template (off-family),False,False
+Ce5Fe6Co19_sample_121,Ce5Fe6Co19,1:5,1,1,30x1,30,P6/mmm,0.0493828790110869,True,False,False,1,True,True,CaCu5,7.2523787204667e-15,,True,True
+Ce5Fe6Co19_sample_125,Ce5Fe6Co19,1:5,2,1,30x1,30,P6/mmm,0.0538825892192862,False,False,False,1,True,True,CaCu5,3.343848400736721e-13,,True,True
+Ce10Fe12Co12_sample_317,Ce5Fe6Co6,6:13:1,1,1,34x1,34,C2/m,0.092684484441972,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe12Co12_sample_338,Ce5Fe6Co6,6:13:1,2,1,34x1,34,Cm,0.0992367334105058,False,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe12Co2Cu6_sample_289,Ce5Fe6CoCu3,1:2,1,1,30x1,30,Cm,0.0994333879286115,False,False,False,1,True,False,,,,False,False
+Ce5Fe6Co1Cu3_sample_171,Ce5Fe6CoCu3,1:2,2,1,15x1,15,Pm,0.085401451911158,True,False,False,1,True,False,,,,False,False
+Ce10Fe14Cu6_sample_302,Ce5Fe7Cu3,1:2,1,1,30x1,30,Amm2,0.0919960836760878,True,False,False,1,True,False,,,,False,False
+Ce10Fe18Co6_sample_342,Ce5Fe9Co3,6:13:1,1,8,34x8,34,P6_3/mmc,0.0975416009304924,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce10Fe2Co22_sample_253,Ce5FeCo11,6:13:1,1,1,34x1,34,P2_1/m,0.0603390248004638,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce15Fe3Co36Cu6_sample_563,Ce5FeCo12Cu2,1:3,1,31,60x31,60,R-3m,0.0872544346712547,True,False,False,1,True,False,,,,False,True
+Ce5Fe1Co18Cu6_sample_190,Ce5FeCo18Cu6,1:5,1,1,30x1,30,P1,0.0924508223994584,True,False,False,1,True,False,,,,True,False
+Ce15Fe3Co27_sample_413,Ce5FeCo9,1:2,1,1,45x1,45,R3m,0.0865246614951514,True,False,False,1,True,False,,,,False,False
+Ce10Fe2Cu40_sample_204,Ce5FeCu20,other,1,1,52x1,52,C2/m,0.0897914008667232,False,False,False,0,,,,,no template (off-family),False,False
+Ce10Fe2Cu40_sample_385,Ce5FeCu20,other,2,1,52x1,52,C2/m,0.0806816254982527,True,False,False,0,,,,,no template (off-family),False,False
+Ce5Fe1Cu24_sample_16,Ce5FeCu24,1:5,1,4,30x4,30,P4/mmm,0.0895675708931471,True,False,False,1,True,False,,,,True,False
+Ce5Fe1Cu26_sample_130,Ce5FeCu26,other,1,1,32x1,32,Cm,0.0686101520996174,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Fe2Cu64_sample_284,Ce5FeCu32,other,1,1,76x1,76,I-4,0.0990750547131499,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Fe2Cu18_sample_344,Ce5FeCu9,1:2,1,1,30x1,30,Pm,0.0935039886658782,False,False,False,1,True,False,,,,False,False
+Ce15Fe3Cu27_sample_557,Ce5FeCu9,1:2,2,1,45x1,45,R3m,0.0822643333476934,False,False,False,1,True,False,,,,False,False
+Ce20Fe4Cu36_sample_700,Ce5FeCu9,1:2,3,1,60x1,60,P4,0.0785688091029647,False,False,False,1,True,False,,,,False,False
+Ce5Fe1Cu9_sample_185,Ce5FeCu9,1:2,4,1,15x1,15,P1,0.0976153339228344,False,False,False,1,True,False,,,,False,False
+Ce5Fe1Cu9_sample_39,Ce5FeCu9,1:2,5,1,15x1,15,P1,0.0914428457763228,False,False,False,1,True,False,,,,False,False
+Ce5Fe1Cu9_sample_51,Ce5FeCu9,1:2,6,1,15x1,15,P1,0.0779124355329076,True,False,False,1,True,False,,,,False,False
+Ce12Co32Cu2_sample_385,Ce6Co16Cu,1:3,1,1,46x1,46,I-42m,0.0387133077388777,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Co34_sample_285,Ce6Co17,1:3,1,2,46x2,46,Im-3m,0.0909636680744902,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce12Co34Cu8_sample_292,Ce6Co17Cu4,2:7,1,1,54x1,54,C2/m,0.0791191760801685,True,False,False,2,True,False,,,,True,False
+Ce18Co54Cu3_sample_540,Ce6Co18Cu,1:3,1,1,75x1,75,R-3,0.0987470501009124,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Co19Cu2_sample_92,Ce6Co19Cu2,2:7,1,1,27x1,27,P-3m1,0.085433550305588,True,False,False,2,True,False,,,,False,False
+Ce18Co57Cu15_sample_447,Ce6Co19Cu5,other,1,1,90x1,90,R-3m,0.0888784292414504,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Co23Cu1_sample_191,Ce6Co23Cu,other,1,1,30x1,30,P-3m1,0.0795584912417964,True,False,False,0,,,,,no template (off-family),False,False
+Ce12Co2Cu34_sample_210,Ce6CoCu17,1:3,1,1,48x1,48,C2/m,0.0931430898928774,False,False,False,1,True,False,,,,False,False
+Ce6Co1Cu17_sample_100,Ce6CoCu17,1:3,2,1,24x1,24,P-3m1,0.0926380586925783,False,False,False,1,True,False,,,,False,False
+Ce6Co1Cu17_sample_138,Ce6CoCu17,1:3,3,1,24x1,24,P-3m1,0.0213511306136283,True,False,False,1,True,False,,,,False,False
+Ce6Co1Cu23_sample_98,Ce6CoCu23,other,1,1,30x1,30,P-3m1,0.0559611752004075,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe11Co3_sample_126,Ce6Fe11Co3,6:13:1,1,1,20x1,20,P-3m1,0.0962606717973528,True,False,False,1,True,False,,,,False,False
+Ce24Fe52Co4_sample_608,Ce6Fe13Co,6:13:1,1,190,80x190,80,I4/mcm,0.0631304401092371,True,True,False,1,True,True,Nd6Fe13Si mp-21834,0.09344064492872549,,True,True
+Ce18Fe39Co33_sample_437,Ce6Fe13Co11,other,1,2,90x2,90,R-3m,0.0743958710085583,True,False,False,0,,,,,no template (off-family),False,False
+Ce24Fe52Co20_sample_632,Ce6Fe13Co5,1:3,1,2,96x2,96,P4/mcc,0.0684589054127779,True,False,False,1,True,False,,,,False,False
+Ce24Fe52Cu4_sample_653,Ce6Fe13Cu,6:13:1,1,197,80x197,80,I4/mcm,0.0537604544089974,True,True,False,1,True,True,Nd6Fe13Si mp-21834,0.037706974141238504,,True,True
+Ce12Fe34_sample_249,Ce6Fe17,1:3,1,7,46x7,46,Im-3m,0.0599806544830838,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe17Co1_sample_14,Ce6Fe17Co,1:3,1,2,24x2,24,P-3m1,0.0887984491380833,True,False,False,1,True,False,,,,False,False
+Ce6Fe21Co11_sample_169,Ce6Fe21Co11,other,1,1,38x1,38,P6/mmm,0.0735651880618434,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe23Co9_sample_92,Ce6Fe23Co9,other,1,3,38x3,38,P6/mmm,0.0822115295042787,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe3Co14_sample_88,Ce6Fe3Co14,1:3,1,1,23x1,23,P-3m1,0.0801411371487812,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce6Fe3Co22Cu2_sample_96,Ce6Fe3Co22Cu2,other,1,1,33x1,33,P-3m1,0.0872530176058629,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe3Co25_sample_139,Ce6Fe3Co25,other,1,1,34x1,34,P-62m,0.0824238473786925,True,False,False,0,,,,,no template (off-family),False,False
+Ce6Fe3Co26_sample_54,Ce6Fe3Co26,1:5,1,1,35x1,35,P-62m,0.0485326369869325,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce18Fe12Co45_sample_454,Ce6Fe4Co15,1:3,1,1,75x1,75,R-3m,0.0862453133188384,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,True
+Ce18Fe15Co57_sample_597,Ce6Fe5Co19,other,1,3,90x3,90,R-3m,0.0794306423274008,True,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe15Co57_sample_536,Ce6Fe5Co19,other,2,1,90x1,90,R-3m,0.0797463109423214,False,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe10Co14_sample_372,Ce6Fe5Co7,1:2,1,1,36x1,36,P6_3/mmc,0.0289138381790647,True,False,False,1,True,False,,,,False,False
+Ce24Fe20Co32Cu4_sample_762,Ce6Fe5Co8Cu,6:13:1,1,16,80x16,80,I4/mcm,0.0844943386039172,True,False,False,1,True,True,Nd6Fe13Si mp-21834,0.06190444503502671,,True,True
+Ce24Fe20Co32Cu4_sample_756,Ce6Fe5Co8Cu,6:13:1,2,8,80x8,80,I4/mcm,0.0768918164899299,False,False,False,1,True,True,Nd6Fe13Si mp-21834,0.05157520406472057,,True,True
+Ce24Fe20Co36_sample_744,Ce6Fe5Co9,6:13:1,1,6,80x6,80,I4/mcm,0.0769125931384737,True,False,False,1,True,True,Nd6Fe13Si mp-21834,0.08985189512672091,,True,True
+Ce24Fe20Co36_sample_774,Ce6Fe5Co9,6:13:1,2,5,80x5,80,I4/mcm,0.0847328192377007,False,False,False,1,True,True,Nd6Fe13Si mp-21834,0.08261580015296709,,True,True
+Ce18Fe21Co51_sample_510,Ce6Fe7Co17,other,1,1,90x1,90,R-3m,0.0845311541272896,True,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe21Co51_sample_513,Ce6Fe7Co17,other,2,1,90x1,90,R-3m,0.0890757780139952,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe21Co51_sample_519,Ce6Fe7Co17,other,3,1,90x1,90,R-3m,0.0873287008913137,False,False,False,0,,,,,no template (off-family),False,False
+Ce18Fe21Co51_sample_522,Ce6Fe7Co17,other,4,1,90x1,90,R-3m,0.0911891457319935,False,False,False,0,,,,,no template (off-family),False,False
+Ce12Fe14Co14_sample_239,Ce6Fe7Co7,6:13:1,1,1,40x1,40,Cm,0.092575073474735,True,False,False,1,True,False,,,,False,False
+Ce24Fe36Co20_sample_641,Ce6Fe9Co5,6:13:1,1,72,80x72,80,I4/mcm,0.0557919117401529,True,False,False,1,True,True,Nd6Fe13Si mp-21834,0.10257181848586948,,True,True
+Ce18Fe3Co33_sample_542,Ce6FeCo11,1:2,1,1,54x1,54,R-3m,0.0565480900791366,True,False,False,1,True,False,,,,False,False
+Ce24Fe4Co52_sample_609,Ce6FeCo13,6:13:1,1,2,80x2,80,I4/mcm,0.0971066287378297,True,False,False,1,True,True,Nd6Fe13Si mp-21834,0.07568854922175638,,True,True
+Ce6Fe1Co17_sample_69,Ce6FeCo17,1:3,1,1,24x1,24,P-3m1,0.0139331639800579,True,False,False,1,True,False,,,,False,False
+Ce6Fe1Co20_sample_172,Ce6FeCo20,2:7,1,1,27x1,27,P-31m,0.0900933736867322,True,False,False,2,True,False,,,,False,False
+Ce7Co17_sample_7,Ce7Co17,6:13:1,1,1,24x1,24,P-3m1,0.091537384165986,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce7Co22_sample_69,Ce7Co22,1:3,1,1,29x1,29,P-3m1,0.0893819652326504,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce7Fe1Cu32_sample_116,Ce7FeCu32,1:5,1,1,40x1,40,P-6,0.0915955173237998,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co22Cu1_sample_165,Ce8Co22Cu,1:3,1,1,31x1,31,P-3m1,0.0922894035948582,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co8Cu15_sample_56,Ce8Co8Cu15,1:3,1,1,31x1,31,Pm,0.084285887906908,True,False,False,1,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce8Co1Cu26_sample_40,Ce8CoCu26,2:7,1,2,35x2,35,P-62m,0.056936112618139,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce9Co2Cu25_sample_104,Ce9Co2Cu25,1:3,1,2,36x2,36,P-3,0.0926964297355248,True,False,False,1,True,False,,,,True,False
+Ce4Co40Cu4_sample_742,CeCo10Cu,other,1,28,48x28,48,I4_1/amd,0.0314387130869929,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co20Cu4_sample_210,CeCo10Cu2,1:12,1,180,26x180,26,Immm,0.0600677424390644,True,True,False,2,True,True,ThMn12 mp-1104899,0.02279542771969729,,True,False
+Ce4Co40Cu8_sample_773,CeCo10Cu2,1:12,2,8,52x8,52,Fmmm,0.0769008078517368,False,False,False,2,True,True,ThMn12 mp-1104899,0.020945374215137664,,True,False
+Ce1Co10Cu2_sample_150,CeCo10Cu2,1:12,3,1,13x1,13,P6/mmm,0.0952028727312367,False,False,False,2,True,False,,,,False,False
+Ce2Co22Cu2_sample_323,CeCo11Cu,1:12,1,31,26x31,26,Imm2,0.0334752502387928,True,False,False,2,True,True,ThMn12 mp-1104899,0.01592217556495096,,True,False
+Ce2Co22Cu2_sample_394,CeCo11Cu,1:12,2,4,26x4,26,Imm2,0.0332203138455389,False,False,False,2,True,True,ThMn12 mp-1104899,0.021635952257520238,,True,False
+Ce4Co44Cu8_sample_636,CeCo11Cu2,1:13,1,1,56x1,56,Ibam,0.0750873315169114,True,False,False,1,True,True,NaZn13 mp-30559,0.030370578613597904,,False,False
+Ce2Co24_sample_238,CeCo12,1:12,1,200,26x200,26,I4/mmm,0.0119822009667919,True,True,False,2,True,True,ThMn12 mp-1104899,0.011367236490061444,,True,True
+Ce1Co12_sample_134,CeCo12,1:12,2,158,13x158,13,P6/mmm,0.0844530696284501,False,False,False,2,True,False,,,,False,False
+Ce8Co96Cu8_sample_1448,CeCo12Cu,1:13,1,81,112x81,112,Fm-3c,0.0654127061333213,True,False,False,1,True,True,NaZn13 mp-30559,0.009761873386336696,,True,True
+Ce2Co24Cu2_sample_266,CeCo12Cu,1:13,2,1,28x1,28,Cmmm,0.0937719058685254,False,False,False,1,True,False,,,,False,False
+Ce8Co104_sample_1457,CeCo13,1:13,1,200,112x200,112,Fm-3c,0.0184215664853743,True,True,False,1,True,True,NaZn13 mp-30559,0.0021604305512532922,,True,True
+Ce8Co16_sample_1210,CeCo2,1:2,1,201,24x200 36x1,24,Fd-3m,-0.0085007979282017,True,True,True,1,True,True,MgCu2,7.99005974844739e-16,,True,True
+Ce4Co8_sample_556,CeCo2,1:2,2,39,12x39,12,P6_3/mmc,0.0286130506974293,False,False,True,1,True,False,,,,False,False
+Ce4Co8_sample_518,CeCo2,1:2,3,5,12x5,12,Cmcm,0.0492918868400584,False,False,True,1,True,False,,,,False,False
+Ce12Co24_sample_2185,CeCo2,1:2,4,3,36x3,36,R-3m,0.0970590047114504,False,False,True,1,True,False,,,,False,False
+Ce15Co30_sample_2713,CeCo2,1:2,5,2,45x2,45,R-3m,0.0969549671244663,False,False,True,1,True,False,,,,False,False
+Ce4Co8Cu8_sample_610,CeCo2Cu2,other,1,1,20x1,20,Cmcm,0.0823290963916697,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co8Cu8_sample_655,CeCo2Cu2,other,2,1,20x1,20,P2_1/m,0.0918192587324483,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co8Cu8_sample_694,CeCo2Cu2,other,3,1,20x1,20,C2/m,0.0893616525517017,False,False,False,0,,,,,no template (off-family),False,False
+Ce1Co2Cu3_sample_54,CeCo2Cu3,1:5,1,200,6x200,6,P6/mmm,0.0481520266630443,True,True,False,1,True,True,CaCu5,5.178711245542151e-16,,True,True
+Ce2Co4Cu6_sample_268,CeCo2Cu3,1:5,2,90,12x88 24x2,12,Cmmm,0.0479271018966802,False,False,False,1,True,True,CaCu5,0.009587961960647534,,True,False
+Ce3Co6Cu9_sample_598,CeCo2Cu3,1:5,3,8,18x8,18,P6/mmm,0.0142256405163633,False,False,False,1,True,False,,,,True,True
+Ce2Co4Cu6_sample_234,CeCo2Cu3,1:5,4,2,12x2,12,Imm2,0.0689044960960315,False,False,False,1,True,False,,,,True,False
+Ce4Co8Cu12_sample_707,CeCo2Cu3,1:5,5,2,24x2,24,Cmcm,0.0878859632859806,False,False,False,1,True,False,,,,True,False
+Ce12Co24Cu36_sample_2399,CeCo2Cu3,1:5,6,1,72x1,72,Cmcm,0.0923742657065041,False,False,False,1,True,False,,,,True,False
+Ce4Co8Cu12_sample_716,CeCo2Cu3,1:5,7,1,24x1,24,Cmc2_1,0.099271887306609,False,False,False,1,True,False,,,,True,False
+Ce2Co4Cu10_sample_262,CeCo2Cu5,other,1,1,16x1,16,Cm,0.0969387698823993,True,False,False,0,,,,,no template (off-family),False,False
+Ce1Co2Cu7_sample_58,CeCo2Cu7,2:17,1,18,10x18,10,P6/mmm,0.089398209681367,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce2Co4Cu14_sample_257,CeCo2Cu7,2:17,2,6,20x6,20,P6_3/mmc,0.0761040293011743,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,True
+Ce9Co27_sample_1705,CeCo3,1:3,1,200,36x200,36,R-3m,-0.0018778223374676,True,True,True,1,True,True,PuNi3,0.01387979077589318,,True,True
+Ce3Co9_sample_594,CeCo3,1:3,2,16,12x16,12,R-3m,0.0837459518287455,False,False,True,1,True,False,,,,False,True
+Ce18Co54_sample_3594,CeCo3,1:3,3,4,72x4,72,P6_3/mmc,0.0831273743604516,False,False,True,1,True,False,,,,True,False
+Ce20Co60_sample_3934,CeCo3,1:3,4,1,80x1,80,P4/m,0.0988716293714101,False,False,True,1,True,False,,,,False,False
+Ce4Co12Cu4_sample_779,CeCo3Cu,other,1,1,20x1,20,P2_1/c,0.0948610371201115,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co6Cu8_sample_225,CeCo3Cu4,other,1,42,16x42,16,Immm,0.0844458630704154,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co16_sample_636,CeCo4,other,1,2,20x2,20,Pnma,0.0410885305946097,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co16_sample_777,CeCo4,other,2,1,20x1,20,Cmcm,0.0873699908514142,False,False,False,0,,,,,no template (off-family),False,False
+Ce7Co28_sample_1376,CeCo4,other,3,1,35x1,35,P-3m1,0.0838967615037885,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co16Cu36_sample_724,CeCo4Cu9,1:13,1,39,56x39,56,I4/mcm,0.0974585015383447,True,False,False,1,True,True,NaZn13 mp-30559,0.025497430926160775,,False,False
+Ce1Co5_sample_78,CeCo5,1:5,1,200,6x200,6,P6/mmm,0.0110260473016091,True,True,True,1,True,True,CaCu5,4.199706813028136e-16,,True,True
+Ce6Co30_sample_1073,CeCo5,1:5,2,114,36x114,36,P6_3/mmc,0.0477809756575316,False,False,True,1,True,False,,,,True,False
+Ce4Co20Cu4_sample_735,CeCo5Cu,other,1,26,28x26,28,Pnma,0.0731630893205167,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co12Cu12_sample_218,CeCo6Cu6,1:12,1,85,26x85,26,Immm,0.0906915708861817,True,False,False,2,True,True,ThMn12 mp-1104899,0.020174880485491712,,True,False
+Ce2Co12Cu12_sample_339,CeCo6Cu6,1:12,2,1,26x1,26,Immm,0.0943384654377326,False,False,False,2,True,True,ThMn12 mp-1104899,0.015163682122585863,,True,False
+Ce2Co14Cu4_sample_391,CeCo7Cu2,2:17,1,1,20x1,20,Immm,0.0984376785908601,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce2Co14Cu10_sample_272,CeCo7Cu5,1:12,1,7,26x7,26,Imm2,0.076965729267145,True,False,False,2,True,True,ThMn12 mp-1104899,0.028418676416622875,,True,False
+Ce2Co14Cu10_sample_205,CeCo7Cu5,1:12,2,2,26x2,26,Imm2,0.0851106348141286,False,False,False,2,True,True,ThMn12 mp-1104899,0.02348346101523144,,True,False
+Ce2Co14Cu10_sample_270,CeCo7Cu5,1:12,3,2,26x2,26,Imm2,0.0981886765753264,False,False,False,2,True,True,ThMn12 mp-1104899,0.023461558879594877,,True,False
+Ce2Co16Cu8_sample_292,CeCo8Cu4,1:12,1,116,26x116,26,I4/mmm,0.0870330232470214,True,True,False,2,True,True,ThMn12 mp-1104899,0.024852453045719897,,True,True
+Ce2Co16Cu8_sample_394,CeCo8Cu4,1:12,2,64,26x64,26,I4/mmm,0.0873647040015544,False,False,False,2,True,True,ThMn12 mp-1104899,0.013616161065746762,,True,True
+Ce2Co18_sample_325,CeCo9,2:17,1,3,20x3,20,P2_1/m,0.0815855814293999,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Co36Cu8_sample_615,CeCo9Cu2,other,1,171,48x171,48,I4_1/amd,0.097809541279116,True,True,False,0,,,,,no template (off-family),False,False
+Ce2Co18Cu4_sample_267,CeCo9Cu2,other,2,6,24x6,24,P4/mbm,0.05285792473219,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu40_sample_690,CeCoCu10,other,1,19,48x19,48,I4_1/amd,0.0431363744352321,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Co2Cu20_sample_282,CeCoCu10,other,2,1,24x1,24,P6_3/mmc,0.0805924514854614,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Co2Cu22_sample_220,CeCoCu11,1:12,1,21,26x21,26,Imm2,0.0430171360595375,True,False,False,2,True,True,ThMn12 mp-1104899,0.02566446524610744,,True,False
+Ce2Co2Cu22_sample_387,CeCoCu11,1:12,2,1,26x1,26,Imm2,0.047279389838263,False,False,False,2,True,True,ThMn12 mp-1104899,0.049667299826893295,,True,False
+Ce3Co3Cu33_sample_542,CeCoCu11,1:12,3,1,39x1,39,P1,0.0615048204312008,False,False,False,2,True,False,,,,False,False
+Ce8Co8Cu96_sample_1451,CeCoCu12,1:13,1,10,56x2 112x8,112,Fm-3c,0.0310437251437915,True,False,False,1,True,True,NaZn13 mp-30559,0.007374673205562161,,True,True
+Ce2Co2Cu24_sample_348,CeCoCu12,1:13,2,4,28x4,28,I4/mmm,0.0816846639939826,False,False,False,1,True,False,,,,False,False
+Ce4Co4Cu48_sample_738,CeCoCu12,1:13,3,3,56x3,56,Cmcm,0.0712835531663078,False,False,False,1,True,False,,,,False,False
+Ce2Co2Cu24_sample_213,CeCoCu12,1:13,4,2,28x2,28,Imm2,0.0902184772735448,False,False,False,1,True,False,,,,False,False
+Ce2Co2Cu6_sample_397,CeCoCu3,other,1,31,10x31,10,I4mm,0.0849731770447668,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Co8Cu24_sample_1586,CeCoCu3,other,2,1,40x1,40,I4/mmm,0.0938731948145694,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Co2Cu8_sample_284,CeCoCu4,1:5,1,132,12x132,12,Cmmm,0.0402214173067572,True,True,False,1,True,True,CaCu5,0.006848389915709281,,True,False
+Ce1Co1Cu4_sample_51,CeCoCu4,1:5,2,40,6x40,6,P-6m2,0.0367753919948639,False,False,False,1,True,True,CaCu5,0.002854913320289227,,True,False
+Ce10Co10Cu40_sample_1841,CeCoCu4,1:5,3,1,60x1,60,P2/c,0.0857878498138043,False,False,False,1,True,False,,,,True,False
+Ce5Co5Cu20_sample_948,CeCoCu4,1:5,4,1,30x1,30,P1,0.0788457338099797,False,False,False,1,True,False,,,,True,False
+Ce4Co4Cu20_sample_643,CeCoCu5,other,1,3,28x3,28,Pnma,0.0123252159524565,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu20_sample_745,CeCoCu5,other,2,2,28x2,28,Pnma,0.0701087827258556,False,False,False,0,,,,,no template (off-family),False,False
+Ce4Co4Cu20_sample_738,CeCoCu5,other,3,1,28x1,28,Pnma,0.0115518839271517,False,False,False,0,,,,,no template (off-family),False,False
+Ce8Co8Cu40_sample_1451,CeCoCu5,other,4,1,56x1,56,Ima2,0.0750778666167847,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Co2Cu14_sample_399,CeCoCu7,2:17,1,1,18x1,18,P2_1/m,0.0458865057004671,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce2Fe20Co4_sample_384,CeFe10Co2,1:12,1,188,26x188,26,Immm,0.0672912351382455,True,True,False,2,True,True,ThMn12 mp-1104899,0.007635271057357197,,True,False
+Ce4Fe40Co8_sample_639,CeFe10Co2,1:12,2,21,52x21,52,Fmmm,0.0557174495257726,False,False,False,2,True,True,ThMn12 mp-1104899,0.008522271891729508,,True,False
+Ce4Fe40Co8_sample_711,CeFe10Co2,1:12,3,3,52x3,52,Cmcm,0.0625351768436881,False,False,False,2,True,False,,,,True,False
+Ce1Fe10Co2_sample_141,CeFe10Co2,1:12,4,2,13x2,13,P4/mmm,0.0810965478068117,False,False,False,2,True,False,,,,False,False
+Ce2Fe20Co2Cu2_sample_368,CeFe10CoCu,1:12,1,17,26x17,26,Imm2,0.0898383297836681,True,False,False,2,True,True,ThMn12 mp-1104899,0.007947389600143113,,True,False
+Ce2Fe20Co2Cu2_sample_291,CeFe10CoCu,1:12,2,4,26x4,26,Imm2,0.0884783806914197,False,False,False,2,True,True,ThMn12 mp-1104899,0.007680993966871325,,True,False
+Ce2Fe20Co2Cu2_sample_280,CeFe10CoCu,1:12,3,3,26x3,26,Imm2,0.0996131564100013,False,False,False,2,True,True,ThMn12 mp-1104899,0.006749843596317573,,True,False
+Ce2Fe20Co2Cu2_sample_332,CeFe10CoCu,1:12,4,2,26x2,26,Imm2,0.0840130542335955,False,False,False,2,True,True,ThMn12 mp-1104899,0.011029306346757714,,True,False
+Ce2Fe20Co2Cu2_sample_272,CeFe10CoCu,1:12,5,1,26x1,26,Imm2,0.0876185009959357,False,False,False,2,True,True,ThMn12 mp-1104899,0.011201753946706815,,True,False
+Ce2Fe20Cu4_sample_203,CeFe10Cu2,1:12,1,186,26x186,26,Immm,0.0794169073110264,True,True,False,2,True,True,ThMn12 mp-1104899,0.013988275143744955,,True,False
+Ce2Fe22Co2_sample_205,CeFe11Co,1:12,1,41,26x41,26,Imm2,0.0571529924946377,True,False,False,2,True,True,ThMn12 mp-1104899,0.007892000769088693,,True,False
+Ce2Fe22Co2_sample_383,CeFe11Co,1:12,2,14,26x14,26,Imm2,0.0680602766228342,False,False,False,2,True,True,ThMn12 mp-1104899,0.009484675751107464,,True,False
+Ce1Fe11Co5_sample_192,CeFe11Co5,other,1,1,17x1,17,P4mm,0.0807011356249844,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe22Cu2_sample_285,CeFe11Cu,1:12,1,31,26x31,26,Imm2,0.0714732512943724,True,False,False,2,True,True,ThMn12 mp-1104899,0.009309923329688032,,True,False
+Ce2Fe22Cu2_sample_344,CeFe11Cu,1:12,2,10,26x10,26,Imm2,0.0850163876134028,False,False,False,2,True,True,ThMn12 mp-1104899,0.007411729191312415,,True,False
+Ce8Fe104_sample_1485,CeFe13,1:13,1,200,112x200,112,Fm-3c,0.0955891015154169,True,True,False,1,True,True,NaZn13 mp-30559,0.013613392427890414,,True,True
+Ce8Fe16_sample_1359,CeFe2,1:2,1,200,24x200,24,Fd-3m,0.0100723774944703,True,True,True,1,True,True,MgCu2,6.244641102958487e-16,,True,True
+Ce4Fe8_sample_527,CeFe2,1:2,2,85,12x85,12,P6_3/mmc,0.0262509641786732,False,False,True,1,True,False,,,,False,False
+Ce4Fe8_sample_518,CeFe2,1:2,3,4,12x4,12,Cmcm,0.0186999626866655,False,False,True,1,True,False,,,,False,False
+Ce15Fe30_sample_2609,CeFe2,1:2,4,2,45x2,45,R-3m,0.0942997251202189,False,False,True,1,True,False,,,,False,False
+Ce12Fe24_sample_2089,CeFe2,1:2,5,1,36x1,36,C2/c,0.0482557071242201,False,False,True,1,True,False,,,,False,False
+Ce12Fe24_sample_2140,CeFe2,1:2,6,1,36x1,36,Cmce,0.0705552199531618,False,False,True,1,True,False,,,,False,False
+Ce2Fe4Co20_sample_237,CeFe2Co10,1:12,1,127,26x127,26,Immm,0.0317111794137393,True,True,False,2,True,True,ThMn12 mp-1104899,0.004452591910417214,,True,False
+Ce2Fe4Co20_sample_373,CeFe2Co10,1:12,2,53,26x53,26,Immm,0.020716729512478,False,False,False,2,True,True,ThMn12 mp-1104899,0.01368127667243254,,True,False
+Ce1Fe2Co10_sample_12,CeFe2Co10,1:12,3,10,13x10,13,P6/mmm,0.0756751297976456,False,False,False,2,True,False,,,,False,False
+Ce1Fe2Co10_sample_120,CeFe2Co10,1:12,4,10,13x10,13,P4/mmm,0.0807164281344802,False,False,False,2,True,False,,,,False,False
+Ce4Fe8Co40_sample_643,CeFe2Co10,1:12,5,4,52x4,52,Cmcm,0.0426472986925198,False,False,False,2,True,False,,,,True,False
+Ce1Fe2Co10_sample_139,CeFe2Co10,1:12,6,1,13x1,13,Pmmm,0.0873436534155167,False,False,False,2,True,False,,,,False,False
+Ce4Fe8Co40_sample_792,CeFe2Co10,1:12,7,1,52x1,52,Fmmm,0.040932357932678,False,False,False,2,True,True,ThMn12 mp-1104899,0.013947094883246624,,True,False
+Ce2Fe4Co22_sample_354,CeFe2Co11,1:13,1,1,28x1,28,C2/m,0.0826334025885349,True,False,False,1,True,False,,,,False,False
+Ce1Fe2Co13_sample_180,CeFe2Co13,other,1,3,16x3,16,P4/mmm,0.095128803363776,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe4Co4Cu2_sample_216,CeFe2Co2Cu,1:5,1,133,12x133,12,Cmmm,0.0656085378698118,True,True,False,1,True,True,CaCu5,0.06706014788607656,,True,False
+Ce2Fe4Co4Cu2_sample_222,CeFe2Co2Cu,1:5,2,3,12x3,12,Amm2,0.0791283398221485,False,False,False,1,True,True,CaCu5,0.018615829946680207,,True,False
+Ce1Fe2Co3_sample_197,CeFe2Co3,1:5,1,203,6x200 24x1 30x2,6,P6/mmm,0.0527891122036705,True,True,False,1,True,True,CaCu5,4.1292015831566436e-16,,True,True
+Ce2Fe4Co6_sample_346,CeFe2Co3,1:5,2,41,12x41,12,Cmmm,0.0736822881221393,False,False,False,1,True,True,CaCu5,0.05188373607264334,,True,False
+Ce3Fe6Co9_sample_437,CeFe2Co3,1:5,3,28,18x28,18,P6/mmm,0.05035979370555,False,False,False,1,True,False,,,,True,True
+Ce3Fe6Co9_sample_476,CeFe2Co3,1:5,4,3,18x3,18,P6/mmm,0.0876134903345695,False,False,False,1,True,False,,,,True,True
+Ce4Fe8Co12_sample_675,CeFe2Co3,1:5,5,1,24x1,24,Pc,0.0973741929913388,False,False,False,1,True,False,,,,True,False
+Ce2Fe4Co8_sample_297,CeFe2Co4,other,1,34,14x34,14,I4/mmm,0.0825577775716042,True,False,False,0,,,,,no template (off-family),False,False
+Ce1Fe2Co7_sample_68,CeFe2Co7,2:17,1,1,10x1,10,P2/m,0.0707123811966152,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Fe8Co36_sample_632,CeFe2Co9,other,1,92,48x92,48,I4_1/amd,0.0258660429370222,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe6Co27_sample_557,CeFe2Co9,other,2,79,36x79,36,R-3m,0.0941195278195884,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe4Co18_sample_200,CeFe2Co9,other,3,45,24x45,24,P6_3/mmc,0.0965730268949318,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe4Co18_sample_300,CeFe2Co9,other,4,3,24x3,24,P4/mbm,0.0152264184616115,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe4Co2Cu4_sample_252,CeFe2CoCu2,1:5,1,55,12x55,12,Cmmm,0.0832744036222076,True,False,False,1,True,True,CaCu5,0.007041202617118322,,True,False
+Ce2Fe4Co2Cu4_sample_259,CeFe2CoCu2,1:5,2,5,12x5,12,Amm2,0.0743982427981748,False,False,False,1,True,True,CaCu5,0.028242255695198015,,True,False
+Ce4Fe8Co4Cu8_sample_667,CeFe2CoCu2,1:5,3,1,24x1,24,Cmmm,0.081715853557327,False,False,False,1,True,True,CaCu5,0.028285812447875664,,True,False
+Ce2Fe4Cu20_sample_345,CeFe2Cu10,1:12,1,11,26x11,26,P4/nmm,0.0944257605822118,True,False,False,2,True,True,ThMn12 mp-1104899,0.01636730663514762,,True,False
+Ce2Fe4Cu6_sample_222,CeFe2Cu3,1:5,1,80,12x80,12,Cmmm,0.0810500875087143,True,False,False,1,True,True,CaCu5,0.0061397000723850195,,True,False
+Ce3Fe6Cu9_sample_512,CeFe2Cu3,1:5,2,13,18x13,18,P6/mmm,0.098756674971378,False,False,False,1,True,False,,,,True,True
+Ce4Fe8Cu12_sample_633,CeFe2Cu3,1:5,3,2,24x2,24,Cmcm,0.0956370924343197,False,False,False,1,True,False,,,,True,False
+Ce2Fe4Cu6_sample_314,CeFe2Cu3,1:5,4,1,12x1,12,C2/m,0.0892258386351692,False,False,False,1,True,False,,,,True,False
+Ce1Fe3Co12_sample_180,CeFe3Co12,other,1,2,16x2,16,P4/mmm,0.0960818811817455,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe9Co6_sample_499,CeFe3Co2,1:5,1,287,6x200 12x35 18x51 30x1,6,P6/mmm,0.0946031093382469,True,True,False,1,True,True,CaCu5,8.673454450431537e-15,,True,True
+Ce3Fe9Co6_sample_485,CeFe3Co2,1:5,2,8,18x8,18,P6/mmm,0.0535862699633284,False,False,False,1,True,False,,,,True,True
+Ce4Fe12Co8_sample_633,CeFe3Co2,1:5,3,1,24x1,24,Cmcm,0.0977039093269596,False,False,False,1,True,False,,,,True,False
+Ce4Fe12Co8_sample_669,CeFe3Co2,1:5,4,1,24x1,24,Cmmm,0.0713977971204117,False,False,False,1,True,True,CaCu5,0.024745893919997406,,True,False
+Ce4Fe12Co8_sample_712,CeFe3Co2,1:5,5,1,24x1,24,Cmmm,0.0595489702808152,False,False,False,1,True,True,CaCu5,0.006136247304674417,,True,False
+Ce6Fe18Co12_sample_1116,CeFe3Co2,1:5,6,1,36x1,36,P6_3/mmc,0.0941210618874134,False,False,False,1,True,False,,,,True,False
+Ce3Fe9Cu6_sample_587,CeFe3Cu2,1:5,1,274,6x200 12x48 18x26,6,P6/mmm,0.0794733081596657,True,True,False,1,True,True,CaCu5,1.4545238448016539e-15,,True,True
+Ce12Fe36Cu24_sample_2211,CeFe3Cu2,1:5,2,1,72x1,72,Cmc2_1,0.0787262675296015,False,False,False,1,True,False,,,,True,False
+Ce4Fe12Cu8_sample_712,CeFe3Cu2,1:5,3,1,24x1,24,Cmmm,0.08028790729342,False,False,False,1,True,True,CaCu5,0.026368476211481546,,True,False
+Ce1Fe4Co1_sample_96,CeFe4Co,1:5,1,156,6x156,6,P-6m2,0.0428496658191149,True,True,False,1,True,True,CaCu5,0.003233785009474365,,True,False
+Ce2Fe8Co2_sample_359,CeFe4Co,1:5,2,137,12x137,12,Cmmm,0.0497749258364714,False,False,False,1,True,True,CaCu5,0.003271475306550401,,True,False
+Ce2Fe8Co2_sample_371,CeFe4Co,1:5,3,36,12x36,12,P6/mmm,0.0572926159013951,False,False,False,1,True,True,CaCu5,5.344499111408475e-15,,True,True
+Ce6Fe24Co6_sample_1119,CeFe4Co,1:5,4,2,36x2,36,P6_3/mmc,0.0992134491922318,False,False,False,1,True,False,,,,True,False
+Ce1Fe4Co11_sample_66,CeFe4Co11,other,1,3,16x3,16,P4/mmm,0.0953320862273612,True,False,False,0,,,,,no template (off-family),False,False
+Ce1Fe4Co11_sample_90,CeFe4Co11,other,2,1,16x1,16,P4mm,0.0986182987316901,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe8Co4_sample_317,CeFe4Co2,other,1,146,14x146,14,P4_2/mnm,0.0684738893921279,True,True,False,0,,,,,no template (off-family),False,False
+Ce2Fe8Co14Cu2_sample_209,CeFe4Co7Cu,1:12,1,16,26x16,26,Imm2,0.0747604679416426,True,False,False,2,True,True,ThMn12 mp-1104899,0.021126698530857108,,True,False
+Ce2Fe8Co14Cu2_sample_225,CeFe4Co7Cu,1:12,2,15,26x15,26,Imm2,0.0606334394884454,False,False,False,2,True,True,ThMn12 mp-1104899,0.01384517152132544,,True,False
+Ce2Fe8Co16_sample_286,CeFe4Co8,1:12,1,177,26x177,26,I4/mmm,0.068722756617492,True,True,False,2,True,True,ThMn12 mp-1104899,0.012141462633545598,,True,True
+Ce2Fe8Co16_sample_298,CeFe4Co8,1:12,2,19,26x19,26,I4/mmm,0.0290820437078594,False,False,False,2,True,True,ThMn12 mp-1104899,0.012518956015263802,,True,True
+Ce1Fe4Co8_sample_169,CeFe4Co8,1:12,3,4,13x4,13,P4/mmm,0.0679268281988007,False,False,False,2,True,False,,,,False,False
+Ce2Fe8Co16_sample_278,CeFe4Co8,1:12,4,4,26x4,26,I4/mmm,0.06109721518315,False,False,False,2,True,True,ThMn12 mp-1104899,0.004068086126398614,,True,True
+Ce1Fe4Cu1_sample_43,CeFe4Cu,1:5,1,167,6x167,6,P-6m2,0.0702618767105407,True,True,False,1,True,True,CaCu5,0.007829939475155865,,True,False
+Ce2Fe8Cu2_sample_359,CeFe4Cu,1:5,2,126,12x126,12,Cmmm,0.0508490875494863,False,False,False,1,True,True,CaCu5,0.0214049067625759,,True,False
+Ce3Fe15Co42_sample_467,CeFe5Co14,other,1,1,60x1,60,R-3m,0.0964083938114916,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe15Co42_sample_475,CeFe5Co14,other,2,1,60x1,60,R3m,0.0965522106980123,False,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe15Co42_sample_594,CeFe5Co14,other,3,1,60x1,60,R3m,0.0955360218800944,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe10Co12Cu2_sample_216,CeFe5Co6Cu,1:12,1,2,26x2,26,Imm2,0.0587418583439432,True,False,False,2,True,True,ThMn12 mp-1104899,0.01334793871884859,,True,False
+Ce2Fe10Co12Cu2_sample_245,CeFe5Co6Cu,1:12,2,2,26x2,26,Imm2,0.0759026576789487,False,False,False,2,True,True,ThMn12 mp-1104899,0.01598709715333653,,True,False
+Ce2Fe10Co12Cu2_sample_236,CeFe5Co6Cu,1:12,3,1,26x1,26,Imm2,0.058600157785195,False,False,False,2,True,True,ThMn12 mp-1104899,0.014000908692324709,,True,False
+Ce2Fe10Co14_sample_308,CeFe5Co7,1:12,1,2,26x2,26,Imm2,0.0465089389019257,True,False,False,2,True,True,ThMn12 mp-1104899,0.012260414723266196,,True,False
+Ce1Fe5Co7_sample_108,CeFe5Co7,1:12,2,1,13x1,13,Pmm2,0.0871540439619067,False,False,False,2,True,False,,,,False,False
+Ce2Fe10Co14_sample_231,CeFe5Co7,1:12,3,1,26x1,26,Imm2,0.060875512819966,False,False,False,2,True,True,ThMn12 mp-1104899,0.007966582489762957,,True,False
+Ce4Fe20Cu4_sample_679,CeFe5Cu,other,1,1,28x1,28,Pnma,0.0997578070847103,True,False,False,0,,,,,no template (off-family),False,False
+Ce3Fe18Co63_sample_530,CeFe6Co21,other,1,2,84x2,84,R-3m,0.0991725241866084,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe12Co12_sample_340,CeFe6Co6,1:12,1,99,26x99,26,Immm,0.0442725179873377,True,False,False,2,True,True,ThMn12 mp-1104899,0.011957255767139918,,True,False
+Ce1Fe6Co6_sample_90,CeFe6Co6,1:12,2,78,13x78,13,P6/mmm,0.0944897238953436,False,False,False,2,True,False,,,,False,False
+Ce2Fe12Co12_sample_339,CeFe6Co6,1:12,3,22,26x22,26,Immm,0.0725336716451575,False,False,False,2,True,True,ThMn12 mp-1104899,0.0033034089538983152,,True,False
+Ce2Fe12Co14_sample_227,CeFe6Co7,1:13,1,1,28x1,28,Cm,0.0918412368161156,False,False,False,1,True,False,,,,False,False
+Ce8Fe48Co56_sample_1480,CeFe6Co7,1:13,2,1,112x1,112,Fm-3,0.0709527847385586,True,False,False,1,True,True,NaZn13 mp-30559,0.02240943284258513,,True,False
+Ce2Fe14Co8Cu2_sample_373,CeFe7Co4Cu,1:12,1,20,26x20,26,Imm2,0.0554341451693085,True,False,False,2,True,True,ThMn12 mp-1104899,0.015237172732463096,,True,False
+Ce2Fe14Co8Cu2_sample_231,CeFe7Co4Cu,1:12,2,5,26x5,26,Imm2,0.0808830655534947,False,False,False,2,True,True,ThMn12 mp-1104899,0.010103322669123387,,True,False
+Ce2Fe14Co10_sample_303,CeFe7Co5,1:12,1,58,26x58,26,Imm2,0.0491934903509576,True,False,False,2,True,True,ThMn12 mp-1104899,0.009573607993880108,,True,False
+Ce8Fe56Co48_sample_1437,CeFe7Co6,1:13,1,3,112x3,112,Fm-3,0.0746446826019995,True,False,False,1,True,True,NaZn13 mp-30559,0.024909788804099168,,True,False
+Ce4Fe28Co24_sample_654,CeFe7Co6,1:13,2,1,56x1,56,Ibam,0.0857290456445518,False,False,False,1,True,True,NaZn13 mp-30559,0.03041687714908525,,False,False
+Ce2Fe16Co8_sample_201,CeFe8Co4,1:12,1,37,26x37,26,I4/mmm,0.0515314191175608,True,False,False,2,True,True,ThMn12 mp-1104899,0.004374552062995552,,True,True
+Ce1Fe8Co4_sample_117,CeFe8Co4,1:12,2,32,13x32,13,P4/mmm,0.0899961861457837,False,False,False,2,True,False,,,,False,False
+Ce2Fe16Co8_sample_355,CeFe8Co4,1:12,3,1,26x1,26,I4/mmm,0.0705609593048171,False,False,False,2,True,True,ThMn12 mp-1104899,0.005128567524754965,,True,True
+Ce4Fe32Co20_sample_638,CeFe8Co5,1:13,1,4,56x4,56,I4/mcm,0.0940071755732304,True,False,False,1,True,True,NaZn13 mp-30559,0.015369163918431702,,False,False
+Ce4Fe36Co8_sample_654,CeFe9Co2,other,1,98,48x98,48,I4_1/amd,0.0930362557311776,True,False,False,0,,,,,no template (off-family),False,False
+Ce4Fe36Co16_sample_771,CeFe9Co4,1:13,1,93,56x93,56,I4/mcm,0.0962911301282364,True,False,False,1,True,True,NaZn13 mp-30559,0.02153510141088369,,False,False
+Ce4Fe4Co40_sample_669,CeFeCo10,other,1,15,48x15,48,I4_1/amd,0.0136136772845337,True,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe2Co22_sample_396,CeFeCo11,1:12,1,28,26x28,26,Imm2,0.0120727472334441,True,False,False,2,True,True,ThMn12 mp-1104899,0.013591236764568804,,True,False
+Ce2Fe2Co22_sample_235,CeFeCo11,1:12,2,17,26x17,26,Imm2,0.0221259227004688,False,False,False,2,True,True,ThMn12 mp-1104899,0.00839303449437237,,True,False
+Ce1Fe1Co11_sample_106,CeFeCo11,1:12,3,1,13x1,13,Pmmm,0.0818016571496092,False,False,False,2,True,False,,,,False,False
+Ce8Fe8Co96_sample_1556,CeFeCo12,1:13,1,8,112x8,112,Fm-3c,0.0278980339981116,True,False,False,1,True,True,NaZn13 mp-30559,0.0020972032961864735,,True,True
+Ce2Fe2Co4Cu4_sample_338,CeFeCo2Cu2,1:5,1,110,12x110,12,Cmmm,0.0783904837013965,True,True,False,1,True,True,CaCu5,0.0030231165548457715,,True,False
+Ce2Fe2Co4Cu4_sample_256,CeFeCo2Cu2,1:5,2,2,12x2,12,Amm2,0.0612170770167269,False,False,False,1,True,True,CaCu5,0.03998776030178825,,True,False
+Ce4Fe4Co8Cu8_sample_692,CeFeCo2Cu2,1:5,3,1,24x1,24,Imma,0.0681557179484736,False,False,False,1,True,False,,,,True,False
+Ce6Fe6Co18_sample_1079,CeFeCo3,other,1,90,30x90,30,R-3m,0.095715975765734,True,False,False,0,,,,,no template (off-family),False,False
+Ce10Fe10Co30_sample_1912,CeFeCo3,other,2,1,50x1,50,Cc,0.0997267937605757,False,False,False,0,,,,,no template (off-family),False,False
+Ce2Fe2Co6Cu2_sample_348,CeFeCo3Cu,1:5,1,184,12x184,12,P6/mmm,0.0591102811179617,True,True,False,1,True,True,CaCu5,7.204753435055761e-16,,True,True
+Ce1Fe1Co3Cu1_sample_62,CeFeCo3Cu,1:5,2,109,6x109,6,P-6m2,0.0640984874108026,False,False,False,1,True,True,CaCu5,0.0015743156095233922,,True,False
+Ce4Fe4Co12Cu4_sample_742,CeFeCo3Cu,1:5,3,1,24x1,24,Amm2,0.0526281879717426,False,False,False,1,True,True,CaCu5,0.04064906665036046,,True,False
+Ce4Fe4Co12Cu4_sample_797,CeFeCo3Cu,1:5,4,1,24x1,24,Imma,0.0528957122548292,False,False,False,1,True,True,CaCu5,0.009114310606739218,,True,False
+Ce4Fe4Co12Cu4_sample_799,CeFeCo3Cu,1:5,5,1,24x1,24,Imma,0.0468750744734488,False,False,False,1,True,True,CaCu5,0.039716525545299856,,True,False
+Ce2Fe2Co8_sample_223,CeFeCo4,1:5,1,200,12x200,12,Cmmm,0.0370561551306315,True,True,False,1,True,True,CaCu5,0.03893518386691648,,True,False
+Ce1Fe1Co4_sample_74,CeFeCo4,1:5,2,73,6x73,6,P-6m2,0.0430507713246796,False,False,False,1,True,True,CaCu5,0.0024824903267253707,,True,False
+Ce3Fe3Co12_sample_587,CeFeCo4,1:5,3,4,18x4,18,P6/mmm,0.0465974890896224,False,False,False,1,True,True,CaCu5,1.3566595030270949e-15,,True,True
+Ce3Fe3Co12_sample_498,CeFeCo4,1:5,4,4,18x4,18,P6/mmm,0.0768648475515905,False,False,False,1,True,False,,,,True,True
+Ce6Fe6Co24_sample_1131,CeFeCo4,1:5,5,2,36x2,36,P6_3/mmc,0.0743128271436357,False,False,False,1,True,False,,,,True,False
+Ce6Fe6Co30_sample_1010,CeFeCo5,other,1,1,42x1,42,R-3m,0.0893119063300026,True,False,False,0,,,,,no template (off-family),False,False
+Ce1Fe1Co7_sample_65,CeFeCo7,2:17,1,23,9x23,9,P4/mmm,0.0945100796474941,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce1Fe1Co7_sample_97,CeFeCo7,2:17,2,1,9x1,9,Pmm2,0.0992274897775654,False,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce2Fe2Co16_sample_338,CeFeCo8,2:17,1,1,20x1,20,P2_1,0.0897964943165966,True,False,False,2,False,False,,,reduced formula differs from the template after the mapping,False,False
+Ce4Fe4Cu40_sample_775,CeFeCu10,other,1,10,48x10,48,I4_1/amd,0.057306188224282,True,False,False,0,,,,,no template (off-family),False,False
+Ce8Fe8Cu96_sample_1513,CeFeCu12,1:13,1,8,56x1 112x7,112,Fm-3c,0.0451307057834169,True,False,False,1,True,True,NaZn13 mp-30559,0.009780476692365777,,True,True
+Ce1Fe1Cu4_sample_69,CeFeCu4,1:5,1,51,6x51,6,P-6m2,0.0703137994130641,True,False,False,1,True,True,CaCu5,0.002172246204594849,,True,False
+Ce2Fe2Cu8_sample_208,CeFeCu4,1:5,2,6,12x6,12,Cmmm,0.066423282597246,False,False,False,1,True,True,CaCu5,0.0022123943955148612,,True,False

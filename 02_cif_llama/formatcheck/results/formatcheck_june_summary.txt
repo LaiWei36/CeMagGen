@@ -1,0 +1,28 @@
+Held-out format check, deployed CIF-LLaMA weights (June 2026 merge)
+prompts: test.txt lines 1..35000, one structure each; sampling as the batch (T 0.8, top-p 0.90, top-k 50, repetition penalty 1.05, 4,096 new tokens)
+files generated                    35000
+resolved by the reader             34940   99.83% of all files
+flagged by the reader                 60    0.17%
+verdicts of the resolved files, at the first criterion failed (as in the batch):
+   valid                33083   94.52% of all files
+   formula                 14    0.04% of all files
+   multiplicity            35    0.10% of all files
+   bond_length           1583    4.52% of all files
+   space_group            164    0.47% of all files
+   error                   61    0.17% of all files
+   postprocess_error        0    0.00% of all files
+cell-range check passed            35000  100.00% of all files
+valid AND cell range               33083   94.52% of all files
+valid                              33083   94.52% of all files
+
+by prompted cell size (atoms); rates over all files of the bin
+   bin        files  resolved    valid  bond fail  cell range
+   1-3          804    99.88%   95.02%      0.87%     100.00%
+   4-20       30136    99.97%   96.59%      2.86%     100.00%
+   21-40       3159    99.43%   87.50%     10.79%     100.00%
+   41-60        427    99.06%   56.44%     40.05%     100.00%
+   61-80        186    98.39%   43.01%     50.00%     100.00%
+   81-100       134    96.27%   54.48%     34.33%     100.00%
+   101-112       39    94.87%   43.59%     48.72%     100.00%
+   >112         115    83.48%   32.17%     37.39%     100.00%
+   inside the batch window 4-112 atoms: 34081 files, valid  94.72%

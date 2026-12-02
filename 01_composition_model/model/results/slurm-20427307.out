@@ -1,0 +1,60 @@
+=== Phase 3 TRAIN | arm=large  dim=512  suffix=25m  data=../v1_dataset_pipeline/data/v1.1_frozen_2026-07-22 ===
+Thu Jul 23 10:30:34 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.148.08             Driver Version: 570.148.08     CUDA Version: 12.8     |
+[env] torch 2.13.0+cu126 | cuda True
+--- Phase A: pretrain on Comp-Broad (dim=512, 20-epoch cosine horizon, early-stop patience 8) ---
+[train] 401582 sequences from ../v1_dataset_pipeline/data/v1.1_frozen_2026-07-22/comp_broad.csv
+[train] train 381503 / val 20079 (composition-disjoint by construction)
+[train] model: dim=512 layers=8 heads=8 params=25.37M device=cuda
+[train] epoch   1  val 2.0837  lr 3.00e-04  (69s)  <- best (saved)
+[train] epoch   2  val 2.0427  lr 2.97e-04  (126s)  <- best (saved)
+[train] epoch   3  val 2.0200  lr 2.90e-04  (183s)  <- best (saved)
+[train] epoch   4  val 2.0134  lr 2.80e-04  (240s)  <- best (saved)
+[train] epoch   5  val 2.0052  lr 2.67e-04  (297s)  <- best (saved)
+[train] epoch   6  val 1.9983  lr 2.52e-04  (354s)  <- best (saved)
+[train] epoch   7  val 1.9982  lr 2.34e-04  (410s)
+[train] epoch   8  val 1.9924  lr 2.14e-04  (467s)  <- best (saved)
+[train] epoch   9  val 1.9913  lr 1.93e-04  (524s)  <- best (saved)
+[train] epoch  10  val 1.9910  lr 1.72e-04  (582s)  <- best (saved)
+[train] epoch  11  val 1.9924  lr 1.50e-04  (639s)
+[train] epoch  12  val 1.9933  lr 1.28e-04  (696s)
+[train] epoch  13  val 1.9971  lr 1.08e-04  (753s)
+[train] epoch  14  val 2.0010  lr 8.89e-05  (810s)
+[train] epoch  15  val 2.0075  lr 7.19e-05  (866s)
+[train] epoch  16  val 2.0138  lr 5.74e-05  (923s)
+[train] epoch  17  val 2.0193  lr 4.56e-05  (980s)
+[train] epoch  18  val 2.0261  lr 3.70e-05  (1037s)
+[train] early stop: no val improvement for 8 epochs (best 1.9910 @ epoch 10)
+[train] done. best val 1.9910 (epoch 10) -> ckpt_phase_a_v11_25m/best.pt
+--- Phase B: fine-tune on Magnet-NNk (init from ckpt_phase_a_v11_25m/best.pt; dim restored from ckpt) ---
+[train] 24112 sequences from ../v1_dataset_pipeline/data/v1.1_frozen_2026-07-22/magnet_nnk.csv
+[train] train 22907 / val 1205 (composition-disjoint by construction)
+[train] initialized from ckpt_phase_a_v11_25m/best.pt (phase a, val 1.9910)
+[train] model: dim=512 layers=8 heads=8 params=25.37M device=cuda
+[train] epoch   1  val 1.0674  lr 5.56e-06  (6s)  <- best (saved)
+[train] epoch   2  val 0.9991  lr 1.11e-05  (10s)  <- best (saved)
+[train] epoch   3  val 0.9569  lr 1.67e-05  (14s)  <- best (saved)
+[train] epoch   4  val 0.9309  lr 2.22e-05  (18s)  <- best (saved)
+[train] epoch   5  val 0.9135  lr 2.78e-05  (22s)  <- best (saved)
+[train] epoch   6  val 0.9023  lr 3.33e-05  (26s)  <- best (saved)
+[train] epoch   7  val 0.8943  lr 3.89e-05  (30s)  <- best (saved)
+[train] epoch   8  val 0.8889  lr 4.44e-05  (34s)  <- best (saved)
+[train] epoch   9  val 0.8868  lr 5.00e-05  (38s)  <- best (saved)
+[train] epoch  10  val 0.8852  lr 5.00e-05  (42s)  <- best (saved)
+[train] epoch  11  val 0.8860  lr 5.00e-05  (46s)
+[train] epoch  12  val 0.8868  lr 5.00e-05  (50s)
+[train] epoch  13  val 0.8890  lr 5.00e-05  (53s)
+[train] epoch  14  val 0.8924  lr 5.00e-05  (57s)
+[train] epoch  15  val 0.8958  lr 5.00e-05  (61s)
+[train] epoch  16  val 0.9016  lr 4.99e-05  (65s)
+[train] epoch  17  val 0.9062  lr 4.99e-05  (69s)
+[train] epoch  18  val 0.9093  lr 4.99e-05  (72s)
+[train] epoch  19  val 0.9159  lr 4.99e-05  (76s)
+[train] epoch  20  val 0.9203  lr 4.98e-05  (80s)
+[train] epoch  21  val 0.9237  lr 4.98e-05  (84s)
+[train] epoch  22  val 0.9306  lr 4.98e-05  (88s)
+[train] early stop: no val improvement for 12 epochs (best 0.8852 @ epoch 10)
+[train] done. best val 0.8852 (epoch 10) -> ckpt_phase_b_v11_25m/best.pt
+=== TRAIN done | checkpoints: ckpt_phase_a_v11_25m/best.pt  ckpt_phase_b_v11_25m/best.pt ===
+    next: sbatch run_phase3_geneval.slurm large
