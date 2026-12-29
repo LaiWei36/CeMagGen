@@ -2,7 +2,8 @@
 
 This repository contains the code, trained models and result tables for the paper:
 
-**A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system**
+**A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system**  
+*Yong Wei, Hanning Chen, Tej Lamichhane, Lai Wei, Hongyu Yan and Xiuping Tao*
 
 (The preprint link and citation will be added here.)
 
