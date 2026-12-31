@@ -5,7 +5,7 @@ This repository contains the code, trained models and result tables for the pape
 **A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system**  
 *Yong Wei, Hanning Chen, Tej Lamichhane, Lai Wei, Hongyu Yan and Xiuping Tao*
 
-(The preprint link and citation will be added here.)
+[arXiv:2612.48995](https://arxiv.org/abs/2612.48995)
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -16,6 +16,7 @@ This repository contains the code, trained models and result tables for the pape
 - [Pretrained models](#pretrained-models)
 - [Datasets](#datasets)
 - [Repository structure](#repository-structure)
+- [Citation](#citation)
 - [License](#license)
 - [Acknowledgement](#acknowledgement)
 
@@ -151,6 +152,19 @@ The first two are built from public databases with the code in [`01_composition_
 | [`05_dft_set`](05_dft_set) | prepares and compares the DFT calculations | [DFT results](05_dft_set/results/compare_shortlist_dft_2026-10-29.csv) |
 | [`06_analysis`](06_analysis) | makes the tables of the paper | [tables](06_analysis/results) |
 | [`docs`](docs) | figures and [detailed notes](docs/details.md) | |
+
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@article{wei2026cemaggen,
+  title   = {A generative language-model route from compositions to {DFT}-tested magnetic candidates in the {Ce-Co-Fe-Cu} system},
+  author  = {Wei, Yong and Chen, Hanning and Lamichhane, Tej and Wei, Lai and Yan, Hongyu and Tao, Xiuping},
+  journal = {arXiv preprint arXiv:2612.48995},
+  year    = {2026}
+}
+```
 
 ## License
 
